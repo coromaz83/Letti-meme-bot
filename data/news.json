@@ -1,140 +1,5 @@
 [
   {
-    "id": "rss_18d775190419",
-    "source": "Cointelegraph Base",
-    "title": "Base’s 1:1-backed tokenized equities launch ‘imminent,’ Pollak says",
-    "url": "https://cointelegraph.com/news/bases-tokenized-equities-imminent-pollak?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Tue, 21 Jul 2026 07:06:12 +0000",
-    "fetched_at": "2026-11-21T15:14:31.051511+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_589660e4913c",
-    "source": "CoinDesk",
-    "title": "Ether treasury firm BTCS warns SEC its $54 million Aave loan could be liquidated",
-    "url": "https://www.coindesk.com/markets/2026/11/21/ether-treasury-firm-btcs-warns-sec-its-usd54-million-aave-loan-could-be-liquidated",
-    "published_at": "Sat, 21 Nov 2026 12:30:00 +0000",
-    "fetched_at": "2026-11-21T15:14:31.051511+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_e9b55782628c",
-    "source": "The Defiant",
-    "title": "Kraken Says Trades Stand After Bitcoin’s CAD Plunge",
-    "url": "https://thedefiant.io/news/cefi/kraken-says-trades-stand-after-bitcoin-s-cad-plunge",
-    "published_at": "Sat, 21 Nov 2026 15:00:22 GMT",
-    "fetched_at": "2026-11-21T15:14:31.051511+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_797ee119a9fe",
-    "source": "The Defiant",
-    "title": "Canton Approves Plan to Extend CC Burns Across MainNet",
-    "url": "https://thedefiant.io/converge/blockchains/canton-approves-plan-to-extend-cc-burns-across-mainnet",
-    "published_at": "Sat, 21 Nov 2026 14:42:47 GMT",
-    "fetched_at": "2026-11-21T15:14:31.051511+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_666d0e3f0809",
-    "source": "The Defiant",
-    "title": "Nasdaq Composite vs. Nasdaq-100: What Each Measures",
-    "url": "https://thedefiant.io/news/markets/nasdaq-composite-vs-nasdaq-100-what-each-measures",
-    "published_at": "Sat, 21 Nov 2026 14:21:00 GMT",
-    "fetched_at": "2026-11-21T15:14:31.051511+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_13acd971dde2",
-    "source": "The Defiant",
-    "title": "How Crypto-Backed Loans Work: Collateral to Repayment",
-    "url": "https://thedefiant.io/news/defi/how-crypto-backed-loans-work-collateral-to-repayment",
-    "published_at": "Sat, 21 Nov 2026 14:14:20 GMT",
-    "fetched_at": "2026-11-21T15:14:31.051511+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_d6a46b6879da",
-    "source": "The Defiant",
-    "title": "Nvidia Falls 14%, Sealing Seventh Straight Weekly Loss",
-    "url": "https://thedefiant.io/frontier/markets/nvidia-falls-14-sealing-seventh-straight-weekly-loss",
-    "published_at": "Sat, 21 Nov 2026 13:37:19 GMT",
-    "fetched_at": "2026-11-21T15:14:31.051511+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_9fff80950640",
-    "source": "The Defiant",
-    "title": "BTCS Warns of Liquidation Risk on $54M Aave Debt",
-    "url": "https://thedefiant.io/news/defi/btcs-warns-of-liquidation-risk-on-54m-aave-debt",
-    "published_at": "Sat, 21 Nov 2026 12:42:42 GMT",
-    "fetched_at": "2026-11-21T15:14:31.051511+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_67da8069e0bc",
-    "source": "The Defiant",
-    "title": "ECB Seeks Partners for Appia Tokenized Finance Tests",
-    "url": "https://thedefiant.io/converge/regulation/ecb-seeks-partners-for-appia-tokenized-finance-tests",
-    "published_at": "Sat, 21 Nov 2026 10:10:04 GMT",
-    "fetched_at": "2026-11-21T15:14:31.051511+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_ff38db69c695",
-    "source": "The Defiant",
-    "title": "Chainflip Halts Swaps Over Potential Vault Exploit",
-    "url": "https://thedefiant.io/news/security/chainflip-halts-swaps-over-potential-vault-exploit",
-    "published_at": "Sat, 21 Nov 2026 09:48:32 GMT",
-    "fetched_at": "2026-11-21T15:14:31.051511+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_26c0d9008b6e",
-    "source": "The Defiant",
-    "title": "Aave Voters Back Plan to Narrow V3 Core Collateral",
-    "url": "https://thedefiant.io/news/defi/aave-voters-back-plan-to-narrow-v3-core-collateral",
-    "published_at": "Sat, 21 Nov 2026 09:17:08 GMT",
-    "fetched_at": "2026-11-21T15:14:31.051511+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b02ec297c6f9",
-    "source": "The Defiant",
-    "title": "Bitcoin Hits $55,106 on Coinbase, Lowest Since September 2024",
-    "url": "https://thedefiant.io/news/markets/bitcoin-hits-55-106-on-coinbase-lowest-since-september-2024",
-    "published_at": "Sat, 21 Nov 2026 07:16:02 GMT",
-    "fetched_at": "2026-11-21T15:14:31.051511+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_ed3ce880b0ab",
-    "source": "The Defiant",
-    "title": "Masullo’s Riemann Claim Draws AI-Assisted Objections",
-    "url": "https://thedefiant.io/frontier/ai/masullo-s-riemann-claim-draws-ai-assisted-objections",
-    "published_at": "Sat, 21 Nov 2026 07:15:38 GMT",
-    "fetched_at": "2026-11-21T15:14:31.051511+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_c385ebe5cf82",
-    "source": "CryptoSlate",
-    "title": "Ethereum’s Glamsterdam delay reveals a troubling pattern behind its biggest network upgrades",
-    "url": "https://cryptoslate.com/ethereums-glamsterdam-delay-reveals-a-troubling-pattern-behind-its-biggest-network-upgrades/",
-    "published_at": "Sat, 21 Nov 2026 12:00:31 +0000",
-    "fetched_at": "2026-11-21T15:14:31.051511+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026112115",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,651,983,913 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-11-21T15:14:33.737470+00:00",
-    "used": false
-  },
-  {
     "id": "rss_1cc4cc41d592",
     "source": "The Defiant",
     "title": "Loudoun Pauses Data Center Votes, Not New Filings",
@@ -2310,6 +2175,51 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-11-28T11:35:06.173221+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d1c6bc429b29",
+    "source": "Cointelegraph Base",
+    "title": "Base completes Cobalt upgrade, adds new tools for tokenized assets",
+    "url": "https://cointelegraph.com/news/base-cobalt-upgrade-tokenized-finance-b20-kyc?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Wed, 30 Sep 2026 19:00:00 +0000",
+    "fetched_at": "2026-11-28T19:53:00.499679+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_0bcd6f990876",
+    "source": "CoinDesk",
+    "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+    "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+    "published_at": "Sat, 28 Nov 2026 16:01:54 +0000",
+    "fetched_at": "2026-11-28T19:53:00.499679+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_f1ecf84491d3",
+    "source": "The Defiant",
+    "title": "World Liberty Says Binance Closed WLFI Futures Bets",
+    "url": "https://thedefiant.io/news/markets/world-liberty-says-binance-closed-wlfi-futures-bets",
+    "published_at": "Sat, 28 Nov 2026 12:50:21 GMT",
+    "fetched_at": "2026-11-28T19:53:00.499679+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_021e30cbac2e",
+    "source": "The Defiant",
+    "title": "BNB Chain Names Woori Bank in Planned Stablecoin Pilot",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/bnb-chain-names-woori-bank-in-planned-stablecoin-pilot",
+    "published_at": "Sat, 28 Nov 2026 12:10:34 GMT",
+    "fetched_at": "2026-11-28T19:53:00.499679+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026112819",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,620,262,587 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-11-28T19:53:02.573485+00:00",
     "used": false
   }
 ]
