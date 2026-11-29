@@ -1,23 +1,5 @@
 [
   {
-    "id": "rss_afe1cebeaaa5",
-    "source": "The Defiant",
-    "title": "Together AI Discloses Prompt Leak After Dragos Study",
-    "url": "https://thedefiant.io/frontier/ai/together-ai-discloses-prompt-leak-after-dragos-study",
-    "published_at": "Sat, 21 Nov 2026 23:32:49 GMT",
-    "fetched_at": "2026-11-22T01:30:54.490249+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026112201",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,660,724,746 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-11-22T01:30:57.367712+00:00",
-    "used": false
-  },
-  {
     "id": "rss_a7dfee87bdf7",
     "source": "The Defiant",
     "title": "OpenRouter Drops Zero-Data-Retention Labels From Affected MiniMax Endpoints",
@@ -2175,6 +2157,87 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-11-29T01:10:29.306350+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e4a74865f770",
+    "source": "The Defiant",
+    "title": "Binance Plans Dec. 1 Launch for Hong Kong Stock Trading",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/binance-plans-dec-1-launch-for-hong-kong-stock-trading",
+    "published_at": "Sun, 29 Nov 2026 06:11:56 GMT",
+    "fetched_at": "2026-11-29T09:18:26.295797+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e59e4d4330c8",
+    "source": "The Defiant",
+    "title": "Pots Money Pool Loses 5.72 Million USDT in Two Trades",
+    "url": "https://thedefiant.io/news/hacks/pots-money-pool-loses-5-72-million-usdt-in-two-trades",
+    "published_at": "Sun, 29 Nov 2026 05:11:27 GMT",
+    "fetched_at": "2026-11-29T09:18:26.295797+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_09b2843a600c",
+    "source": "The Defiant",
+    "title": "Five US Exchanges Target Dec. 6 for Overnight Trading",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/five-us-exchanges-target-dec-6-for-overnight-trading",
+    "published_at": "Sun, 29 Nov 2026 01:28:06 GMT",
+    "fetched_at": "2026-11-29T09:18:26.295797+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_1bef4def922f",
+    "source": "The Defiant",
+    "title": "FT Reports Russian Investor’s Multibillion-Dollar Tether Stake",
+    "url": "https://thedefiant.io/converge/cefi/ft-reports-russian-investor-s-multibillion-dollar-tether-stake",
+    "published_at": "Sun, 29 Nov 2026 01:27:42 GMT",
+    "fetched_at": "2026-11-29T09:18:26.295797+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_651e26e1a303",
+    "source": "The Defiant",
+    "title": "US Army Seeks Power Bids, With Data Centers Optional",
+    "url": "https://thedefiant.io/frontier/ai/us-army-seeks-power-bids-with-data-centers-optional",
+    "published_at": "Sun, 29 Nov 2026 01:27:22 GMT",
+    "fetched_at": "2026-11-29T09:18:26.295797+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3b9d2f1df301",
+    "source": "The Defiant",
+    "title": "Bedrock uniBTC’s Reported TVL Halves on DefiLlama",
+    "url": "https://thedefiant.io/news/defi/bedrock-unibtc-s-reported-tvl-halves-on-defillama",
+    "published_at": "Sun, 29 Nov 2026 01:27:06 GMT",
+    "fetched_at": "2026-11-29T09:18:26.295797+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_4c1f4e4d8b9e",
+    "source": "The Defiant",
+    "title": "SKY Erases Its Three-Hour Rally on Coinbase and Gate",
+    "url": "https://thedefiant.io/news/tokens/sky-erases-its-three-hour-rally-on-coinbase-and-gate",
+    "published_at": "Sun, 29 Nov 2026 01:14:44 GMT",
+    "fetched_at": "2026-11-29T09:18:26.295797+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b5b0339eaaf7",
+    "source": "CryptoSlate",
+    "title": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
+    "url": "https://cryptoslate.com/grayscale-ethereum-etf-cash-redemptions-staked-ether/",
+    "published_at": "Sun, 29 Nov 2026 08:30:14 +0000",
+    "fetched_at": "2026-11-29T09:18:26.295797+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026112909",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,607,310,219 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-11-29T09:18:28.789308+00:00",
     "used": false
   }
 ]
