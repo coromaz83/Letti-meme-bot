@@ -1,104 +1,5 @@
 [
   {
-    "id": "rss_1cc4cc41d592",
-    "source": "The Defiant",
-    "title": "Loudoun Pauses Data Center Votes, Not New Filings",
-    "url": "https://thedefiant.io/frontier/infrastructure/loudoun-pauses-data-center-votes-not-new-filings",
-    "published_at": "Sat, 21 Nov 2026 20:54:00 GMT",
-    "fetched_at": "2026-11-21T21:01:24.004988+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_eaaf1d979f22",
-    "source": "The Defiant",
-    "title": "Tesla Begins FSD v15 Rollout to First-Wave Customers",
-    "url": "https://thedefiant.io/frontier/ai/tesla-begins-fsd-v15-rollout-to-first-wave-customers",
-    "published_at": "Sat, 21 Nov 2026 19:43:54 GMT",
-    "fetched_at": "2026-11-21T21:01:24.004988+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_fa13aeeae605",
-    "source": "The Defiant",
-    "title": "Chainflip Offers 10% Bounty for Return of Stolen Funds",
-    "url": "https://thedefiant.io/news/hacks/chainflip-offers-10-bounty-for-return-of-stolen-funds",
-    "published_at": "Sat, 21 Nov 2026 19:32:58 GMT",
-    "fetched_at": "2026-11-21T21:01:24.004988+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_072fa3d9850f",
-    "source": "The Defiant",
-    "title": "Aave Raises Ethereum USDC Borrow Cap to $4 Billion",
-    "url": "https://thedefiant.io/news/defi/aave-raises-ethereum-usdc-borrow-cap-to-4-billion",
-    "published_at": "Sat, 21 Nov 2026 19:02:34 GMT",
-    "fetched_at": "2026-11-21T21:01:24.004988+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_a19926909960",
-    "source": "The Defiant",
-    "title": "Cyber Warns Against Bridge Use After Unexpected Minting",
-    "url": "https://thedefiant.io/news/hacks/cyber-warns-against-bridge-use-after-unexpected-minting",
-    "published_at": "Sat, 21 Nov 2026 18:37:19 GMT",
-    "fetched_at": "2026-11-21T21:01:24.004988+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_074d3d17edc4",
-    "source": "The Defiant",
-    "title": "How to Find and Read a Company's Public SEC Records",
-    "url": "https://thedefiant.io/news/regulation/how-to-find-and-read-a-company-s-public-sec-records",
-    "published_at": "Sat, 21 Nov 2026 18:18:36 GMT",
-    "fetched_at": "2026-11-21T21:01:24.004988+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_339722169998",
-    "source": "The Defiant",
-    "title": "Lean Groups Certify Claude-Assisted Riemann Proof",
-    "url": "https://thedefiant.io/frontier/ai/lean-groups-certify-claude-assisted-riemann-proof",
-    "published_at": "Sat, 21 Nov 2026 17:13:59 GMT",
-    "fetched_at": "2026-11-21T21:01:24.004988+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_4be5c40fccad",
-    "source": "The Defiant",
-    "title": "Anthropic's IPO Premium Shrinks as Banks Draw Blame",
-    "url": "https://thedefiant.io/frontier/markets/anthropic-s-ipo-premium-shrinks-as-banks-draw-blame",
-    "published_at": "Sat, 21 Nov 2026 15:55:22 GMT",
-    "fetched_at": "2026-11-21T21:01:24.004988+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_bfdab1fef344",
-    "source": "The Defiant",
-    "title": "Bitcoin Rebounds 10% Before Slipping Below $60,000",
-    "url": "https://thedefiant.io/news/markets/bitcoin-rebounds-10-before-slipping-below-60-000",
-    "published_at": "Sat, 21 Nov 2026 15:24:47 GMT",
-    "fetched_at": "2026-11-21T21:01:24.004988+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_6d08eebb26fe",
-    "source": "The Defiant",
-    "title": "Coins.ph Halts Transfers With Self-Custody Wallets",
-    "url": "https://thedefiant.io/news/regulation/coins-ph-halts-transfers-with-self-custody-wallets",
-    "published_at": "Sat, 21 Nov 2026 15:20:19 GMT",
-    "fetched_at": "2026-11-21T21:01:24.004988+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026112121",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,657,692,004 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-11-21T21:01:25.981514+00:00",
-    "used": false
-  },
-  {
     "id": "rss_afe1cebeaaa5",
     "source": "The Defiant",
     "title": "Together AI Discloses Prompt Leak After Dragos Study",
@@ -2220,6 +2121,60 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-11-28T19:53:02.573485+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_18d775190419",
+    "source": "Cointelegraph Base",
+    "title": "Base’s 1:1-backed tokenized equities launch ‘imminent,’ Pollak says",
+    "url": "https://cointelegraph.com/news/bases-tokenized-equities-imminent-pollak?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Tue, 21 Jul 2026 07:06:12 +0000",
+    "fetched_at": "2026-11-29T01:10:26.861882+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_53692af94081",
+    "source": "The Defiant",
+    "title": "Fluid Restores Swaps on All Smart Collateral Pools",
+    "url": "https://thedefiant.io/news/security/fluid-restores-swaps-on-all-smart-collateral-pools",
+    "published_at": "Sat, 28 Nov 2026 23:48:12 GMT",
+    "fetched_at": "2026-11-29T01:10:26.861882+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b73fb4329894",
+    "source": "The Defiant",
+    "title": "World Liberty Says It Lowered WLFI Liquidation Price",
+    "url": "https://thedefiant.io/news/defi/world-liberty-says-it-lowered-wlfi-liquidation-price",
+    "published_at": "Sat, 28 Nov 2026 20:39:17 GMT",
+    "fetched_at": "2026-11-29T01:10:26.861882+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_30f95fee3d03",
+    "source": "CryptoSlate",
+    "title": "Tether burned 4 billion USDT. Global circulation fell by 491 million that day",
+    "url": "https://cryptoslate.com/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day/",
+    "published_at": "Sun, 29 Nov 2026 00:30:10 +0000",
+    "fetched_at": "2026-11-29T01:10:26.861882+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_2dc5e12d0cb6",
+    "source": "CryptoSlate",
+    "title": "Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink",
+    "url": "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
+    "published_at": "Sat, 28 Nov 2026 20:00:13 +0000",
+    "fetched_at": "2026-11-29T01:10:26.861882+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026112901",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,613,907,701 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-11-29T01:10:29.306350+00:00",
     "used": false
   }
 ]
