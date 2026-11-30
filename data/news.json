@@ -1,59 +1,5 @@
 [
   {
-    "id": "rss_9d1e3112a7d6",
-    "source": "The Defiant",
-    "title": "Fusionist Urges ACE Trading Pause After Exploit Alert",
-    "url": "https://thedefiant.io/news/hacks/fusionist-urges-ace-trading-pause-after-exploit-alert",
-    "published_at": "Sun, 22 Nov 2026 20:13:12 GMT",
-    "fetched_at": "2026-11-22T23:29:55.049418+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_7ce4fc80b513",
-    "source": "The Defiant",
-    "title": "OKXICE's Latest Launch Notice Lists Six Stock Tokens",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/okxice-s-latest-launch-notice-lists-six-stock-tokens",
-    "published_at": "Sun, 22 Nov 2026 20:01:26 GMT",
-    "fetched_at": "2026-11-22T23:29:55.049418+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_98294234e3c3",
-    "source": "The Defiant",
-    "title": "Blur Disables Upgrades, Removing an ETH Rescue Route",
-    "url": "https://thedefiant.io/news/security/blur-disables-upgrades-removing-an-eth-rescue-route",
-    "published_at": "Sun, 22 Nov 2026 19:15:44 GMT",
-    "fetched_at": "2026-11-22T23:29:55.049418+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_be59c3ac4321",
-    "source": "The Defiant",
-    "title": "Polymarket US Adds 70% Taker-Fee Rebate for Straight API Trades",
-    "url": "https://thedefiant.io/news/cefi/polymarket-us-adds-70-taker-fee-rebate-for-straight-api-trades",
-    "published_at": "Sun, 22 Nov 2026 19:03:49 GMT",
-    "fetched_at": "2026-11-22T23:29:55.049418+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_d3ad0d8ef121",
-    "source": "The Defiant",
-    "title": "RAILGUN Community Account Touts Post-Quantum Prototype",
-    "url": "https://thedefiant.io/news/security/railgun-community-account-touts-post-quantum-prototype",
-    "published_at": "Sun, 22 Nov 2026 18:50:09 GMT",
-    "fetched_at": "2026-11-22T23:29:55.049418+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026112223",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $5,119,939,837 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-11-22T23:29:56.873710+00:00",
-    "used": false
-  },
-  {
     "id": "llama_2026112303",
     "source": "DeFiLlama",
     "title": "Base TVL: $5,093,545,807 🟢 +0.00% (24h)",
@@ -2184,6 +2130,60 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-11-29T18:09:39.506645+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ebd7c912e55e",
+    "source": "Cointelegraph Base",
+    "title": "BNB Chain crosses $1B in tokenized stocks, ETFs as market hits $3.7B",
+    "url": "https://cointelegraph.com/markets/bnb-chain-1-billion-tokenized-assets-market-3-7-billion?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Fri, 02 Oct 2026 11:40:21 +0000",
+    "fetched_at": "2026-11-30T00:40:12.426461+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_7e6de38d116e",
+    "source": "The Defiant",
+    "title": "Bitcoin Posts Eighth Straight Weekly Loss, Ends Below $60,000",
+    "url": "https://thedefiant.io/news/markets/bitcoin-posts-eighth-straight-weekly-loss-ends-below-60-000",
+    "published_at": "Mon, 30 Nov 2026 00:39:18 GMT",
+    "fetched_at": "2026-11-30T00:40:12.426461+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_dc40b45ae154",
+    "source": "The Defiant",
+    "title": "Huawei Convicted in US Sanctions and Fraud Case",
+    "url": "https://thedefiant.io/frontier/regulation/huawei-convicted-in-us-sanctions-and-fraud-case",
+    "published_at": "Sun, 29 Nov 2026 22:54:36 GMT",
+    "fetched_at": "2026-11-30T00:40:12.426461+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_64aa168064fd",
+    "source": "The Defiant",
+    "title": "Cryptographers Form Group to Advise on Disclosing Breaks",
+    "url": "https://thedefiant.io/news/security/cryptographers-form-group-to-advise-on-disclosing-breaks",
+    "published_at": "Sun, 29 Nov 2026 22:43:05 GMT",
+    "fetched_at": "2026-11-30T00:40:12.426461+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_eaa95c0848ce",
+    "source": "CryptoSlate",
+    "title": "Tether converts pre-funded warrants into nearly 120 million Rumble shares",
+    "url": "https://cryptoslate.com/tether-converts-pre-funded-warrants-into-nearly-120-million-rumble-shares/",
+    "published_at": "Mon, 30 Nov 2026 00:10:54 +0000",
+    "fetched_at": "2026-11-30T00:40:12.426461+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026113000",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,622,513,653 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-11-30T00:40:15.186831+00:00",
     "used": false
   }
 ]
