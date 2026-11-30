@@ -1,14 +1,5 @@
 [
   {
-    "id": "llama_2026112303",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $5,093,545,807 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-11-23T03:57:48.048244+00:00",
-    "used": false
-  },
-  {
     "id": "rss_865568549b20",
     "source": "Cointelegraph Base",
     "title": "Anchorage Digital adds institutional access to Frgmnt’s fUSD stablecoin",
@@ -2184,6 +2175,69 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-11-30T00:40:15.186831+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_db668e8ffd55",
+    "source": "The Defiant",
+    "title": "598.5 BTC From Liquid’s September Hack Moves Again",
+    "url": "https://thedefiant.io/news/hacks/598-5-btc-from-liquid-s-september-hack-moves-again",
+    "published_at": "Mon, 30 Nov 2026 07:49:27 GMT",
+    "fetched_at": "2026-11-30T09:42:44.443726+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_8d039cbe34a2",
+    "source": "The Defiant",
+    "title": "Chainlink Set to End CCIP Support for 11 Blockchains",
+    "url": "https://thedefiant.io/news/infrastructure/chainlink-set-to-end-ccip-support-for-11-blockchains",
+    "published_at": "Mon, 30 Nov 2026 06:42:03 GMT",
+    "fetched_at": "2026-11-30T09:42:44.443726+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3b2b72fca87c",
+    "source": "The Defiant",
+    "title": "Bank of Japan’s Ueda Signals Possible December Rate Hike",
+    "url": "https://thedefiant.io/news/markets/bank-of-japan-s-ueda-signals-possible-december-rate-hike",
+    "published_at": "Mon, 30 Nov 2026 05:42:57 GMT",
+    "fetched_at": "2026-11-30T09:42:44.443726+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e8a6c4379dea",
+    "source": "The Defiant",
+    "title": "Liquid Confirms Large Peg-Outs as L-BTC Supply Falls 43%",
+    "url": "https://thedefiant.io/news/security/liquid-confirms-large-peg-outs-as-l-btc-supply-falls-43",
+    "published_at": "Mon, 30 Nov 2026 03:28:43 GMT",
+    "fetched_at": "2026-11-30T09:42:44.443726+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_030df4d6e611",
+    "source": "The Defiant",
+    "title": "South Korea’s Upbit and Bithumb Set to Delist BLUR",
+    "url": "https://thedefiant.io/news/cefi/south-korea-s-upbit-and-bithumb-set-to-delist-blur",
+    "published_at": "Mon, 30 Nov 2026 02:41:18 GMT",
+    "fetched_at": "2026-11-30T09:42:44.443726+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ea3d5e76e2e3",
+    "source": "The Defiant",
+    "title": "Sakana AI Sets Up Defense and Intelligence Subsidiary",
+    "url": "https://thedefiant.io/frontier/ai/sakana-ai-sets-up-defense-and-intelligence-subsidiary",
+    "published_at": "Mon, 30 Nov 2026 02:11:13 GMT",
+    "fetched_at": "2026-11-30T09:42:44.443726+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026113009",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,996,563,933 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-11-30T09:42:46.288468+00:00",
     "used": false
   }
 ]
