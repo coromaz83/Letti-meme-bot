@@ -1,113 +1,5 @@
 [
   {
-    "id": "rss_287140871b21",
-    "source": "Cointelegraph Base",
-    "title": "Moonbeam to pivot from Polkadot to Base, unveils AI agent framework",
-    "url": "https://cointelegraph.com/news/moonbeam-pivots-from-polkadot-to-base-unveils-ai-agent-framework?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Sun, 05 Jul 2026 00:50:30 +0000",
-    "fetched_at": "2026-11-27T11:18:42.318401+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_843e153cb82d",
-    "source": "CoinDesk",
-    "title": "Tether can freeze stolen crypto in minutes. Getting it back can take years.",
-    "url": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
-    "published_at": "Fri, 27 Nov 2026 10:00:00 +0000",
-    "fetched_at": "2026-11-27T11:18:42.318401+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_eb1b9ef659d5",
-    "source": "CoinDesk",
-    "title": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
-    "url": "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
-    "published_at": "Fri, 27 Nov 2026 04:29:47 +0000",
-    "fetched_at": "2026-11-27T11:18:42.318401+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_970b2200f3ef",
-    "source": "The Defiant",
-    "title": "Brazil’s B3 and Six Firms Plan Real-Backed Stablecoin",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/brazil-s-b3-and-six-firms-plan-real-backed-stablecoin",
-    "published_at": "Fri, 27 Nov 2026 11:00:14 GMT",
-    "fetched_at": "2026-11-27T11:18:42.318401+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_cfa76c29ecd5",
-    "source": "The Defiant",
-    "title": "China Chip Index Closes Up 17.6%; Beijing Pledges Support",
-    "url": "https://thedefiant.io/frontier/technology/china-chip-index-closes-up-17-6-beijing-pledges-support",
-    "published_at": "Fri, 27 Nov 2026 10:33:26 GMT",
-    "fetched_at": "2026-11-27T11:18:42.318401+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_bae5fce73acd",
-    "source": "The Defiant",
-    "title": "Collector Crypt Pack Volume Drops 46% After October Peak",
-    "url": "https://thedefiant.io/news/nfts-and-web3/collector-crypt-pack-volume-drops-46-after-october-peak",
-    "published_at": "Fri, 27 Nov 2026 05:29:41 GMT",
-    "fetched_at": "2026-11-27T11:18:42.318401+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_fcd85abfe97d",
-    "source": "The Defiant",
-    "title": "Bluefin to Shut Down Perpetual Futures on Sui Dec. 4",
-    "url": "https://thedefiant.io/news/defi/bluefin-to-shut-down-perpetual-futures-on-sui-dec-4",
-    "published_at": "Fri, 27 Nov 2026 03:02:07 GMT",
-    "fetched_at": "2026-11-27T11:18:42.318401+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3ebfdb55451a",
-    "source": "The Defiant",
-    "title": "OpenAI Says Its $1.2 Million Audit Found 948 Linux Flaws",
-    "url": "https://thedefiant.io/frontier/ai/openai-says-its-1-2-million-audit-found-948-linux-flaws",
-    "published_at": "Fri, 27 Nov 2026 02:10:07 GMT",
-    "fetched_at": "2026-11-27T11:18:42.318401+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_92a100dd0a23",
-    "source": "CryptoSlate",
-    "title": "Ethereum’s quantum defense plans could delay a major upgrade to stop transaction censorship",
-    "url": "https://cryptoslate.com/ethereums-quantum-defense-plans-could-delay-a-major-upgrade-to-stop-transaction-censorship/",
-    "published_at": "Fri, 27 Nov 2026 06:40:09 +0000",
-    "fetched_at": "2026-11-27T11:18:42.318401+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_57bb7f2dd005",
-    "source": "CryptoSlate",
-    "title": "USDT leads borrowing on four of six DeFi protocols examined by Europe’s banking watchdog",
-    "url": "https://cryptoslate.com/usdt-leads-borrowing-on-four-of-six-defi-protocols-examined-by-europes-banking-watchdog/",
-    "published_at": "Fri, 27 Nov 2026 04:20:14 +0000",
-    "fetched_at": "2026-11-27T11:18:42.318401+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_5265be6773a2",
-    "source": "Decrypt",
-    "title": "Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade",
-    "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
-    "published_at": "Fri, 27 Nov 2026 10:15:51 +0000",
-    "fetched_at": "2026-11-27T11:18:42.318401+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026112711",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,723,938,583 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-11-27T11:18:44.722263+00:00",
-    "used": false
-  },
-  {
     "id": "rss_03c1cbf97587",
     "source": "Cointelegraph Base",
     "title": "Trueo prediction market moves from Base to Ethereum",
@@ -1752,6 +1644,177 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-04T08:30:54.821835+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ec0369489b16",
+    "source": "Cointelegraph Base",
+    "title": "Tx launches USTX stablecoin to pull RWA liquidity onto its chain",
+    "url": "https://cointelegraph.com/news/tx-ustx-stablecoin-rwa-liquidity-chain?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Tue, 20 Oct 2026 12:30:00 +0000",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b530e61390b7",
+    "source": "CoinDesk",
+    "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+    "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+    "published_at": "Fri, 04 Dec 2026 15:10:31 +0000",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_65131ab01a9d",
+    "source": "CoinDesk",
+    "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
+    "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+    "published_at": "Fri, 04 Dec 2026 11:01:10 +0000",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_dc870c9eb451",
+    "source": "The Defiant",
+    "title": "Quantum Breaking Crypto? / Lido Launches Lending w. Muriel Médard & Izzy Passadis",
+    "url": "https://thedefiant.io/podcasts-and-videos/podcast/quantum-breaking-crypto-lido-launches-lending-w-muriel-medard-and-izzy-passadis",
+    "published_at": "Fri, 04 Dec 2026 17:29:24 GMT",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_200be9fdb132",
+    "source": "The Defiant",
+    "title": "Ethereum Foundation Urges Operators to Review Keys",
+    "url": "https://thedefiant.io/news/security/ethereum-foundation-urges-operators-to-review-keys",
+    "published_at": "Fri, 04 Dec 2026 17:06:10 GMT",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_9570ce9220bf",
+    "source": "The Defiant",
+    "title": "Ethereum’s Draft Moves Quantum Defenses Up a Fork",
+    "url": "https://thedefiant.io/news/blockchains/ethereum-s-draft-moves-quantum-defenses-up-a-fork",
+    "published_at": "Fri, 04 Dec 2026 17:05:48 GMT",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_2f474e1b81d6",
+    "source": "The Defiant",
+    "title": "Metaplanet Sets 15% Guideline for Possible Bitcoin Sales",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-sets-15-guideline-for-possible-bitcoin-sales",
+    "published_at": "Fri, 04 Dec 2026 17:05:18 GMT",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5f6fbc54ee11",
+    "source": "The Defiant",
+    "title": "StarkWare Targets Mid-January for Starknet Layer 1 Testnet",
+    "url": "https://thedefiant.io/news/blockchains/starkware-targets-mid-january-for-starknet-layer-1-testnet",
+    "published_at": "Fri, 04 Dec 2026 17:04:52 GMT",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3ea19f8a72e2",
+    "source": "The Defiant",
+    "title": "Espresso Links Bitcoin Test to Its Quantum Defense",
+    "url": "https://thedefiant.io/news/security/espresso-links-bitcoin-test-to-its-quantum-defense",
+    "published_at": "Fri, 04 Dec 2026 17:04:33 GMT",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_2c88c3459e2b",
+    "source": "The Defiant",
+    "title": "Osmosis Names Diffusion to Lead Protocol Development",
+    "url": "https://thedefiant.io/news/defi/osmosis-names-diffusion-to-lead-protocol-development",
+    "published_at": "Fri, 04 Dec 2026 16:56:37 GMT",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_523fed878f14",
+    "source": "The Defiant",
+    "title": "Kraken Launches After-Hours Stock Perps for US Traders",
+    "url": "https://thedefiant.io/converge/cefi/kraken-launches-after-hours-stock-perps-for-us-traders",
+    "published_at": "Fri, 04 Dec 2026 16:20:41 GMT",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a66ee5ea0197",
+    "source": "The Defiant",
+    "title": "Bitcoin Hovers Near $51,000 After 10% Selloff",
+    "url": "https://thedefiant.io/news/markets/bitcoin-hovers-near-51-000-after-10-selloff",
+    "published_at": "Fri, 04 Dec 2026 16:19:52 GMT",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_2b147436e9c3",
+    "source": "The Defiant",
+    "title": "Threshold Proposal Would Cut tBTC Bridge Operators to 10",
+    "url": "https://thedefiant.io/news/security/threshold-proposal-would-cut-tbtc-bridge-operators-to-10",
+    "published_at": "Fri, 04 Dec 2026 16:15:09 GMT",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_f69aa9a73183",
+    "source": "The Defiant",
+    "title": "Tech Firms Back Faster Post-Quantum Shift After AI Findings",
+    "url": "https://thedefiant.io/frontier/ai/tech-firms-back-faster-post-quantum-shift-after-ai-findings",
+    "published_at": "Fri, 04 Dec 2026 16:06:45 GMT",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_eb65b324000f",
+    "source": "The Defiant",
+    "title": "About 4,900 BTC Moves From 2009 and 2010 Addresses",
+    "url": "https://thedefiant.io/news/blockchains/about-4-900-btc-moves-from-2009-and-2010-addresses",
+    "published_at": "Fri, 04 Dec 2026 16:01:26 GMT",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_98552b49a565",
+    "source": "The Defiant",
+    "title": "CFTC Proposes New Rules for Direct Derivatives Clearing",
+    "url": "https://thedefiant.io/converge/regulation/cftc-proposes-new-rules-for-direct-derivatives-clearing",
+    "published_at": "Fri, 04 Dec 2026 16:00:46 GMT",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_489cb8473e0c",
+    "source": "The Defiant",
+    "title": "Mercado Bitcoin Targets Dec. 17 for Crypto Withdrawals",
+    "url": "https://thedefiant.io/news/hacks/mercado-bitcoin-targets-dec-17-for-crypto-withdrawals",
+    "published_at": "Fri, 04 Dec 2026 15:52:01 GMT",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_8504c483e250",
+    "source": "The Defiant",
+    "title": "Cosmos Hub Opens Onchain Vote to Slow ATOM Issuance",
+    "url": "https://thedefiant.io/news/blockchains/cosmos-hub-opens-onchain-vote-to-slow-atom-issuance",
+    "published_at": "Fri, 04 Dec 2026 15:25:12 GMT",
+    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026120417",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,032,251,694 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-04T17:51:20.974281+00:00",
     "used": false
   }
 ]
