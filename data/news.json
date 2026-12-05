@@ -1,50 +1,5 @@
 [
   {
-    "id": "rss_d1c6bc429b29",
-    "source": "Cointelegraph Base",
-    "title": "Base completes Cobalt upgrade, adds new tools for tokenized assets",
-    "url": "https://cointelegraph.com/news/base-cobalt-upgrade-tokenized-finance-b20-kyc?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Wed, 30 Sep 2026 19:00:00 +0000",
-    "fetched_at": "2026-11-28T19:53:00.499679+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_0bcd6f990876",
-    "source": "CoinDesk",
-    "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-    "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-    "published_at": "Sat, 28 Nov 2026 16:01:54 +0000",
-    "fetched_at": "2026-11-28T19:53:00.499679+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_f1ecf84491d3",
-    "source": "The Defiant",
-    "title": "World Liberty Says Binance Closed WLFI Futures Bets",
-    "url": "https://thedefiant.io/news/markets/world-liberty-says-binance-closed-wlfi-futures-bets",
-    "published_at": "Sat, 28 Nov 2026 12:50:21 GMT",
-    "fetched_at": "2026-11-28T19:53:00.499679+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_021e30cbac2e",
-    "source": "The Defiant",
-    "title": "BNB Chain Names Woori Bank in Planned Stablecoin Pilot",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/bnb-chain-names-woori-bank-in-planned-stablecoin-pilot",
-    "published_at": "Sat, 28 Nov 2026 12:10:34 GMT",
-    "fetched_at": "2026-11-28T19:53:00.499679+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026112819",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,620,262,587 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-11-28T19:53:02.573485+00:00",
-    "used": false
-  },
-  {
     "id": "rss_18d775190419",
     "source": "Cointelegraph Base",
     "title": "Base’s 1:1-backed tokenized equities launch ‘imminent,’ Pollak says",
@@ -1941,6 +1896,87 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-05T17:52:54.562965+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_50182f21cb62",
+    "source": "The Defiant",
+    "title": "OKX Plans Custody Changes After AI Cryptography Warning",
+    "url": "https://thedefiant.io/news/security/okx-plans-custody-changes-after-ai-cryptography-warning",
+    "published_at": "Sat, 05 Dec 2026 23:49:13 GMT",
+    "fetched_at": "2026-12-05T23:56:53.115728+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ecda4f39c969",
+    "source": "The Defiant",
+    "title": "Starknet’s STRK Jumps 67% as Bitcoin and Ether Slide",
+    "url": "https://thedefiant.io/news/markets/starknet-s-strk-jumps-67-as-bitcoin-and-ether-slide",
+    "published_at": "Sat, 05 Dec 2026 22:03:52 GMT",
+    "fetched_at": "2026-12-05T23:56:53.115728+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_4c130eefb1c7",
+    "source": "The Defiant",
+    "title": "Algorand Extends Rally to 71% in a Week as Bitcoin Sinks",
+    "url": "https://thedefiant.io/news/markets/algorand-extends-rally-to-71-in-a-week-as-bitcoin-sinks",
+    "published_at": "Sat, 05 Dec 2026 21:24:19 GMT",
+    "fetched_at": "2026-12-05T23:56:53.115728+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_9d637c07e0ec",
+    "source": "The Defiant",
+    "title": "Cloudflare Moves Its Post-Quantum Target Up to 2027",
+    "url": "https://thedefiant.io/frontier/technology/cloudflare-moves-its-post-quantum-target-up-to-2027",
+    "published_at": "Sat, 05 Dec 2026 20:01:26 GMT",
+    "fetched_at": "2026-12-05T23:56:53.115728+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c892efa95dd5",
+    "source": "The Defiant",
+    "title": "Bitcoin’s Realized Losses Hit Record $5B, Glassnode Says",
+    "url": "https://thedefiant.io/news/markets/bitcoin-s-realized-losses-hit-record-5b-glassnode-says",
+    "published_at": "Sat, 05 Dec 2026 19:54:52 GMT",
+    "fetched_at": "2026-12-05T23:56:53.115728+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_20efad603531",
+    "source": "The Defiant",
+    "title": "MI6 Chief Warns of AI Risks to Infrastructure and Cryptography",
+    "url": "https://thedefiant.io/frontier/ai/mi6-chief-warns-of-ai-risks-to-infrastructure-and-cryptography",
+    "published_at": "Sat, 05 Dec 2026 18:58:16 GMT",
+    "fetched_at": "2026-12-05T23:56:53.115728+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_051037822279",
+    "source": "The Defiant",
+    "title": "Matt Huang Urges Bitcoin to Plan Post-Quantum Shift",
+    "url": "https://thedefiant.io/news/security/matt-huang-urges-bitcoin-to-plan-post-quantum-shift",
+    "published_at": "Sat, 05 Dec 2026 18:12:23 GMT",
+    "fetched_at": "2026-12-05T23:56:53.115728+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_afea36a17a4d",
+    "source": "CryptoSlate",
+    "title": "Firelight drew nearly $45 million in requests to renew DeFi protection as XRP fell",
+    "url": "https://cryptoslate.com/firelight-drew-nearly-45-million-in-requests-to-renew-defi-protection-as-xrp-fell/",
+    "published_at": "Sat, 05 Dec 2026 23:30:00 +0000",
+    "fetched_at": "2026-12-05T23:56:53.115728+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026120523",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,587,879,603 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-05T23:56:55.755537+00:00",
     "used": false
   }
 ]
