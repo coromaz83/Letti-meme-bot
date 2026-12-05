@@ -1,131 +1,5 @@
 [
   {
-    "id": "rss_cdd30d1e6541",
-    "source": "Cointelegraph Base",
-    "title": "Ethereum, Base wallet standards talks fail, Ethlabs researcher says",
-    "url": "https://cointelegraph.com/news/ethereum-base-wallet-standards-collaboration-breaks?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Tue, 15 Sep 2026 09:40:27 +0000",
-    "fetched_at": "2026-11-28T02:54:53.595445+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_f1b056cb4dc9",
-    "source": "Cointelegraph Base",
-    "title": "Coinbase tokenized stocks go live on Base with Chainlink price feeds",
-    "url": "https://cointelegraph.com/news/coinbase-taps-chainlink-for-tokenized-stock-data-on-base?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Mon, 24 Aug 2026 19:11:48 +0000",
-    "fetched_at": "2026-11-28T02:54:53.595445+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_935f3b855f6e",
-    "source": "Cointelegraph Base",
-    "title": "Coinbase CEO touts agentic finance as Base tops 100M AI payments",
-    "url": "https://cointelegraph.com/news/coinbase-ceo-agentic-finance-base-100-million-aifi-transactions?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Mon, 27 Jul 2026 09:01:05 +0000",
-    "fetched_at": "2026-11-28T02:54:53.595445+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3f4a6d72768f",
-    "source": "Cointelegraph Base",
-    "title": "Base says sequencer bug caused back-to-back outages",
-    "url": "https://cointelegraph.com/news/base-post-mortem-reveals-sequencer-bug-behind-back-to-back-outages?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Sun, 28 Jun 2026 05:14:05 +0000",
-    "fetched_at": "2026-11-28T02:54:53.595445+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b1194184a5db",
-    "source": "Cointelegraph Base",
-    "title": "Coinbase's Base resumes block production after 2-hour outage",
-    "url": "https://cointelegraph.com/news/coinbases-blockchain-base-back-online-after-2-hour-outage?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Fri, 26 Jun 2026 05:10:44 +0000",
-    "fetched_at": "2026-11-28T02:54:53.595445+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_a2d6a9919072",
-    "source": "The Defiant",
-    "title": "Sky Allocates More SKY to Stakers, Cuts Vault Debt Limits",
-    "url": "https://thedefiant.io/news/defi/sky-allocates-more-sky-to-stakers-cuts-vault-debt-limits",
-    "published_at": "Sat, 28 Nov 2026 02:15:17 GMT",
-    "fetched_at": "2026-11-28T02:54:53.595445+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b6153e2b975f",
-    "source": "The Defiant",
-    "title": "Telegram Urges Users on Older iOS to Update iPhones",
-    "url": "https://thedefiant.io/news/security/telegram-urges-users-on-older-ios-to-update-iphones",
-    "published_at": "Fri, 27 Nov 2026 23:50:31 GMT",
-    "fetched_at": "2026-11-28T02:54:53.595445+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_cc2b609f57f3",
-    "source": "The Defiant",
-    "title": "Anza Urges Immediate Agave Upgrade on Solana Mainnet",
-    "url": "https://thedefiant.io/news/blockchains/anza-urges-immediate-agave-upgrade-on-solana-mainnet",
-    "published_at": "Fri, 27 Nov 2026 23:37:39 GMT",
-    "fetched_at": "2026-11-28T02:54:53.595445+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_d260a4b7df2c",
-    "source": "The Defiant",
-    "title": "SKY Rebounds 16% as Bitcoin and Crypto Market Slip",
-    "url": "https://thedefiant.io/news/tokens/sky-rebounds-16-as-bitcoin-and-crypto-market-slip",
-    "published_at": "Fri, 27 Nov 2026 22:29:08 GMT",
-    "fetched_at": "2026-11-28T02:54:53.595445+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_6fa2660c42a4",
-    "source": "The Defiant",
-    "title": "Block Discloses Proposed $442.5M Investor Settlement",
-    "url": "https://thedefiant.io/converge/regulation/block-discloses-proposed-442-5m-investor-settlement",
-    "published_at": "Fri, 27 Nov 2026 22:10:58 GMT",
-    "fetched_at": "2026-11-28T02:54:53.595445+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_08429e99197b",
-    "source": "The Defiant",
-    "title": "Babylon’s Reported Bitcoin Stake Falls 31% in a Day",
-    "url": "https://thedefiant.io/news/defi/babylon-s-reported-bitcoin-stake-falls-31-in-a-day",
-    "published_at": "Fri, 27 Nov 2026 21:51:27 GMT",
-    "fetched_at": "2026-11-28T02:54:53.595445+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_401c846d1762",
-    "source": "The Defiant",
-    "title": "World Liberty-Linked Wallet Swaps WETH and mETH for $20M in Stablecoins",
-    "url": "https://thedefiant.io/news/defi/world-liberty-linked-wallet-swaps-weth-and-meth-for-20m-in-stablecoins",
-    "published_at": "Fri, 27 Nov 2026 21:05:51 GMT",
-    "fetched_at": "2026-11-28T02:54:53.595445+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_340315b7db7f",
-    "source": "BlockWorks",
-    "title": "ETH derivatives reset and the next retail trade",
-    "url": "https://blockworks.com/news/eth-derivatives-reset",
-    "published_at": "2026-01-05T15:14:17.000Z",
-    "fetched_at": "2026-11-28T02:54:53.595445+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026112802",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,633,723,034 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-11-28T02:54:56.019476+00:00",
-    "used": false
-  },
-  {
     "id": "rss_c2999f1c4ac1",
     "source": "The Defiant",
     "title": "Dolomite’s USD1 Liquidity Thins After 24.6M Withdrawn",
@@ -1788,6 +1662,168 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-05T00:48:56.471000+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_03c1cbf97587",
+    "source": "Cointelegraph Base",
+    "title": "Trueo prediction market moves from Base to Ethereum",
+    "url": "https://cointelegraph.com/news/decentralized-prediction-market-trueo-to-move-from-base-to-ethereum?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Tue, 22 Sep 2026 04:03:00 +0000",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_288ca08dd5c4",
+    "source": "The Defiant",
+    "title": "Base Targets Q1 2027 for Quantum-Resistant Signatures",
+    "url": "https://thedefiant.io/news/blockchains/base-targets-q1-2027-for-quantum-resistant-signatures",
+    "published_at": "Sat, 05 Dec 2026 08:41:25 GMT",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c311810376ca",
+    "source": "The Defiant",
+    "title": "Binance Plans Cold-Wallet Move to Cut Quantum Risk",
+    "url": "https://thedefiant.io/news/security/binance-plans-cold-wallet-move-to-cut-quantum-risk",
+    "published_at": "Sat, 05 Dec 2026 08:38:18 GMT",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_463a51ac72b3",
+    "source": "The Defiant",
+    "title": "NFTStrategy Exploit Drains Three Vaults, 344 Chimpers Frozen",
+    "url": "https://thedefiant.io/news/hacks/nftstrategy-exploit-drains-three-vaults-344-chimpers-frozen",
+    "published_at": "Sat, 05 Dec 2026 08:23:08 GMT",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_92d5019627b6",
+    "source": "The Defiant",
+    "title": "Bitcoin Jumps Back Above $44,000 After Binance Multiyear Low",
+    "url": "https://thedefiant.io/news/markets/bitcoin-jumps-back-above-44-000-after-binance-multiyear-low",
+    "published_at": "Sat, 05 Dec 2026 08:16:57 GMT",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_1c86f98382ad",
+    "source": "The Defiant",
+    "title": "TSMC Says Arizona Investment Remains $265 Billion",
+    "url": "https://thedefiant.io/frontier/technology/tsmc-says-arizona-investment-remains-265-billion",
+    "published_at": "Sat, 05 Dec 2026 07:40:10 GMT",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_9ee3b45f162c",
+    "source": "The Defiant",
+    "title": "Monero Drops 24% as Bitcoin, Ether and Zcash Slide",
+    "url": "https://thedefiant.io/news/markets/monero-drops-24-as-bitcoin-ether-and-zcash-slide",
+    "published_at": "Sat, 05 Dec 2026 07:18:33 GMT",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5c62871b04a3",
+    "source": "The Defiant",
+    "title": "Cronos Holders Vote on Plan to Burn 50 Billion CRO",
+    "url": "https://thedefiant.io/news/tokens/cronos-holders-vote-on-plan-to-burn-50-billion-cro",
+    "published_at": "Sat, 05 Dec 2026 06:08:14 GMT",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_bc984fa2aa0b",
+    "source": "The Defiant",
+    "title": "AWS Brings Anthropic’s Claude Into Customer Data Centers",
+    "url": "https://thedefiant.io/frontier/ai/aws-brings-anthropic-s-claude-into-customer-data-centers",
+    "published_at": "Sat, 05 Dec 2026 05:10:58 GMT",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_aaa8aa3e8bca",
+    "source": "The Defiant",
+    "title": "OpenAI Research Chief Says It Has Not Proved P=BQP",
+    "url": "https://thedefiant.io/frontier/ai/openai-research-chief-says-it-has-not-proved-p-bqp",
+    "published_at": "Sat, 05 Dec 2026 04:43:31 GMT",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_1d8f762d05f7",
+    "source": "The Defiant",
+    "title": "Bitcoin Falls Below $42,000 Before Rebounding to $45,000",
+    "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-42-000-before-rebounding-to-45-000",
+    "published_at": "Sat, 05 Dec 2026 03:45:28 GMT",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a3fd7edbc2c9",
+    "source": "The Defiant",
+    "title": "Volmex’s Bitcoin Volatility Gauge Hits Record in Selloff",
+    "url": "https://thedefiant.io/news/markets/volmex-s-bitcoin-volatility-gauge-hits-record-in-selloff",
+    "published_at": "Sat, 05 Dec 2026 03:33:46 GMT",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5604418a7cc5",
+    "source": "The Defiant",
+    "title": "OKX Offers $10 Million or More for Proposed Quantum Fund",
+    "url": "https://thedefiant.io/news/security/okx-offers-10-million-or-more-for-proposed-quantum-fund",
+    "published_at": "Sat, 05 Dec 2026 03:12:07 GMT",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_95669a8fdbc7",
+    "source": "The Defiant",
+    "title": "Tether’s USDT Retakes No. 2 From Ether in Crypto Selloff",
+    "url": "https://thedefiant.io/news/markets/tether-s-usdt-retakes-no-2-from-ether-in-crypto-selloff",
+    "published_at": "Sat, 05 Dec 2026 01:53:27 GMT",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_18b53c0a95d1",
+    "source": "The Defiant",
+    "title": "Liquidators Receive About 40,287 WETH From Two Aave Loans",
+    "url": "https://thedefiant.io/news/defi/liquidators-receive-about-40-287-weth-from-two-aave-loans",
+    "published_at": "Sat, 05 Dec 2026 01:30:21 GMT",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_0dfd6c53f959",
+    "source": "The Defiant",
+    "title": "Crypto Market Sheds $257 Billion as Bitcoin Drops 17%",
+    "url": "https://thedefiant.io/news/markets/crypto-market-sheds-257-billion-as-bitcoin-drops-17",
+    "published_at": "Sat, 05 Dec 2026 01:22:23 GMT",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_fb6d2047fc65",
+    "source": "CryptoSlate",
+    "title": "Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount",
+    "url": "https://cryptoslate.com/ethereums-anti-censorship-upgrade-loses-support-from-two-of-its-own-authors-as-quantum-concerns-mount/",
+    "published_at": "Sat, 05 Dec 2026 06:30:07 +0000",
+    "fetched_at": "2026-12-05T08:55:29.689766+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026120508",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,634,838,469 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-05T08:55:32.171533+00:00",
     "used": false
   }
 ]
