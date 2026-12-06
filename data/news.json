@@ -1,41 +1,5 @@
 [
   {
-    "id": "rss_b5066bf538c2",
-    "source": "The Defiant",
-    "title": "Bitcoin Heads for Its Worst Month Since June 2022",
-    "url": "https://thedefiant.io/news/markets/bitcoin-heads-for-its-worst-month-since-june-2022",
-    "published_at": "Sun, 29 Nov 2026 17:47:18 GMT",
-    "fetched_at": "2026-11-29T18:09:38.075221+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_0b7096447b0b",
-    "source": "The Defiant",
-    "title": "Samsung Wallet Supports USDC on Both Solana and Sui",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/samsung-wallet-supports-usdc-on-both-solana-and-sui",
-    "published_at": "Sun, 29 Nov 2026 15:09:33 GMT",
-    "fetched_at": "2026-11-29T18:09:38.075221+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_a0cc460fb205",
-    "source": "The Defiant",
-    "title": "MSCI to Drop Strategy From Key Indexes at Monday’s Close",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/msci-to-drop-strategy-from-key-indexes-at-monday-s-close",
-    "published_at": "Sun, 29 Nov 2026 11:21:19 GMT",
-    "fetched_at": "2026-11-29T18:09:38.075221+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026112918",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,641,593,589 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-11-29T18:09:39.506645+00:00",
-    "used": false
-  },
-  {
     "id": "rss_ebd7c912e55e",
     "source": "Cointelegraph Base",
     "title": "BNB Chain crosses $1B in tokenized stocks, ETFs as market hits $3.7B",
@@ -2004,6 +1968,168 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-06T16:31:52.975643+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_fd51f50486c0",
+    "source": "The Defiant",
+    "title": "Bebop Says $5.24 Million Frozen After Dec. 5 Exploit",
+    "url": "https://thedefiant.io/news/hacks/bebop-says-5-24-million-frozen-after-dec-5-exploit",
+    "published_at": "Sun, 06 Dec 2026 21:29:09 GMT",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_13faa963fc1b",
+    "source": "The Defiant",
+    "title": "Bitcoin Rebounds After 30.5% Slide in Less Than Three Days",
+    "url": "https://thedefiant.io/news/markets/bitcoin-rebounds-after-30-5-slide-in-less-than-three-days",
+    "published_at": "Sun, 06 Dec 2026 21:06:04 GMT",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a228ee7fe89b",
+    "source": "The Defiant",
+    "title": "Sui Testnet Patch Prepares Post-Quantum Mainnet Signing",
+    "url": "https://thedefiant.io/news/blockchains/sui-testnet-patch-prepares-post-quantum-mainnet-signing",
+    "published_at": "Sun, 06 Dec 2026 20:09:24 GMT",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_f2316172a786",
+    "source": "The Defiant",
+    "title": "Ledger CTO Challenges Ethereum’s BN254 Security Warning",
+    "url": "https://thedefiant.io/news/security/ledger-cto-challenges-ethereum-s-bn254-security-warning",
+    "published_at": "Sun, 06 Dec 2026 18:18:34 GMT",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ba2b9f2f48a3",
+    "source": "The Defiant",
+    "title": "Glassnode’s Bitcoin Holder Breakdown Assigns About 30% of Dec. 5 Realized Losses to Long-Term Cohort",
+    "url": "https://thedefiant.io/news/markets/glassnode-s-bitcoin-holder-breakdown-assigns-about-30-of-dec-5-realized-losses-to-long-term-coho",
+    "published_at": "Sun, 06 Dec 2026 17:31:50 GMT",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3b427f24f8ef",
+    "source": "The Defiant",
+    "title": "Fidelity Files for US Spot Hyperliquid and NEAR Funds",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/fidelity-files-for-us-spot-hyperliquid-and-near-funds",
+    "published_at": "Sun, 06 Dec 2026 17:21:15 GMT",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_4e744d062504",
+    "source": "The Defiant",
+    "title": "Stargate’s Official STG-to-ZRO Redemption Ends Dec. 15",
+    "url": "https://thedefiant.io/news/defi/stargate-s-official-stg-to-zro-redemption-ends-dec-15",
+    "published_at": "Sun, 06 Dec 2026 17:19:21 GMT",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_4b732394fedb",
+    "source": "The Defiant",
+    "title": "Fields Model’s Yi-Chia Chen Wins First ARC-AGI Grand Prize",
+    "url": "https://thedefiant.io/frontier/ai/fields-model-s-yi-chia-chen-wins-first-arc-agi-grand-prize",
+    "published_at": "Sun, 06 Dec 2026 17:18:09 GMT",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_407e496cf3bf",
+    "source": "The Defiant",
+    "title": "TON Core Targets Two Weeks for Post-Quantum Wallet Keys",
+    "url": "https://thedefiant.io/news/security/ton-core-targets-two-weeks-for-post-quantum-wallet-keys",
+    "published_at": "Sun, 06 Dec 2026 17:12:43 GMT",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_aa6975505b8a",
+    "source": "The Defiant",
+    "title": "Sky Proposal Would Limit Foundation SKY Sales and Votes",
+    "url": "https://thedefiant.io/news/defi/sky-proposal-would-limit-foundation-sky-sales-and-votes",
+    "published_at": "Sun, 06 Dec 2026 17:12:10 GMT",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_62792c032ebc",
+    "source": "The Defiant",
+    "title": "Ethereum Foundation Puts Quantum and AI Defenses First",
+    "url": "https://thedefiant.io/news/security/ethereum-foundation-puts-quantum-and-ai-defenses-first",
+    "published_at": "Sun, 06 Dec 2026 17:10:07 GMT",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_f069a0b34f4d",
+    "source": "The Defiant",
+    "title": "OpenAI Puts Revenue Ahead of User Growth in IPO Prep: CNBC",
+    "url": "https://thedefiant.io/frontier/ai/openai-puts-revenue-ahead-of-user-growth-in-ipo-prep-cnbc",
+    "published_at": "Sun, 06 Dec 2026 17:07:04 GMT",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_86769a32649f",
+    "source": "The Defiant",
+    "title": "Radiant Says DOE Cleared Its Kaleidos Reactor for Startup",
+    "url": "https://thedefiant.io/frontier/technology/radiant-says-doe-cleared-its-kaleidos-reactor-for-startup",
+    "published_at": "Sun, 06 Dec 2026 17:06:38 GMT",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3093c3979545",
+    "source": "The Defiant",
+    "title": "OpenAI, Anthropic Face Risk of AI Model Theft, FT Says",
+    "url": "https://thedefiant.io/frontier/ai/openai-anthropic-face-risk-of-ai-model-theft-ft-says",
+    "published_at": "Sun, 06 Dec 2026 17:06:18 GMT",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a9f3594eb284",
+    "source": "The Defiant",
+    "title": "Samsung in Talks to Buy Modexus for $15 Billion: Report",
+    "url": "https://thedefiant.io/frontier/technology/samsung-in-talks-to-buy-modexus-for-15-billion-report",
+    "published_at": "Sun, 06 Dec 2026 17:05:52 GMT",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_10302dcc407d",
+    "source": "CryptoSlate",
+    "title": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
+    "url": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/",
+    "published_at": "Sun, 06 Dec 2026 21:10:09 +0000",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a5ce11d30cf8",
+    "source": "CryptoSlate",
+    "title": "Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits",
+    "url": "https://cryptoslate.com/rocket-pools-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-exits/",
+    "published_at": "Sun, 06 Dec 2026 19:10:17 +0000",
+    "fetched_at": "2026-12-06T23:10:44.930575+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026120623",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,658,426,665 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-06T23:10:46.998869+00:00",
     "used": false
   }
 ]
