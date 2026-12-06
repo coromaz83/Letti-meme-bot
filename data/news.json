@@ -1,59 +1,5 @@
 [
   {
-    "id": "rss_18d775190419",
-    "source": "Cointelegraph Base",
-    "title": "Base’s 1:1-backed tokenized equities launch ‘imminent,’ Pollak says",
-    "url": "https://cointelegraph.com/news/bases-tokenized-equities-imminent-pollak?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Tue, 21 Jul 2026 07:06:12 +0000",
-    "fetched_at": "2026-11-29T01:10:26.861882+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_53692af94081",
-    "source": "The Defiant",
-    "title": "Fluid Restores Swaps on All Smart Collateral Pools",
-    "url": "https://thedefiant.io/news/security/fluid-restores-swaps-on-all-smart-collateral-pools",
-    "published_at": "Sat, 28 Nov 2026 23:48:12 GMT",
-    "fetched_at": "2026-11-29T01:10:26.861882+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b73fb4329894",
-    "source": "The Defiant",
-    "title": "World Liberty Says It Lowered WLFI Liquidation Price",
-    "url": "https://thedefiant.io/news/defi/world-liberty-says-it-lowered-wlfi-liquidation-price",
-    "published_at": "Sat, 28 Nov 2026 20:39:17 GMT",
-    "fetched_at": "2026-11-29T01:10:26.861882+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_30f95fee3d03",
-    "source": "CryptoSlate",
-    "title": "Tether burned 4 billion USDT. Global circulation fell by 491 million that day",
-    "url": "https://cryptoslate.com/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day/",
-    "published_at": "Sun, 29 Nov 2026 00:30:10 +0000",
-    "fetched_at": "2026-11-29T01:10:26.861882+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_2dc5e12d0cb6",
-    "source": "CryptoSlate",
-    "title": "Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink",
-    "url": "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
-    "published_at": "Sat, 28 Nov 2026 20:00:13 +0000",
-    "fetched_at": "2026-11-29T01:10:26.861882+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026112901",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,613,907,701 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-11-29T01:10:29.306350+00:00",
-    "used": false
-  },
-  {
     "id": "rss_e4a74865f770",
     "source": "The Defiant",
     "title": "Binance Plans Dec. 1 Launch for Hong Kong Stock Trading",
@@ -1977,6 +1923,42 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-05T23:56:55.755537+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d1c6bc429b29",
+    "source": "Cointelegraph Base",
+    "title": "Base completes Cobalt upgrade, adds new tools for tokenized assets",
+    "url": "https://cointelegraph.com/news/base-cobalt-upgrade-tokenized-finance-b20-kyc?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Wed, 30 Sep 2026 19:00:00 +0000",
+    "fetched_at": "2026-12-06T07:13:15.393689+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c603aa4540b9",
+    "source": "The Defiant",
+    "title": "Morpho Sees $118 Million in cbBTC Seized in a Day",
+    "url": "https://thedefiant.io/news/defi/morpho-sees-118-million-in-cbbtc-seized-in-a-day",
+    "published_at": "Sun, 06 Dec 2026 02:47:50 GMT",
+    "fetched_at": "2026-12-06T07:13:15.393689+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a733f8a7f8c9",
+    "source": "CryptoSlate",
+    "title": "Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans",
+    "url": "https://cryptoslate.com/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-closing-loans/",
+    "published_at": "Sun, 06 Dec 2026 04:30:35 +0000",
+    "fetched_at": "2026-12-06T07:13:15.393689+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026120607",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,591,529,116 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-06T07:13:17.749567+00:00",
     "used": false
   }
 ]
