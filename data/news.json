@@ -1,86 +1,5 @@
 [
   {
-    "id": "rss_e4a74865f770",
-    "source": "The Defiant",
-    "title": "Binance Plans Dec. 1 Launch for Hong Kong Stock Trading",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/binance-plans-dec-1-launch-for-hong-kong-stock-trading",
-    "published_at": "Sun, 29 Nov 2026 06:11:56 GMT",
-    "fetched_at": "2026-11-29T09:18:26.295797+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_e59e4d4330c8",
-    "source": "The Defiant",
-    "title": "Pots Money Pool Loses 5.72 Million USDT in Two Trades",
-    "url": "https://thedefiant.io/news/hacks/pots-money-pool-loses-5-72-million-usdt-in-two-trades",
-    "published_at": "Sun, 29 Nov 2026 05:11:27 GMT",
-    "fetched_at": "2026-11-29T09:18:26.295797+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_09b2843a600c",
-    "source": "The Defiant",
-    "title": "Five US Exchanges Target Dec. 6 for Overnight Trading",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/five-us-exchanges-target-dec-6-for-overnight-trading",
-    "published_at": "Sun, 29 Nov 2026 01:28:06 GMT",
-    "fetched_at": "2026-11-29T09:18:26.295797+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_1bef4def922f",
-    "source": "The Defiant",
-    "title": "FT Reports Russian Investor’s Multibillion-Dollar Tether Stake",
-    "url": "https://thedefiant.io/converge/cefi/ft-reports-russian-investor-s-multibillion-dollar-tether-stake",
-    "published_at": "Sun, 29 Nov 2026 01:27:42 GMT",
-    "fetched_at": "2026-11-29T09:18:26.295797+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_651e26e1a303",
-    "source": "The Defiant",
-    "title": "US Army Seeks Power Bids, With Data Centers Optional",
-    "url": "https://thedefiant.io/frontier/ai/us-army-seeks-power-bids-with-data-centers-optional",
-    "published_at": "Sun, 29 Nov 2026 01:27:22 GMT",
-    "fetched_at": "2026-11-29T09:18:26.295797+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3b9d2f1df301",
-    "source": "The Defiant",
-    "title": "Bedrock uniBTC’s Reported TVL Halves on DefiLlama",
-    "url": "https://thedefiant.io/news/defi/bedrock-unibtc-s-reported-tvl-halves-on-defillama",
-    "published_at": "Sun, 29 Nov 2026 01:27:06 GMT",
-    "fetched_at": "2026-11-29T09:18:26.295797+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_4c1f4e4d8b9e",
-    "source": "The Defiant",
-    "title": "SKY Erases Its Three-Hour Rally on Coinbase and Gate",
-    "url": "https://thedefiant.io/news/tokens/sky-erases-its-three-hour-rally-on-coinbase-and-gate",
-    "published_at": "Sun, 29 Nov 2026 01:14:44 GMT",
-    "fetched_at": "2026-11-29T09:18:26.295797+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b5b0339eaaf7",
-    "source": "CryptoSlate",
-    "title": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
-    "url": "https://cryptoslate.com/grayscale-ethereum-etf-cash-redemptions-staked-ether/",
-    "published_at": "Sun, 29 Nov 2026 08:30:14 +0000",
-    "fetched_at": "2026-11-29T09:18:26.295797+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026112909",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,607,310,219 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-11-29T09:18:28.789308+00:00",
-    "used": false
-  },
-  {
     "id": "rss_b5066bf538c2",
     "source": "The Defiant",
     "title": "Bitcoin Heads for Its Worst Month Since June 2022",
@@ -1959,6 +1878,132 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-06T07:13:17.749567+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_18d775190419",
+    "source": "Cointelegraph Base",
+    "title": "Base’s 1:1-backed tokenized equities launch ‘imminent,’ Pollak says",
+    "url": "https://cointelegraph.com/news/bases-tokenized-equities-imminent-pollak?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Tue, 21 Jul 2026 07:06:12 +0000",
+    "fetched_at": "2026-12-06T16:31:50.397916+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_816c39b186bf",
+    "source": "The Defiant",
+    "title": "Blanche Says DOJ Has No Evidence of Nvidia or Huang Crimes",
+    "url": "https://thedefiant.io/frontier/ai/blanche-says-doj-has-no-evidence-of-nvidia-or-huang-crimes",
+    "published_at": "Sun, 06 Dec 2026 15:50:54 GMT",
+    "fetched_at": "2026-12-06T16:31:50.397916+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_0060518e2796",
+    "source": "The Defiant",
+    "title": "Binance-Listed Cold Wallets Receive Over 273,500 BTC",
+    "url": "https://thedefiant.io/news/security/binance-listed-cold-wallets-receive-over-273-500-btc",
+    "published_at": "Sun, 06 Dec 2026 15:47:49 GMT",
+    "fetched_at": "2026-12-06T16:31:50.397916+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_cb57f1ac615e",
+    "source": "The Defiant",
+    "title": "US Sought Pause on AI Research Into Breaking Encryption: Axios",
+    "url": "https://thedefiant.io/frontier/ai/us-sought-pause-on-ai-research-into-breaking-encryption-axios",
+    "published_at": "Sun, 06 Dec 2026 14:31:53 GMT",
+    "fetched_at": "2026-12-06T16:31:50.397916+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_09a48c35f4ab",
+    "source": "The Defiant",
+    "title": "Ethereum Foundation Urges Tornado Cash Withdrawals",
+    "url": "https://thedefiant.io/news/security/ethereum-foundation-urges-tornado-cash-withdrawals",
+    "published_at": "Sun, 06 Dec 2026 14:22:15 GMT",
+    "fetched_at": "2026-12-06T16:31:50.397916+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ab1b363d2b08",
+    "source": "The Defiant",
+    "title": "Aave USDC Borrow Rate Rises After 350 Million Exit",
+    "url": "https://thedefiant.io/news/defi/aave-usdc-borrow-rate-rises-after-350-million-exit",
+    "published_at": "Sun, 06 Dec 2026 14:18:20 GMT",
+    "fetched_at": "2026-12-06T16:31:50.397916+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_496845527b1b",
+    "source": "The Defiant",
+    "title": "Bitcoin Rebounds Above $47,000, Ether Rises Nearly 17%",
+    "url": "https://thedefiant.io/news/markets/bitcoin-rebounds-above-47-000-ether-rises-nearly-17",
+    "published_at": "Sun, 06 Dec 2026 12:52:54 GMT",
+    "fetched_at": "2026-12-06T16:31:50.397916+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_de4e0250af33",
+    "source": "The Defiant",
+    "title": "Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
+    "url": "https://thedefiant.io/news/hacks/blockaid-estimates-dory-exploit-on-arbitrum-at-2-31-million",
+    "published_at": "Sun, 06 Dec 2026 12:07:12 GMT",
+    "fetched_at": "2026-12-06T16:31:50.397916+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_73bd5f55edd4",
+    "source": "The Defiant",
+    "title": "Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade",
+    "url": "https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade",
+    "published_at": "Sun, 06 Dec 2026 10:16:06 GMT",
+    "fetched_at": "2026-12-06T16:31:50.397916+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_f38cad26422a",
+    "source": "The Defiant",
+    "title": "ZODL Says Zcash Security Shouldn’t Be Put to a Vote",
+    "url": "https://thedefiant.io/news/blockchains/zodl-says-zcash-security-shouldn-t-be-put-to-a-vote",
+    "published_at": "Sun, 06 Dec 2026 09:53:31 GMT",
+    "fetched_at": "2026-12-06T16:31:50.397916+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d41fc262f1db",
+    "source": "The Defiant",
+    "title": "Galaxy Links Early Bitcoin Moves to Craig Wright Rebuttal",
+    "url": "https://thedefiant.io/news/blockchains/galaxy-links-early-bitcoin-moves-to-craig-wright-rebuttal",
+    "published_at": "Sun, 06 Dec 2026 09:46:56 GMT",
+    "fetched_at": "2026-12-06T16:31:50.397916+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_66c77b630f63",
+    "source": "The Defiant",
+    "title": "Tether’s Cushion May Be Down to $2–3B, Galaxy’s Thorn Says",
+    "url": "https://thedefiant.io/news/markets/tether-s-cushion-may-be-down-to-2-3b-galaxy-s-thorn-says",
+    "published_at": "Sun, 06 Dec 2026 07:26:05 GMT",
+    "fetched_at": "2026-12-06T16:31:50.397916+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_892f20d93890",
+    "source": "Decrypt",
+    "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+    "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+    "published_at": "Sun, 06 Dec 2026 15:18:20 +0000",
+    "fetched_at": "2026-12-06T16:31:50.397916+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026120616",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,633,536,102 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-06T16:31:52.975643+00:00",
     "used": false
   }
 ]
