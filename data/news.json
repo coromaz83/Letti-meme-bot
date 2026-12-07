@@ -1,59 +1,5 @@
 [
   {
-    "id": "rss_ebd7c912e55e",
-    "source": "Cointelegraph Base",
-    "title": "BNB Chain crosses $1B in tokenized stocks, ETFs as market hits $3.7B",
-    "url": "https://cointelegraph.com/markets/bnb-chain-1-billion-tokenized-assets-market-3-7-billion?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Fri, 02 Oct 2026 11:40:21 +0000",
-    "fetched_at": "2026-11-30T00:40:12.426461+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_7e6de38d116e",
-    "source": "The Defiant",
-    "title": "Bitcoin Posts Eighth Straight Weekly Loss, Ends Below $60,000",
-    "url": "https://thedefiant.io/news/markets/bitcoin-posts-eighth-straight-weekly-loss-ends-below-60-000",
-    "published_at": "Mon, 30 Nov 2026 00:39:18 GMT",
-    "fetched_at": "2026-11-30T00:40:12.426461+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_dc40b45ae154",
-    "source": "The Defiant",
-    "title": "Huawei Convicted in US Sanctions and Fraud Case",
-    "url": "https://thedefiant.io/frontier/regulation/huawei-convicted-in-us-sanctions-and-fraud-case",
-    "published_at": "Sun, 29 Nov 2026 22:54:36 GMT",
-    "fetched_at": "2026-11-30T00:40:12.426461+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_64aa168064fd",
-    "source": "The Defiant",
-    "title": "Cryptographers Form Group to Advise on Disclosing Breaks",
-    "url": "https://thedefiant.io/news/security/cryptographers-form-group-to-advise-on-disclosing-breaks",
-    "published_at": "Sun, 29 Nov 2026 22:43:05 GMT",
-    "fetched_at": "2026-11-30T00:40:12.426461+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_eaa95c0848ce",
-    "source": "CryptoSlate",
-    "title": "Tether converts pre-funded warrants into nearly 120 million Rumble shares",
-    "url": "https://cryptoslate.com/tether-converts-pre-funded-warrants-into-nearly-120-million-rumble-shares/",
-    "published_at": "Mon, 30 Nov 2026 00:10:54 +0000",
-    "fetched_at": "2026-11-30T00:40:12.426461+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026113000",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,622,513,653 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-11-30T00:40:15.186831+00:00",
-    "used": false
-  },
-  {
     "id": "rss_db668e8ffd55",
     "source": "The Defiant",
     "title": "598.5 BTC From Liquid’s September Hack Moves Again",
@@ -2130,6 +2076,87 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-06T23:10:46.998869+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_0469a422fed0",
+    "source": "The Defiant",
+    "title": "Amodei Would Back a Verifiable Global AI Pause if China Joins",
+    "url": "https://thedefiant.io/frontier/ai/amodei-would-back-a-verifiable-global-ai-pause-if-china-joins",
+    "published_at": "Mon, 07 Dec 2026 04:17:28 GMT",
+    "fetched_at": "2026-12-07T04:29:49.658920+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_fdfd398d775a",
+    "source": "The Defiant",
+    "title": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security",
+    "url": "https://thedefiant.io/news/security/buterin-says-ethereum-is-fast-tracking-hash-based-security",
+    "published_at": "Mon, 07 Dec 2026 02:17:59 GMT",
+    "fetched_at": "2026-12-07T04:29:49.658920+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b27cd4604b3c",
+    "source": "The Defiant",
+    "title": "Taiwan Stocks Fall 5% Early After Nvidia Discloses Shipment Review",
+    "url": "https://thedefiant.io/frontier/markets/taiwan-stocks-fall-5-early-after-nvidia-discloses-shipment-review",
+    "published_at": "Mon, 07 Dec 2026 01:51:58 GMT",
+    "fetched_at": "2026-12-07T04:29:49.658920+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d7ca13a6947e",
+    "source": "The Defiant",
+    "title": "Kairos Traces 9.7% of Reactivated BTC to Exchanges",
+    "url": "https://thedefiant.io/news/markets/kairos-traces-9-7-of-reactivated-btc-to-exchanges",
+    "published_at": "Mon, 07 Dec 2026 00:54:48 GMT",
+    "fetched_at": "2026-12-07T04:29:49.658920+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_35a7318b4568",
+    "source": "The Defiant",
+    "title": "DOJ Probes Alice Huang Over Foreign Agent Laws: CBS",
+    "url": "https://thedefiant.io/frontier/regulation/doj-probes-alice-huang-over-foreign-agent-laws-cbs",
+    "published_at": "Mon, 07 Dec 2026 00:52:52 GMT",
+    "fetched_at": "2026-12-07T04:29:49.658920+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_7534f37c26bf",
+    "source": "The Defiant",
+    "title": "Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run",
+    "url": "https://thedefiant.io/news/markets/bitcoin-posts-ninth-straight-weekly-loss-tying-2022-run",
+    "published_at": "Mon, 07 Dec 2026 00:43:19 GMT",
+    "fetched_at": "2026-12-07T04:29:49.658920+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_314c16d0c5ef",
+    "source": "The Defiant",
+    "title": "Ethlabs Maps a Path to Post-Quantum Ethereum Accounts",
+    "url": "https://thedefiant.io/news/security/ethlabs-maps-a-path-to-post-quantum-ethereum-accounts",
+    "published_at": "Mon, 07 Dec 2026 00:32:41 GMT",
+    "fetched_at": "2026-12-07T04:29:49.658920+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_53f7104f7bbb",
+    "source": "The Defiant",
+    "title": "US Ether ETF Net Outflows Hit $957 Million in 14 Sessions",
+    "url": "https://thedefiant.io/news/markets/us-ether-etf-net-outflows-hit-957-million-in-14-sessions",
+    "published_at": "Sun, 06 Dec 2026 23:27:25 GMT",
+    "fetched_at": "2026-12-07T04:29:49.658920+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026120704",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,689,869,555 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-07T04:29:52.426611+00:00",
     "used": false
   }
 ]
