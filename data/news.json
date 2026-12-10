@@ -2482,5 +2482,203 @@
     "published_at": "",
     "fetched_at": "2026-12-09T16:19:52.141265+00:00",
     "used": false
+  },
+  {
+    "id": "rss_684c360e16a2",
+    "source": "CoinDesk",
+    "title": "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect",
+    "url": "https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect",
+    "published_at": "Wed, 09 Dec 2026 18:35:33 +0000",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_df3f383a5299",
+    "source": "CoinDesk",
+    "title": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board",
+    "url": "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board",
+    "published_at": "Wed, 09 Dec 2026 17:23:14 +0000",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_00df5e112b1a",
+    "source": "The Defiant",
+    "title": "Tectonic Winds Down, Sets January Repayment Deadline",
+    "url": "https://thedefiant.io/news/defi/tectonic-winds-down-sets-january-repayment-deadline",
+    "published_at": "Thu, 10 Dec 2026 04:09:38 GMT",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_2c0b684d3013",
+    "source": "The Defiant",
+    "title": "EU Reaches Deal on Digital Euro and Cash Safeguards",
+    "url": "https://thedefiant.io/converge/regulation/eu-reaches-deal-on-digital-euro-and-cash-safeguards",
+    "published_at": "Thu, 10 Dec 2026 02:40:41 GMT",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_dd3a3f92985b",
+    "source": "The Defiant",
+    "title": "Solana Mainnet to Require sBPFv3 for Program Deploys",
+    "url": "https://thedefiant.io/news/blockchains/solana-mainnet-to-require-sbpfv3-for-program-deploys",
+    "published_at": "Thu, 10 Dec 2026 02:34:02 GMT",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_12cd393f8505",
+    "source": "The Defiant",
+    "title": "CrowdStrike Warns of Key Theft in Global ASP.NET Attacks",
+    "url": "https://thedefiant.io/frontier/technology/crowdstrike-warns-of-key-theft-in-global-asp-net-attacks",
+    "published_at": "Thu, 10 Dec 2026 00:54:24 GMT",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ebf717d9937d",
+    "source": "The Defiant",
+    "title": "Polymarket Lists Perps on Perplexity, Cognition and Anduril",
+    "url": "https://thedefiant.io/news/defi/polymarket-lists-perps-on-perplexity-cognition-and-anduril",
+    "published_at": "Wed, 09 Dec 2026 23:03:08 GMT",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_1486ef7853c2",
+    "source": "The Defiant",
+    "title": "Rivian Plans to Bring Claude to Its In-Car Assistant",
+    "url": "https://thedefiant.io/frontier/ai/rivian-plans-to-bring-claude-to-its-in-car-assistant",
+    "published_at": "Wed, 09 Dec 2026 22:48:39 GMT",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_376b252bf9a5",
+    "source": "The Defiant",
+    "title": "Asterium Prepares to List Tokens Backed by Uzbek Equities on Its Proprietary Mirasmanda Blockchain",
+    "url": "https://thedefiant.io/news/tradfi-and-fintech/asterium-list-tokens-backed-uzbek-equities-mirasmanda-blockchain",
+    "published_at": "Wed, 09 Dec 2026 22:09:41 GMT",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_2189f6bf6751",
+    "source": "The Defiant",
+    "title": "Nvidia Files Delayed 10-Q, Discloses Government Probes",
+    "url": "https://thedefiant.io/frontier/technology/nvidia-files-delayed-10-q-discloses-government-probes",
+    "published_at": "Wed, 09 Dec 2026 22:04:52 GMT",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_09c501b0751b",
+    "source": "The Defiant",
+    "title": "Nvidia Cuts Jensen Huang’s Base Salary to $1 After Benefit Deductions",
+    "url": "https://thedefiant.io/frontier/ai/nvidia-cuts-jensen-huang-s-base-salary-to-1-after-benefit-deductions",
+    "published_at": "Wed, 09 Dec 2026 21:57:47 GMT",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e9349f01058f",
+    "source": "The Defiant",
+    "title": "Nvidia Files Delayed 10-Q, Warns of Possible Export Fines",
+    "url": "https://thedefiant.io/frontier/technology/nvidia-files-delayed-10-q-warns-of-possible-export-fines",
+    "published_at": "Wed, 09 Dec 2026 21:49:33 GMT",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_4e0d1882298f",
+    "source": "The Defiant",
+    "title": "Amca Raises $960 Million to Redesign Hard-to-Source Parts",
+    "url": "https://thedefiant.io/frontier/technology/amca-raises-960-million-to-redesign-hard-to-source-parts",
+    "published_at": "Wed, 09 Dec 2026 21:44:54 GMT",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c8f9c6f8212b",
+    "source": "The Defiant",
+    "title": "Ethereum Foundation Publishes Post-Quantum Signing Spec",
+    "url": "https://thedefiant.io/news/infrastructure/ethereum-foundation-publishes-post-quantum-signing-spec",
+    "published_at": "Wed, 09 Dec 2026 21:37:45 GMT",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_60fc1e7a2718",
+    "source": "The Defiant",
+    "title": "Broadcom Sees $38.7 Billion Quarter as AI Chip Sales Rise",
+    "url": "https://thedefiant.io/frontier/ai/broadcom-sees-38-7-billion-quarter-as-ai-chip-sales-rise",
+    "published_at": "Wed, 09 Dec 2026 21:29:17 GMT",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_cdfcfa9a6220",
+    "source": "The Defiant",
+    "title": "OpenAI Estimates the Footprint of ChatGPT and Codex Queries",
+    "url": "https://thedefiant.io/frontier/ai/openai-estimates-the-footprint-of-chatgpt-and-codex-queries",
+    "published_at": "Wed, 09 Dec 2026 21:18:40 GMT",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_9a0c34efa2a0",
+    "source": "The Defiant",
+    "title": "BoursoBank Plans Direct Crypto Trading in 2027: Report",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/boursobank-plans-direct-crypto-trading-in-2027-report",
+    "published_at": "Wed, 09 Dec 2026 21:18:01 GMT",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_125c76dbc651",
+    "source": "CryptoSlate",
+    "title": "Tether’s Ethena deal faces a cash-out test for USDe holders",
+    "url": "https://cryptoslate.com/tethers-ethena-deal-faces-a-cash-out-test-for-usde-holders/",
+    "published_at": "Thu, 10 Dec 2026 02:50:56 +0000",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_fa377743d03b",
+    "source": "Decrypt",
+    "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+    "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+    "published_at": "Wed, 09 Dec 2026 20:46:04 +0000",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_7b23fb81e44e",
+    "source": "Decrypt",
+    "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+    "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+    "published_at": "Wed, 09 Dec 2026 19:46:03 +0000",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_38c56c4f1505",
+    "source": "Decrypt",
+    "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+    "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+    "published_at": "Wed, 09 Dec 2026 19:28:03 +0000",
+    "fetched_at": "2026-12-10T06:23:24.255262+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026121006",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,826,020,114 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-10T06:23:25.353789+00:00",
+    "used": false
   }
 ]
