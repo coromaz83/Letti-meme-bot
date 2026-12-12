@@ -1,320 +1,5 @@
 [
   {
-    "id": "rss_ec0369489b16",
-    "source": "Cointelegraph Base",
-    "title": "Tx launches USTX stablecoin to pull RWA liquidity onto its chain",
-    "url": "https://cointelegraph.com/news/tx-ustx-stablecoin-rwa-liquidity-chain?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Tue, 20 Oct 2026 12:30:00 +0000",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b530e61390b7",
-    "source": "CoinDesk",
-    "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-    "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-    "published_at": "Fri, 04 Dec 2026 15:10:31 +0000",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_65131ab01a9d",
-    "source": "CoinDesk",
-    "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
-    "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
-    "published_at": "Fri, 04 Dec 2026 11:01:10 +0000",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_dc870c9eb451",
-    "source": "The Defiant",
-    "title": "Quantum Breaking Crypto? / Lido Launches Lending w. Muriel Médard & Izzy Passadis",
-    "url": "https://thedefiant.io/podcasts-and-videos/podcast/quantum-breaking-crypto-lido-launches-lending-w-muriel-medard-and-izzy-passadis",
-    "published_at": "Fri, 04 Dec 2026 17:29:24 GMT",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_200be9fdb132",
-    "source": "The Defiant",
-    "title": "Ethereum Foundation Urges Operators to Review Keys",
-    "url": "https://thedefiant.io/news/security/ethereum-foundation-urges-operators-to-review-keys",
-    "published_at": "Fri, 04 Dec 2026 17:06:10 GMT",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_9570ce9220bf",
-    "source": "The Defiant",
-    "title": "Ethereum’s Draft Moves Quantum Defenses Up a Fork",
-    "url": "https://thedefiant.io/news/blockchains/ethereum-s-draft-moves-quantum-defenses-up-a-fork",
-    "published_at": "Fri, 04 Dec 2026 17:05:48 GMT",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_2f474e1b81d6",
-    "source": "The Defiant",
-    "title": "Metaplanet Sets 15% Guideline for Possible Bitcoin Sales",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-sets-15-guideline-for-possible-bitcoin-sales",
-    "published_at": "Fri, 04 Dec 2026 17:05:18 GMT",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_5f6fbc54ee11",
-    "source": "The Defiant",
-    "title": "StarkWare Targets Mid-January for Starknet Layer 1 Testnet",
-    "url": "https://thedefiant.io/news/blockchains/starkware-targets-mid-january-for-starknet-layer-1-testnet",
-    "published_at": "Fri, 04 Dec 2026 17:04:52 GMT",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3ea19f8a72e2",
-    "source": "The Defiant",
-    "title": "Espresso Links Bitcoin Test to Its Quantum Defense",
-    "url": "https://thedefiant.io/news/security/espresso-links-bitcoin-test-to-its-quantum-defense",
-    "published_at": "Fri, 04 Dec 2026 17:04:33 GMT",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_2c88c3459e2b",
-    "source": "The Defiant",
-    "title": "Osmosis Names Diffusion to Lead Protocol Development",
-    "url": "https://thedefiant.io/news/defi/osmosis-names-diffusion-to-lead-protocol-development",
-    "published_at": "Fri, 04 Dec 2026 16:56:37 GMT",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_523fed878f14",
-    "source": "The Defiant",
-    "title": "Kraken Launches After-Hours Stock Perps for US Traders",
-    "url": "https://thedefiant.io/converge/cefi/kraken-launches-after-hours-stock-perps-for-us-traders",
-    "published_at": "Fri, 04 Dec 2026 16:20:41 GMT",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_a66ee5ea0197",
-    "source": "The Defiant",
-    "title": "Bitcoin Hovers Near $51,000 After 10% Selloff",
-    "url": "https://thedefiant.io/news/markets/bitcoin-hovers-near-51-000-after-10-selloff",
-    "published_at": "Fri, 04 Dec 2026 16:19:52 GMT",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_2b147436e9c3",
-    "source": "The Defiant",
-    "title": "Threshold Proposal Would Cut tBTC Bridge Operators to 10",
-    "url": "https://thedefiant.io/news/security/threshold-proposal-would-cut-tbtc-bridge-operators-to-10",
-    "published_at": "Fri, 04 Dec 2026 16:15:09 GMT",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_f69aa9a73183",
-    "source": "The Defiant",
-    "title": "Tech Firms Back Faster Post-Quantum Shift After AI Findings",
-    "url": "https://thedefiant.io/frontier/ai/tech-firms-back-faster-post-quantum-shift-after-ai-findings",
-    "published_at": "Fri, 04 Dec 2026 16:06:45 GMT",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_eb65b324000f",
-    "source": "The Defiant",
-    "title": "About 4,900 BTC Moves From 2009 and 2010 Addresses",
-    "url": "https://thedefiant.io/news/blockchains/about-4-900-btc-moves-from-2009-and-2010-addresses",
-    "published_at": "Fri, 04 Dec 2026 16:01:26 GMT",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_98552b49a565",
-    "source": "The Defiant",
-    "title": "CFTC Proposes New Rules for Direct Derivatives Clearing",
-    "url": "https://thedefiant.io/converge/regulation/cftc-proposes-new-rules-for-direct-derivatives-clearing",
-    "published_at": "Fri, 04 Dec 2026 16:00:46 GMT",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_489cb8473e0c",
-    "source": "The Defiant",
-    "title": "Mercado Bitcoin Targets Dec. 17 for Crypto Withdrawals",
-    "url": "https://thedefiant.io/news/hacks/mercado-bitcoin-targets-dec-17-for-crypto-withdrawals",
-    "published_at": "Fri, 04 Dec 2026 15:52:01 GMT",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_8504c483e250",
-    "source": "The Defiant",
-    "title": "Cosmos Hub Opens Onchain Vote to Slow ATOM Issuance",
-    "url": "https://thedefiant.io/news/blockchains/cosmos-hub-opens-onchain-vote-to-slow-atom-issuance",
-    "published_at": "Fri, 04 Dec 2026 15:25:12 GMT",
-    "fetched_at": "2026-12-04T17:51:18.239841+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026120417",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,032,251,694 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-04T17:51:20.974281+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_287140871b21",
-    "source": "Cointelegraph Base",
-    "title": "Moonbeam to pivot from Polkadot to Base, unveils AI agent framework",
-    "url": "https://cointelegraph.com/news/moonbeam-pivots-from-polkadot-to-base-unveils-ai-agent-framework?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Sun, 05 Jul 2026 00:50:30 +0000",
-    "fetched_at": "2026-12-05T00:48:53.526220+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_31f90f8c8cae",
-    "source": "The Defiant",
-    "title": "Trump Media-Linked Wallet Moves More Than 1,000 Bitcoin",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-linked-wallet-moves-more-than-1-000-bitcoin",
-    "published_at": "Sat, 05 Dec 2026 00:15:27 GMT",
-    "fetched_at": "2026-12-05T00:48:53.526220+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_9f736cad512b",
-    "source": "The Defiant",
-    "title": "Alibaba Releases Its First Open-Weight Qwen4 Model",
-    "url": "https://thedefiant.io/frontier/ai/alibaba-releases-its-first-open-weight-qwen4-model",
-    "published_at": "Fri, 04 Dec 2026 23:28:54 GMT",
-    "fetched_at": "2026-12-05T00:48:53.526220+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_ebda8d98b326",
-    "source": "The Defiant",
-    "title": "FinCEN Delays US Transfer Restrictions on MEXC to Jan. 9",
-    "url": "https://thedefiant.io/news/cefi/fincen-delays-us-transfer-restrictions-on-mexc-to-jan-9",
-    "published_at": "Fri, 04 Dec 2026 23:19:27 GMT",
-    "fetched_at": "2026-12-05T00:48:53.526220+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_bc932593b722",
-    "source": "The Defiant",
-    "title": "Anthropic Shares Claude Loss Data to Inform AI Speed Limits",
-    "url": "https://thedefiant.io/frontier/ai/anthropic-shares-claude-loss-data-to-inform-ai-speed-limits",
-    "published_at": "Fri, 04 Dec 2026 22:59:38 GMT",
-    "fetched_at": "2026-12-05T00:48:53.526220+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_32ce0dc1fe0c",
-    "source": "The Defiant",
-    "title": "Quantinuum Files for Resale of Up to 127 Million Shares",
-    "url": "https://thedefiant.io/frontier/technology/quantinuum-files-for-resale-of-up-to-127-million-shares",
-    "published_at": "Fri, 04 Dec 2026 22:56:18 GMT",
-    "fetched_at": "2026-12-05T00:48:53.526220+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_c7a0af189008",
-    "source": "The Defiant",
-    "title": "Kraken Parent Gets Conditional US Trust Charter Nod",
-    "url": "https://thedefiant.io/converge/cefi/kraken-parent-gets-conditional-us-trust-charter-nod",
-    "published_at": "Fri, 04 Dec 2026 22:52:44 GMT",
-    "fetched_at": "2026-12-05T00:48:53.526220+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_1539524d3655",
-    "source": "The Defiant",
-    "title": "California to Tax Some Software Subscriptions Starting Jan. 1",
-    "url": "https://thedefiant.io/frontier/regulation/california-to-tax-some-software-subscriptions-starting-jan-1",
-    "published_at": "Fri, 04 Dec 2026 22:50:19 GMT",
-    "fetched_at": "2026-12-05T00:48:53.526220+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_83da487af6ca",
-    "source": "The Defiant",
-    "title": "Pump.fun Says Its 1% Same-Block Launch Fee Is Live",
-    "url": "https://thedefiant.io/news/defi/pump-fun-says-its-1-same-block-launch-fee-is-live",
-    "published_at": "Fri, 04 Dec 2026 22:45:54 GMT",
-    "fetched_at": "2026-12-05T00:48:53.526220+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_189a222ad776",
-    "source": "The Defiant",
-    "title": "NYT: US Officials Suspect China-Linked Hackers in CIA, FBI Breaches",
-    "url": "https://thedefiant.io/frontier/ai/nyt-us-officials-suspect-china-linked-hackers-in-cia-fbi-breaches",
-    "published_at": "Fri, 04 Dec 2026 22:42:21 GMT",
-    "fetched_at": "2026-12-05T00:48:53.526220+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_49652abc83d2",
-    "source": "The Defiant",
-    "title": "Stellar Moves Up Its Post-Quantum Signature Roadmap",
-    "url": "https://thedefiant.io/news/security/stellar-moves-up-its-post-quantum-signature-roadmap",
-    "published_at": "Fri, 04 Dec 2026 22:31:24 GMT",
-    "fetched_at": "2026-12-05T00:48:53.526220+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_22c7e9572f99",
-    "source": "The Defiant",
-    "title": "King Charles Hosts Launch of 10 Nonbinding AI Principles",
-    "url": "https://thedefiant.io/frontier/ai/king-charles-hosts-launch-of-10-nonbinding-ai-principles",
-    "published_at": "Fri, 04 Dec 2026 22:19:27 GMT",
-    "fetched_at": "2026-12-05T00:48:53.526220+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_45d7595894a6",
-    "source": "The Defiant",
-    "title": "Nvidia Delays 10-Q, Discloses Material Control Weaknesses",
-    "url": "https://thedefiant.io/frontier/technology/nvidia-delays-10-q-discloses-material-control-weaknesses",
-    "published_at": "Fri, 04 Dec 2026 22:14:54 GMT",
-    "fetched_at": "2026-12-05T00:48:53.526220+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_84c75f7c1109",
-    "source": "The Defiant",
-    "title": "Bitcoin Falls Below $48,000 to Lowest Since February 2024",
-    "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-to-lowest-since-february-2024",
-    "published_at": "Fri, 04 Dec 2026 22:09:07 GMT",
-    "fetched_at": "2026-12-05T00:48:53.526220+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_11921c50445a",
-    "source": "The Defiant",
-    "title": "OKX Seeks US National Trust Bank Charter for Crypto Custody",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/okx-seeks-us-national-trust-bank-charter-for-crypto-custody",
-    "published_at": "Fri, 04 Dec 2026 22:07:56 GMT",
-    "fetched_at": "2026-12-05T00:48:53.526220+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026120500",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,758,112,415 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-05T00:48:56.471000+00:00",
-    "used": false
-  },
-  {
     "id": "rss_03c1cbf97587",
     "source": "Cointelegraph Base",
     "title": "Trueo prediction market moves from Base to Ethereum",
@@ -2652,6 +2337,168 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-11T12:15:17.704875+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_59350c097c02",
+    "source": "Cointelegraph Base",
+    "title": "Tokenized stock transfer volume jumps 415% in 30 days to $29.5B",
+    "url": "https://cointelegraph.com/markets/tokenized-stock-transfer-volume-jumps-416-in-30-days-to-295b?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Sat, 29 Aug 2026 16:27:28 +0000",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_8c86fc6952ac",
+    "source": "CoinDesk",
+    "title": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
+    "url": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
+    "published_at": "Fri, 11 Dec 2026 15:24:33 +0000",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_f20315729dcd",
+    "source": "The Defiant",
+    "title": "Cboe and Ondo Explore US Venue for Tokenized Stocks",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/cboe-and-ondo-explore-us-venue-for-tokenized-stocks",
+    "published_at": "Sat, 12 Dec 2026 02:50:49 GMT",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ea11392384b8",
+    "source": "The Defiant",
+    "title": "Ex-Supermicro Sales Director Sues Over China Chip Warning",
+    "url": "https://thedefiant.io/frontier/regulation/ex-supermicro-sales-director-sues-over-china-chip-warning",
+    "published_at": "Sat, 12 Dec 2026 02:50:25 GMT",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_31a84cb6fa7e",
+    "source": "The Defiant",
+    "title": "Hawley Proposes One-Year Pause on AI Data Center Builds",
+    "url": "https://thedefiant.io/frontier/regulation/hawley-proposes-one-year-pause-on-ai-data-center-builds",
+    "published_at": "Sat, 12 Dec 2026 02:49:58 GMT",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d4833f423c53",
+    "source": "The Defiant",
+    "title": "FDIC Finalizes Stablecoin Rule With $5 Million Floor",
+    "url": "https://thedefiant.io/converge/regulation/fdic-finalizes-stablecoin-rule-with-5-million-floor",
+    "published_at": "Sat, 12 Dec 2026 02:49:35 GMT",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d3e650f162fa",
+    "source": "The Defiant",
+    "title": "Global Server Revenue Nearly Doubles to $227.6 Billion",
+    "url": "https://thedefiant.io/frontier/ai/global-server-revenue-nearly-doubles-to-227-6-billion",
+    "published_at": "Sat, 12 Dec 2026 02:49:12 GMT",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_41adfecf0e2a",
+    "source": "The Defiant",
+    "title": "House Bill Would Require Registration for Some AI Uploads and Downloads",
+    "url": "https://thedefiant.io/frontier/regulation/house-bill-would-require-registration-for-some-ai-uploads-and-downloads",
+    "published_at": "Sat, 12 Dec 2026 02:48:52 GMT",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3fe24b591bb1",
+    "source": "The Defiant",
+    "title": "Fed Plans $10 Billion in T-Bill Buys to Bolster Reserves",
+    "url": "https://thedefiant.io/converge/markets/fed-plans-10-billion-in-t-bill-buys-to-bolster-reserves",
+    "published_at": "Sat, 12 Dec 2026 02:48:29 GMT",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_be892c3e9229",
+    "source": "The Defiant",
+    "title": "OpenAI’s GPT-5.2 Turns One With Two API Versions Left",
+    "url": "https://thedefiant.io/frontier/ai/openai-s-gpt-5-2-turns-one-with-two-api-versions-left",
+    "published_at": "Sat, 12 Dec 2026 02:15:30 GMT",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d1c80b3d6a88",
+    "source": "The Defiant",
+    "title": "ChatGPT Enterprise Makes Access to Dots the Default",
+    "url": "https://thedefiant.io/frontier/ai/chatgpt-enterprise-makes-access-to-dots-the-default",
+    "published_at": "Sat, 12 Dec 2026 02:10:17 GMT",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_8401aab56f2e",
+    "source": "The Defiant",
+    "title": "hyUSD Falls to 84 Cents After Hylo Announces Emergency Pause",
+    "url": "https://thedefiant.io/news/hacks/hyusd-falls-to-84-cents-after-hylo-announces-emergency-pause",
+    "published_at": "Sat, 12 Dec 2026 00:21:21 GMT",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_1a9a103efb21",
+    "source": "The Defiant",
+    "title": "Trump Sets Cybersecurity Deadlines for Civilian Agencies",
+    "url": "https://thedefiant.io/frontier/regulation/trump-sets-cybersecurity-deadlines-for-civilian-agencies",
+    "published_at": "Fri, 11 Dec 2026 22:43:04 GMT",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_dbdbffb4db8b",
+    "source": "The Defiant",
+    "title": "Five Chinese AI Flagships Debut Without Open Weights",
+    "url": "https://thedefiant.io/frontier/ai/five-chinese-ai-flagships-debut-without-open-weights",
+    "published_at": "Fri, 11 Dec 2026 21:26:25 GMT",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c748a6877dd8",
+    "source": "The Defiant",
+    "title": "Render Says Budget Passed With 23% Issuance Cut",
+    "url": "https://thedefiant.io/news/tokens/render-says-budget-passed-with-23-issuance-cut",
+    "published_at": "Fri, 11 Dec 2026 21:13:13 GMT",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b83e00cf53af",
+    "source": "The Defiant",
+    "title": "Maryland Declares Cyber Emergency as Benefits Portal Stays Down",
+    "url": "https://thedefiant.io/frontier/technology/maryland-declares-cyber-emergency-as-benefits-portal-stays-down",
+    "published_at": "Fri, 11 Dec 2026 21:05:15 GMT",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e7ab9477c4d7",
+    "source": "Bankless",
+    "title": "Ethereum Devs Weigh a Q1 2027 Shortcut to Quantum-Safe Validators",
+    "url": "https://www.bankless.com/read/news/ethereum-devs-weigh-a-q1-2027-shortcut-to-quantum-safe-validators",
+    "published_at": "Fri, 11 Dec 2026 12:04:29 -0500",
+    "fetched_at": "2026-12-12T06:03:40.310803+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026121206",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,829,454,174 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-12T06:03:42.628406+00:00",
     "used": false
   }
 ]
