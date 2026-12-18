@@ -2176,5 +2176,86 @@
     "published_at": "",
     "fetched_at": "2026-12-18T01:40:20.000467+00:00",
     "used": false
+  },
+  {
+    "id": "rss_1df96bb5770f",
+    "source": "The Defiant",
+    "title": "Telos Begins EVM Recovery With Transactions Still Paused",
+    "url": "https://thedefiant.io/news/hacks/telos-begins-evm-recovery-with-transactions-still-paused",
+    "published_at": "Fri, 18 Dec 2026 07:51:16 GMT",
+    "fetched_at": "2026-12-18T07:59:02.534869+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_9c27df65df56",
+    "source": "The Defiant",
+    "title": "PlatON Pauses Cross-Chain Bridge After Security Incident",
+    "url": "https://thedefiant.io/news/security/platon-pauses-cross-chain-bridge-after-security-incident",
+    "published_at": "Fri, 18 Dec 2026 07:40:22 GMT",
+    "fetched_at": "2026-12-18T07:59:02.534869+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_81cf4bb1fcbd",
+    "source": "The Defiant",
+    "title": "THORChain Says It Halted Ethereum Double-Spend Attempt",
+    "url": "https://thedefiant.io/news/hacks/thorchain-says-it-halted-ethereum-double-spend-attempt",
+    "published_at": "Fri, 18 Dec 2026 07:17:31 GMT",
+    "fetched_at": "2026-12-18T07:59:02.534869+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_4f95477e2cc2",
+    "source": "The Defiant",
+    "title": "Micron Shares Slide Despite Forecast Above Estimates",
+    "url": "https://thedefiant.io/frontier/ai/micron-shares-slide-despite-forecast-above-estimates",
+    "published_at": "Fri, 18 Dec 2026 06:23:41 GMT",
+    "fetched_at": "2026-12-18T07:59:02.534869+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_92f235eaf5be",
+    "source": "The Defiant",
+    "title": "Bank of Japan Raises Overnight Rate Target to Around 1.5%",
+    "url": "https://thedefiant.io/news/markets/bank-of-japan-raises-overnight-rate-target-to-around-1-5",
+    "published_at": "Fri, 18 Dec 2026 03:13:29 GMT",
+    "fetched_at": "2026-12-18T07:59:02.534869+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_952cee481a1f",
+    "source": "The Defiant",
+    "title": "Node.js 26.15.1 Fixes Critical Flaw in JSON Parsing",
+    "url": "https://thedefiant.io/frontier/technology/node-js-26-15-1-fixes-critical-flaw-in-json-parsing",
+    "published_at": "Fri, 18 Dec 2026 02:11:14 GMT",
+    "fetched_at": "2026-12-18T07:59:02.534869+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_79c829849e44",
+    "source": "The Defiant",
+    "title": "Thinking Machines Opens Inkling Interaction Preview",
+    "url": "https://thedefiant.io/frontier/ai/thinking-machines-opens-inkling-interaction-preview",
+    "published_at": "Fri, 18 Dec 2026 01:40:35 GMT",
+    "fetched_at": "2026-12-18T07:59:02.534869+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_9054174b3eb8",
+    "source": "CryptoSlate",
+    "title": "Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards",
+    "url": "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/",
+    "published_at": "Fri, 18 Dec 2026 03:30:54 +0000",
+    "fetched_at": "2026-12-18T07:59:02.534869+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026121807",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,784,126,217 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-18T07:59:05.737120+00:00",
+    "used": false
   }
 ]
