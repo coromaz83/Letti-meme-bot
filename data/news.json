@@ -1,194 +1,5 @@
 [
   {
-    "id": "rss_fbd9ec31780f",
-    "source": "The Defiant",
-    "title": "Mosta Takes Stablecoin Business Cards to 160 Countries With Reap",
-    "url": "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
-    "published_at": "Wed, 16 Dec 2026 15:00:00 GMT",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_ca10a3835827",
-    "source": "The Defiant",
-    "title": "Cardano Weighs 520 Million ADA Treasury Cap for 2027",
-    "url": "https://thedefiant.io/news/blockchains/cardano-weighs-520-million-ada-treasury-cap-for-2027",
-    "published_at": "Thu, 10 Dec 2026 21:39:19 GMT",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_6d8298672067",
-    "source": "The Defiant",
-    "title": "Aave Proposal Would Raise GHO Swap Caps, Burn 54M Tokens",
-    "url": "https://thedefiant.io/news/defi/aave-proposal-would-raise-gho-swap-caps-burn-54m-tokens",
-    "published_at": "Thu, 10 Dec 2026 21:25:33 GMT",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_e073f3e61fca",
-    "source": "The Defiant",
-    "title": "OpenAI Says Astra Rebuilt a Protein Map in Hours",
-    "url": "https://thedefiant.io/frontier/ai/openai-says-astra-rebuilt-a-protein-map-in-hours",
-    "published_at": "Thu, 10 Dec 2026 20:56:11 GMT",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b604a03742f6",
-    "source": "The Defiant",
-    "title": "Nvidia Plans to Keep Ownership of New AI Systems for Regional Clouds Overseas",
-    "url": "https://thedefiant.io/frontier/ai/nvidia-plans-to-keep-ownership-of-new-ai-systems-for-regional-clouds-overseas",
-    "published_at": "Thu, 10 Dec 2026 19:40:01 GMT",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_1589067de0f3",
-    "source": "The Defiant",
-    "title": "Coinbase Raises Bitcoin-Backed Loan Cap to $15 Million",
-    "url": "https://thedefiant.io/news/defi/coinbase-raises-bitcoin-backed-loan-cap-to-15-million",
-    "published_at": "Thu, 10 Dec 2026 19:20:31 GMT",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_0c0503d45c82",
-    "source": "The Defiant",
-    "title": "Alpha Modus Plans Legal Action Over 3,170 Bitcoin",
-    "url": "https://thedefiant.io/converge/cefi/alpha-modus-plans-legal-action-over-3-170-bitcoin",
-    "published_at": "Thu, 10 Dec 2026 18:53:00 GMT",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_d1f8235a7a2e",
-    "source": "The Defiant",
-    "title": "Bitcoin Developers Submit Post-Quantum Signature Draft",
-    "url": "https://thedefiant.io/news/security/bitcoin-developers-submit-post-quantum-signature-draft",
-    "published_at": "Thu, 10 Dec 2026 18:42:14 GMT",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b3a7e74beaf4",
-    "source": "The Defiant",
-    "title": "S&P 500, Nasdaq-100 Down Over 2.5% at 1:15 p.m. ET",
-    "url": "https://thedefiant.io/converge/markets/s-p-500-nasdaq-100-down-over-2-5-at-1-15-p-m-et",
-    "published_at": "Thu, 10 Dec 2026 18:29:18 GMT",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_c27a59664852",
-    "source": "The Defiant",
-    "title": "Anthropic Drops the Waitlist for Its Claude Duet App",
-    "url": "https://thedefiant.io/frontier/ai/anthropic-drops-the-waitlist-for-its-claude-duet-app",
-    "published_at": "Thu, 10 Dec 2026 18:25:22 GMT",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_041a09c88470",
-    "source": "The Defiant",
-    "title": "US Air Force Locks Down Platform One, Reuters Reports",
-    "url": "https://thedefiant.io/frontier/ai/us-air-force-locks-down-platform-one-reuters-reports",
-    "published_at": "Thu, 10 Dec 2026 18:13:58 GMT",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_526b3eedd7de",
-    "source": "The Defiant",
-    "title": "Figure Delivers Senior Home Equity Bonds to Wallets",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/figure-delivers-senior-home-equity-bonds-to-wallets",
-    "published_at": "Thu, 10 Dec 2026 17:57:28 GMT",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_0675247ad3c8",
-    "source": "The Defiant",
-    "title": "Labor Department Finalizes 401(k) Investment Safe Harbor",
-    "url": "https://thedefiant.io/converge/regulation/labor-department-finalizes-401-k-investment-safe-harbor",
-    "published_at": "Thu, 10 Dec 2026 17:55:57 GMT",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_1690eafd2a97",
-    "source": "The Defiant",
-    "title": "Bitcoin Falls Below $48,000 After 3.7% US Inflation Print",
-    "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-after-3-7-us-inflation-print",
-    "published_at": "Thu, 10 Dec 2026 17:45:07 GMT",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_13c2d545b983",
-    "source": "The Defiant",
-    "title": "Spark Replaces Points With Liquid SPK Staking Rewards",
-    "url": "https://thedefiant.io/news/defi/spark-replaces-points-with-liquid-spk-staking-rewards",
-    "published_at": "Thu, 10 Dec 2026 17:40:41 GMT",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_92d0fae01ecb",
-    "source": "CryptoSlate",
-    "title": "Nearly 1 in 10 Ethereum transactions waited long enough for a modeled quantum attack",
-    "url": "https://cryptoslate.com/nearly-1-in-10-ethereum-transactions-waited-long-enough-for-a-modeled-quantum-attack/",
-    "published_at": "Thu, 10 Dec 2026 19:50:25 +0000",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_1654c4ac7476",
-    "source": "CryptoSlate",
-    "title": "Coinbase plans to cut quantum risk for 85% of the crypto it stores by February’s end",
-    "url": "https://cryptoslate.com/coinbase-plans-to-cut-quantum-risk-for-85-of-the-crypto-it-stores-by-februarys-end/",
-    "published_at": "Thu, 10 Dec 2026 17:40:51 +0000",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_a45893e5130d",
-    "source": "Decrypt",
-    "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-    "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-    "published_at": "Thu, 10 Dec 2026 19:46:03 +0000",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_c3a1a80afef0",
-    "source": "Decrypt",
-    "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
-    "url": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
-    "published_at": "Thu, 10 Dec 2026 14:02:20 +0000",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_a76381f3fc2e",
-    "source": "Bankless",
-    "title": "Ethena Pay Opens Its Earn+ Vault to U.S. Users",
-    "url": "https://www.bankless.com/read/news/ethena-pay-opens-its-earn-vault-to-u-s-users",
-    "published_at": "Wed, 09 Dec 2026 14:11:21 -0500",
-    "fetched_at": "2026-12-10T23:23:43.919556+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026121023",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,753,321,789 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-10T23:23:47.274427+00:00",
-    "used": false
-  },
-  {
     "id": "rss_6ac41faabe84",
     "source": "The Defiant",
     "title": "Ledger Urges At-Risk Taproot Users to Move Bitcoin",
@@ -2328,6 +2139,42 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-17T22:24:11.215695+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a8892b5aaf66",
+    "source": "The Defiant",
+    "title": "US Banks Face AI-Assisted Cyberattacks, WSJ Reports",
+    "url": "https://thedefiant.io/frontier/ai/us-banks-face-ai-assisted-cyberattacks-wsj-reports",
+    "published_at": "Fri, 18 Dec 2026 01:14:08 GMT",
+    "fetched_at": "2026-12-18T01:40:18.013335+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b93616d405d1",
+    "source": "The Defiant",
+    "title": "FBI Warns of North Korean Job Scam Targeting Crypto Staff",
+    "url": "https://thedefiant.io/news/security/fbi-warns-of-north-korean-job-scam-targeting-crypto-staff",
+    "published_at": "Thu, 17 Dec 2026 23:46:29 GMT",
+    "fetched_at": "2026-12-18T01:40:18.013335+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_fb804906ea6f",
+    "source": "The Defiant",
+    "title": "Bitcoin’s Waystone Proposal Drops the P-521 Tripwire",
+    "url": "https://thedefiant.io/news/security/bitcoin-s-waystone-proposal-drops-the-p-521-tripwire",
+    "published_at": "Thu, 17 Dec 2026 22:38:07 GMT",
+    "fetched_at": "2026-12-18T01:40:18.013335+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026121801",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,841,590,263 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-18T01:40:20.000467+00:00",
     "used": false
   }
 ]
