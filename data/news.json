@@ -2545,5 +2545,77 @@
     "published_at": "",
     "fetched_at": "2026-12-18T23:30:27.547989+00:00",
     "used": false
+  },
+  {
+    "id": "rss_1c20553f2797",
+    "source": "The Defiant",
+    "title": "DeepMind Extends Security Proofs for an Arm Build of libsignal",
+    "url": "https://thedefiant.io/frontier/ai/deepmind-extends-security-proofs-for-an-arm-build-of-libsignal",
+    "published_at": "Sat, 19 Dec 2026 04:20:36 GMT",
+    "fetched_at": "2026-12-19T04:51:52.406083+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_9ce46cefaed7",
+    "source": "The Defiant",
+    "title": "Next Claude Opus to Block LLM Pretraining Research Requests",
+    "url": "https://thedefiant.io/frontier/ai/next-claude-opus-to-block-llm-pretraining-research-requests",
+    "published_at": "Sat, 19 Dec 2026 02:15:26 GMT",
+    "fetched_at": "2026-12-19T04:51:52.406083+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c22d9744e007",
+    "source": "The Defiant",
+    "title": "Trade.xyz Raises Anthropic Perp Cap to $1.25 Billion",
+    "url": "https://thedefiant.io/news/markets/trade-xyz-raises-anthropic-perp-cap-to-1-25-billion",
+    "published_at": "Sat, 19 Dec 2026 01:21:19 GMT",
+    "fetched_at": "2026-12-19T04:51:52.406083+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_730389cf47bd",
+    "source": "The Defiant",
+    "title": "NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks",
+    "url": "https://thedefiant.io/news/nfts-and-web3/node-calls-v1-punks-prepunks-not-cryptopunks",
+    "published_at": "Sat, 19 Dec 2026 00:48:48 GMT",
+    "fetched_at": "2026-12-19T04:51:52.406083+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_bdfa6ba46d32",
+    "source": "The Defiant",
+    "title": "Alpöge Says Claude Interrupted Riemann Proof Cleanup",
+    "url": "https://thedefiant.io/frontier/ai/alp-ge-says-claude-interrupted-riemann-proof-cleanup",
+    "published_at": "Sat, 19 Dec 2026 00:40:13 GMT",
+    "fetched_at": "2026-12-19T04:51:52.406083+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_7213995bd395",
+    "source": "The Defiant",
+    "title": "SEC Adopts Repeal of US Stock Order Protection Rule",
+    "url": "https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule",
+    "published_at": "Fri, 18 Dec 2026 23:46:53 GMT",
+    "fetched_at": "2026-12-19T04:51:52.406083+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d98f8ee58be6",
+    "source": "CryptoSlate",
+    "title": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
+    "url": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/",
+    "published_at": "Sat, 19 Dec 2026 02:10:16 +0000",
+    "fetched_at": "2026-12-19T04:51:52.406083+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026121904",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,948,953,253 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-19T04:51:54.480657+00:00",
+    "used": false
   }
 ]
