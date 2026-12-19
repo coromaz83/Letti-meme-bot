@@ -2536,5 +2536,23 @@
     "published_at": "",
     "fetched_at": "2026-12-19T15:46:41.171386+00:00",
     "used": false
+  },
+  {
+    "id": "rss_41e761e87a7b",
+    "source": "The Defiant",
+    "title": "TeraWulf Offers $100M in Kentucky Power Bill Credits",
+    "url": "https://thedefiant.io/frontier/infrastructure/terawulf-offers-100m-in-kentucky-power-bill-credits",
+    "published_at": "Sat, 19 Dec 2026 16:13:36 GMT",
+    "fetched_at": "2026-12-19T19:41:40.186439+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026121919",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,977,489,375 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-19T19:42:23.137202+00:00",
+    "used": false
   }
 ]
