@@ -2491,5 +2491,50 @@
     "published_at": "",
     "fetched_at": "2026-12-19T10:36:10.297916+00:00",
     "used": false
+  },
+  {
+    "id": "rss_59350c097c02",
+    "source": "Cointelegraph Base",
+    "title": "Tokenized stock transfer volume jumps 415% in 30 days to $29.5B",
+    "url": "https://cointelegraph.com/markets/tokenized-stock-transfer-volume-jumps-416-in-30-days-to-295b?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Sat, 29 Aug 2026 16:27:28 +0000",
+    "fetched_at": "2026-12-19T15:46:38.402878+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_18a73451b09c",
+    "source": "CoinDesk",
+    "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+    "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+    "published_at": "Sat, 19 Dec 2026 13:00:00 +0000",
+    "fetched_at": "2026-12-19T15:46:38.402878+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_40b35fe5f3b3",
+    "source": "CoinDesk",
+    "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+    "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+    "published_at": "Sat, 19 Dec 2026 12:39:00 +0000",
+    "fetched_at": "2026-12-19T15:46:38.402878+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_293230bde9a7",
+    "source": "Decrypt",
+    "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+    "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+    "published_at": "Sat, 19 Dec 2026 15:01:03 +0000",
+    "fetched_at": "2026-12-19T15:46:38.402878+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026121915",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,988,274,455 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-19T15:46:41.171386+00:00",
+    "used": false
   }
 ]
