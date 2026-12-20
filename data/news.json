@@ -2509,5 +2509,41 @@
     "published_at": "",
     "fetched_at": "2026-12-20T01:46:29.163484+00:00",
     "used": false
+  },
+  {
+    "id": "rss_d7ca13e230a9",
+    "source": "The Defiant",
+    "title": "OpenAI’s Astra Fails More Often in Stop-Warning Tests",
+    "url": "https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests",
+    "published_at": "Sun, 20 Dec 2026 07:05:22 GMT",
+    "fetched_at": "2026-12-20T07:52:08.000228+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e078924a6d74",
+    "source": "The Defiant",
+    "title": "OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture",
+    "url": "https://thedefiant.io/frontier/ai/openai-claims-proof-of-birch-and-swinnerton-dyer-rank-conjecture",
+    "published_at": "Sun, 20 Dec 2026 01:54:11 GMT",
+    "fetched_at": "2026-12-20T07:52:08.000228+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_6a9a48a2bfb0",
+    "source": "The Defiant",
+    "title": "OpenAI Posts Claimed Proof of a Millennium Prize Problem",
+    "url": "https://thedefiant.io/frontier/ai/openai-posts-claimed-proof-of-a-millennium-prize-problem",
+    "published_at": "Sun, 20 Dec 2026 01:48:21 GMT",
+    "fetched_at": "2026-12-20T07:52:08.000228+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122007",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,942,535,275 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-20T07:53:09.094856+00:00",
+    "used": false
   }
 ]
