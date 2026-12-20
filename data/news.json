@@ -2599,5 +2599,23 @@
     "published_at": "",
     "fetched_at": "2026-12-20T18:44:44.566451+00:00",
     "used": false
+  },
+  {
+    "id": "rss_ceb9393619db",
+    "source": "The Defiant",
+    "title": "Blockaid Flags DexFi Vault Exploit Across Three Chains",
+    "url": "https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains",
+    "published_at": "Sun, 20 Dec 2026 21:16:50 GMT",
+    "fetched_at": "2026-12-20T22:13:37.965324+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122022",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,960,288,607 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-20T22:13:39.308022+00:00",
+    "used": false
   }
 ]
