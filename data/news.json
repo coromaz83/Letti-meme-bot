@@ -2401,5 +2401,113 @@
     "published_at": "",
     "fetched_at": "2026-12-19T22:54:57.369608+00:00",
     "used": false
+  },
+  {
+    "id": "rss_ec0369489b16",
+    "source": "Cointelegraph Base",
+    "title": "Tx launches USTX stablecoin to pull RWA liquidity onto its chain",
+    "url": "https://cointelegraph.com/news/tx-ustx-stablecoin-rwa-liquidity-chain?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Tue, 20 Oct 2026 12:30:00 +0000",
+    "fetched_at": "2026-12-20T01:46:26.365119+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_287140871b21",
+    "source": "Cointelegraph Base",
+    "title": "Moonbeam to pivot from Polkadot to Base, unveils AI agent framework",
+    "url": "https://cointelegraph.com/news/moonbeam-pivots-from-polkadot-to-base-unveils-ai-agent-framework?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Sun, 05 Jul 2026 00:50:30 +0000",
+    "fetched_at": "2026-12-20T01:46:26.365119+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_63daf3d1f5bc",
+    "source": "The Defiant",
+    "title": "Zcash Draft Sets Out Emergency Freeze for Shielded Pools",
+    "url": "https://thedefiant.io/news/blockchains/zcash-draft-sets-out-emergency-freeze-for-shielded-pools",
+    "published_at": "Sun, 20 Dec 2026 01:38:57 GMT",
+    "fetched_at": "2026-12-20T01:46:26.365119+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_dd9125d06f2e",
+    "source": "The Defiant",
+    "title": "Anthropic to Block Pretraining Research on Next Opus",
+    "url": "https://thedefiant.io/frontier/ai/anthropic-to-block-pretraining-research-on-next-opus",
+    "published_at": "Sun, 20 Dec 2026 01:13:49 GMT",
+    "fetched_at": "2026-12-20T01:46:26.365119+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_94e4c6f9f27c",
+    "source": "The Defiant",
+    "title": "Hashstone Challenges Waystone on Bitcoin Wallet Choice",
+    "url": "https://thedefiant.io/news/security/hashstone-challenges-waystone-on-bitcoin-wallet-choice",
+    "published_at": "Sun, 20 Dec 2026 00:48:29 GMT",
+    "fetched_at": "2026-12-20T01:46:26.365119+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a5257720029c",
+    "source": "The Defiant",
+    "title": "EVAA Freezes All Lending Pools After Roughly $1.21 Million Exploit",
+    "url": "https://thedefiant.io/news/hacks/evaa-freezes-all-lending-pools-after-roughly-1-21-million-exploit",
+    "published_at": "Sun, 20 Dec 2026 00:42:43 GMT",
+    "fetched_at": "2026-12-20T01:46:26.365119+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_924d49da0b7b",
+    "source": "The Defiant",
+    "title": "Velo Halts Bridge With Partner After Unauthorized Transfers",
+    "url": "https://thedefiant.io/news/hacks/velo-halts-bridge-with-partner-after-unauthorized-transfers",
+    "published_at": "Sun, 20 Dec 2026 00:41:18 GMT",
+    "fetched_at": "2026-12-20T01:46:26.365119+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_28ba50075772",
+    "source": "The Defiant",
+    "title": "Solana Opens Public Testnet for Post-Quantum Signing",
+    "url": "https://thedefiant.io/news/blockchains/solana-opens-public-testnet-for-post-quantum-signing",
+    "published_at": "Sun, 20 Dec 2026 00:39:45 GMT",
+    "fetched_at": "2026-12-20T01:46:26.365119+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3fc4d169648c",
+    "source": "The Defiant",
+    "title": "Raiffeisen Tests USDC for Corporate Cross-Border Payments",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/raiffeisen-tests-usdc-for-corporate-cross-border-payments",
+    "published_at": "Sun, 20 Dec 2026 00:32:10 GMT",
+    "fetched_at": "2026-12-20T01:46:26.365119+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_743f58c5c05c",
+    "source": "The Defiant",
+    "title": "FAA Chief Pushes for AI to Direct High-Altitude Flights: NYT",
+    "url": "https://thedefiant.io/frontier/ai/faa-chief-pushes-for-ai-to-direct-high-altitude-flights-nyt",
+    "published_at": "Sun, 20 Dec 2026 00:26:54 GMT",
+    "fetched_at": "2026-12-20T01:46:26.365119+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_bd3db425daf4",
+    "source": "The Defiant",
+    "title": "Meta Releases Muse Glimmer 1.5 for Local AI Coding",
+    "url": "https://thedefiant.io/frontier/ai/meta-releases-muse-glimmer-1-5-for-local-ai-coding",
+    "published_at": "Sat, 19 Dec 2026 23:55:42 GMT",
+    "fetched_at": "2026-12-20T01:46:26.365119+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122001",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,979,695,872 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-20T01:46:29.163484+00:00",
+    "used": false
   }
 ]
