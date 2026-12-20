@@ -1,104 +1,5 @@
 [
   {
-    "id": "rss_03c1cbf97587",
-    "source": "Cointelegraph Base",
-    "title": "Trueo prediction market moves from Base to Ethereum",
-    "url": "https://cointelegraph.com/news/decentralized-prediction-market-trueo-to-move-from-base-to-ethereum?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Tue, 22 Sep 2026 04:03:00 +0000",
-    "fetched_at": "2026-12-13T09:57:05.447290+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_cdd30d1e6541",
-    "source": "Cointelegraph Base",
-    "title": "Ethereum, Base wallet standards talks fail, Ethlabs researcher says",
-    "url": "https://cointelegraph.com/news/ethereum-base-wallet-standards-collaboration-breaks?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Tue, 15 Sep 2026 09:40:27 +0000",
-    "fetched_at": "2026-12-13T09:57:05.447290+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_f1b056cb4dc9",
-    "source": "Cointelegraph Base",
-    "title": "Coinbase tokenized stocks go live on Base with Chainlink price feeds",
-    "url": "https://cointelegraph.com/news/coinbase-taps-chainlink-for-tokenized-stock-data-on-base?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Mon, 24 Aug 2026 19:11:48 +0000",
-    "fetched_at": "2026-12-13T09:57:05.447290+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_935f3b855f6e",
-    "source": "Cointelegraph Base",
-    "title": "Coinbase CEO touts agentic finance as Base tops 100M AI payments",
-    "url": "https://cointelegraph.com/news/coinbase-ceo-agentic-finance-base-100-million-aifi-transactions?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Mon, 27 Jul 2026 09:01:05 +0000",
-    "fetched_at": "2026-12-13T09:57:05.447290+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3f4a6d72768f",
-    "source": "Cointelegraph Base",
-    "title": "Base says sequencer bug caused back-to-back outages",
-    "url": "https://cointelegraph.com/news/base-post-mortem-reveals-sequencer-bug-behind-back-to-back-outages?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Sun, 28 Jun 2026 05:14:05 +0000",
-    "fetched_at": "2026-12-13T09:57:05.447290+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b1194184a5db",
-    "source": "Cointelegraph Base",
-    "title": "Coinbase's Base resumes block production after 2-hour outage",
-    "url": "https://cointelegraph.com/news/coinbases-blockchain-base-back-online-after-2-hour-outage?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Fri, 26 Jun 2026 05:10:44 +0000",
-    "fetched_at": "2026-12-13T09:57:05.447290+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_aad406f6e662",
-    "source": "The Defiant",
-    "title": "Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says",
-    "url": "https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says",
-    "published_at": "Sun, 13 Dec 2026 06:52:24 GMT",
-    "fetched_at": "2026-12-13T09:57:05.447290+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_65644e8c23a8",
-    "source": "The Defiant",
-    "title": "Conflux Plans Emergency Hard Fork After Block Disruption",
-    "url": "https://thedefiant.io/news/blockchains/conflux-plans-emergency-hard-fork-after-block-disruption",
-    "published_at": "Sun, 13 Dec 2026 04:43:53 GMT",
-    "fetched_at": "2026-12-13T09:57:05.447290+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_1171f324f3b7",
-    "source": "The Defiant",
-    "title": "Re Announces Higher reUSD Spread and Possible Exit Queue",
-    "url": "https://thedefiant.io/news/defi/re-announces-higher-reusd-spread-and-possible-exit-queue",
-    "published_at": "Sun, 13 Dec 2026 00:11:22 GMT",
-    "fetched_at": "2026-12-13T09:57:05.447290+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_340315b7db7f",
-    "source": "BlockWorks",
-    "title": "ETH derivatives reset and the next retail trade",
-    "url": "https://blockworks.com/news/eth-derivatives-reset",
-    "published_at": "2026-01-05T15:14:17.000Z",
-    "fetched_at": "2026-12-13T09:57:05.447290+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026121309",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,894,231,523 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-13T09:57:07.983550+00:00",
-    "used": false
-  },
-  {
     "id": "rss_d1c6bc429b29",
     "source": "Cointelegraph Base",
     "title": "Base completes Cobalt upgrade, adds new tools for tokenized assets",
@@ -2544,6 +2445,51 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-20T07:53:09.094856+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5da984499e61",
+    "source": "The Defiant",
+    "title": "Metaplanet Delays Capital Vote After Missing Quorum",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum",
+    "published_at": "Sun, 20 Dec 2026 13:23:20 GMT",
+    "fetched_at": "2026-12-20T14:18:15.484562+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c73faffbde85",
+    "source": "The Defiant",
+    "title": "Tornado Cash Net Outflows Hit $118 Million After Warning",
+    "url": "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning",
+    "published_at": "Sun, 20 Dec 2026 09:29:35 GMT",
+    "fetched_at": "2026-12-20T14:18:15.484562+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_363795623361",
+    "source": "The Defiant",
+    "title": "EU Escalates MiCA Cases Against Poland and Romania",
+    "url": "https://thedefiant.io/news/regulation/eu-escalates-mica-cases-against-poland-and-romania",
+    "published_at": "Sun, 20 Dec 2026 08:42:59 GMT",
+    "fetched_at": "2026-12-20T14:18:15.484562+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5d9df7b92544",
+    "source": "CryptoSlate",
+    "title": "Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss",
+    "url": "https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/",
+    "published_at": "Sun, 20 Dec 2026 08:30:31 +0000",
+    "fetched_at": "2026-12-20T14:18:15.484562+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122014",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,992,256,727 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-20T14:18:17.777607+00:00",
     "used": false
   }
 ]
