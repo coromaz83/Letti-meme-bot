@@ -2617,5 +2617,41 @@
     "published_at": "",
     "fetched_at": "2026-12-20T22:13:39.308022+00:00",
     "used": false
+  },
+  {
+    "id": "rss_704f8d972b49",
+    "source": "The Defiant",
+    "title": "What Galaxy’s 1,211 BTC Estimate Says About Ledger",
+    "url": "https://thedefiant.io/news/security/what-galaxy-s-1-211-btc-estimate-says-about-ledger",
+    "published_at": "Sun, 20 Dec 2026 23:17:15 GMT",
+    "fetched_at": "2026-12-21T01:30:14.611343+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_90774f530c71",
+    "source": "The Defiant",
+    "title": "Zelle’s Solana Demo Previewed Cross-Border Payments",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/zelle-s-solana-demo-previewed-cross-border-payments",
+    "published_at": "Sun, 20 Dec 2026 22:53:49 GMT",
+    "fetched_at": "2026-12-21T01:30:14.611343+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d29e4e36748c",
+    "source": "The Defiant",
+    "title": "XRP Ledger Fix for Pool-Token Trades Clears Vote Threshold",
+    "url": "https://thedefiant.io/news/security/xrp-ledger-fix-for-pool-token-trades-clears-vote-threshold",
+    "published_at": "Sun, 20 Dec 2026 22:42:17 GMT",
+    "fetched_at": "2026-12-21T01:30:14.611343+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122101",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,933,577,034 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-21T01:30:18.850859+00:00",
+    "used": false
   }
 ]
