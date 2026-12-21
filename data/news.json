@@ -1,77 +1,5 @@
 [
   {
-    "id": "rss_d1c6bc429b29",
-    "source": "Cointelegraph Base",
-    "title": "Base completes Cobalt upgrade, adds new tools for tokenized assets",
-    "url": "https://cointelegraph.com/news/base-cobalt-upgrade-tokenized-finance-b20-kyc?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Wed, 30 Sep 2026 19:00:00 +0000",
-    "fetched_at": "2026-12-14T01:44:32.126978+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_ff1379dc8a5e",
-    "source": "CoinDesk",
-    "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-    "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-    "published_at": "Sun, 13 Dec 2026 17:56:09 +0000",
-    "fetched_at": "2026-12-14T01:44:32.126978+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_39e4c32e8032",
-    "source": "CoinDesk",
-    "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-    "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-    "published_at": "Sun, 13 Dec 2026 15:29:42 +0000",
-    "fetched_at": "2026-12-14T01:44:32.126978+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_c75b66cad7e4",
-    "source": "The Defiant",
-    "title": "Google Opens Gemini 4 to Outside Coding Agents in Ultra Pilot",
-    "url": "https://thedefiant.io/frontier/ai/google-opens-gemini-4-to-outside-coding-agents-in-ultra-pilot",
-    "published_at": "Sun, 13 Dec 2026 23:43:58 GMT",
-    "fetched_at": "2026-12-14T01:44:32.126978+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_d4756f404a98",
-    "source": "The Defiant",
-    "title": "Azure Storage Outage Persists as Microsoft Restores Servers",
-    "url": "https://thedefiant.io/frontier/infrastructure/azure-storage-outage-persists-as-microsoft-restores-servers",
-    "published_at": "Sun, 13 Dec 2026 22:49:34 GMT",
-    "fetched_at": "2026-12-14T01:44:32.126978+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_c64f1a903caf",
-    "source": "The Defiant",
-    "title": "South Korea Clears KDAC to Broker Off-Exchange Crypto Trades",
-    "url": "https://thedefiant.io/converge/regulation/south-korea-clears-kdac-to-broker-off-exchange-crypto-trades",
-    "published_at": "Sun, 13 Dec 2026 12:30:34 GMT",
-    "fetched_at": "2026-12-14T01:44:32.126978+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_6f4962c86a0b",
-    "source": "Decrypt",
-    "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-    "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-    "published_at": "Sun, 13 Dec 2026 15:01:03 +0000",
-    "fetched_at": "2026-12-14T01:44:32.126978+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026121401",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,848,341,686 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-14T01:44:35.557083+00:00",
-    "used": false
-  },
-  {
     "id": "rss_18d775190419",
     "source": "Cointelegraph Base",
     "title": "Base’s 1:1-backed tokenized equities launch ‘imminent,’ Pollak says",
@@ -2652,6 +2580,159 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-21T01:30:18.850859+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_bad10e6a6a5b",
+    "source": "The Defiant",
+    "title": "SlowMist Warns of Wider Use of Two iPhone Exploits",
+    "url": "https://thedefiant.io/news/security/slowmist-warns-of-wider-use-of-two-iphone-exploits",
+    "published_at": "Mon, 21 Dec 2026 05:54:34 GMT",
+    "fetched_at": "2026-12-21T08:42:14.378080+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b288e2dec569",
+    "source": "The Defiant",
+    "title": "Texas Sets 15-Year Grid Billing Floor for Large Loads",
+    "url": "https://thedefiant.io/frontier/infrastructure/texas-sets-15-year-grid-billing-floor-for-large-loads",
+    "published_at": "Mon, 21 Dec 2026 05:20:36 GMT",
+    "fetched_at": "2026-12-21T08:42:14.378080+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_1861ecb7b6d0",
+    "source": "The Defiant",
+    "title": "30.8 Million SKY Transfer Tests New Disclosure Rule",
+    "url": "https://thedefiant.io/news/defi/30-8-million-sky-transfer-tests-new-disclosure-rule",
+    "published_at": "Mon, 21 Dec 2026 05:12:12 GMT",
+    "fetched_at": "2026-12-21T08:42:14.378080+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_9af61004ed54",
+    "source": "The Defiant",
+    "title": "Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale",
+    "url": "https://thedefiant.io/news/hacks/doge-gay-bridge-exploit-yields-1-353-eth-in-one-sale",
+    "published_at": "Mon, 21 Dec 2026 05:05:21 GMT",
+    "fetched_at": "2026-12-21T08:42:14.378080+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_1b4659bba2f0",
+    "source": "The Defiant",
+    "title": "BOB Plans March 20 Chain Halt, Setting tBTC Deadline",
+    "url": "https://thedefiant.io/news/blockchains/bob-plans-march-20-chain-halt-setting-tbtc-deadline",
+    "published_at": "Mon, 21 Dec 2026 05:00:42 GMT",
+    "fetched_at": "2026-12-21T08:42:14.378080+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d8b9cdbbdc2d",
+    "source": "The Defiant",
+    "title": "Senate Confirms Four Commissioners for SEC and CFTC",
+    "url": "https://thedefiant.io/news/regulation/senate-confirms-four-commissioners-for-sec-and-cftc",
+    "published_at": "Mon, 21 Dec 2026 04:51:12 GMT",
+    "fetched_at": "2026-12-21T08:42:14.378080+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d543a0ce1327",
+    "source": "The Defiant",
+    "title": "Microsoft Moves Up Post-Quantum Security Target to 2027",
+    "url": "https://thedefiant.io/frontier/technology/microsoft-moves-up-post-quantum-security-target-to-2027",
+    "published_at": "Mon, 21 Dec 2026 04:43:30 GMT",
+    "fetched_at": "2026-12-21T08:42:14.378080+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_696feb7f032b",
+    "source": "The Defiant",
+    "title": "Initia Remains Halted After $3.5 Million USDC Theft",
+    "url": "https://thedefiant.io/news/hacks/initia-remains-halted-after-3-5-million-usdc-theft",
+    "published_at": "Mon, 21 Dec 2026 04:38:25 GMT",
+    "fetched_at": "2026-12-21T08:42:14.378080+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_852a22c65aa9",
+    "source": "The Defiant",
+    "title": "Aptos Approves Quantum-Resistant Signing for Accounts",
+    "url": "https://thedefiant.io/news/blockchains/aptos-approves-quantum-resistant-signing-for-accounts",
+    "published_at": "Mon, 21 Dec 2026 04:37:08 GMT",
+    "fetched_at": "2026-12-21T08:42:14.378080+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_f4649662b112",
+    "source": "The Defiant",
+    "title": "Panoptic and EVAA Keep Markets Paused After Exploits",
+    "url": "https://thedefiant.io/news/hacks/panoptic-and-evaa-keep-markets-paused-after-exploits",
+    "published_at": "Mon, 21 Dec 2026 04:36:06 GMT",
+    "fetched_at": "2026-12-21T08:42:14.378080+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e43ce8dc75d8",
+    "source": "The Defiant",
+    "title": "SEC Staff Give Equiniti’s Digital Share Bridge Relief",
+    "url": "https://thedefiant.io/converge/regulation/sec-staff-give-equiniti-s-digital-share-bridge-relief",
+    "published_at": "Mon, 21 Dec 2026 04:28:24 GMT",
+    "fetched_at": "2026-12-21T08:42:14.378080+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_8c3849323152",
+    "source": "The Defiant",
+    "title": "OpenAI Faces Tougher Terms on New Chip-Backed Loans: FT",
+    "url": "https://thedefiant.io/frontier/ai/openai-faces-tougher-terms-on-new-chip-backed-loans-ft",
+    "published_at": "Mon, 21 Dec 2026 04:17:03 GMT",
+    "fetched_at": "2026-12-21T08:42:14.378080+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_742193398f76",
+    "source": "The Defiant",
+    "title": "OpenAI Halts Internal AI Test Over Unapproved Web Access",
+    "url": "https://thedefiant.io/frontier/ai/openai-halts-internal-ai-test-over-unapproved-web-access",
+    "published_at": "Mon, 21 Dec 2026 04:06:32 GMT",
+    "fetched_at": "2026-12-21T08:42:14.378080+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_723ec767ea24",
+    "source": "The Defiant",
+    "title": "OpenAI Puts Safety Teams Back Under Its Research Chief",
+    "url": "https://thedefiant.io/frontier/ai/openai-puts-safety-teams-back-under-its-research-chief",
+    "published_at": "Mon, 21 Dec 2026 03:47:41 GMT",
+    "fetched_at": "2026-12-21T08:42:14.378080+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_91fe406f4079",
+    "source": "The Defiant",
+    "title": "South Korea Approves $7.6B for Texas AI Power Plant",
+    "url": "https://thedefiant.io/frontier/technology/south-korea-approves-7-6b-for-texas-ai-power-plant",
+    "published_at": "Mon, 21 Dec 2026 03:40:29 GMT",
+    "fetched_at": "2026-12-21T08:42:14.378080+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c18fd2ea965e",
+    "source": "Bankless",
+    "title": "Panoptic V2 Drained for ~$400k Amid a Spate of New DeFi Hacks",
+    "url": "https://www.bankless.com/read/news/panoptic-v2-drained-for-400k-amid-a-spate-of-new-defi-hacks",
+    "published_at": "Sun, 20 Dec 2026 21:58:57 -0500",
+    "fetched_at": "2026-12-21T08:42:14.378080+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122108",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,896,292,989 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-21T08:42:17.184111+00:00",
     "used": false
   }
 ]
