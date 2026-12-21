@@ -1,176 +1,5 @@
 [
   {
-    "id": "rss_18d775190419",
-    "source": "Cointelegraph Base",
-    "title": "Base’s 1:1-backed tokenized equities launch ‘imminent,’ Pollak says",
-    "url": "https://cointelegraph.com/news/bases-tokenized-equities-imminent-pollak?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Tue, 21 Jul 2026 07:06:12 +0000",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_788ed928bf1f",
-    "source": "CoinDesk",
-    "title": "The bond market is trying to tell us something. Risk assets may not like it",
-    "url": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
-    "published_at": "Mon, 14 Dec 2026 12:15:00 +0000",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_72f35614a250",
-    "source": "CoinDesk",
-    "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
-    "url": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
-    "published_at": "Mon, 14 Dec 2026 10:54:44 +0000",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_25ddc662748d",
-    "source": "CoinDesk",
-    "title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
-    "url": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead",
-    "published_at": "Mon, 14 Dec 2026 10:16:02 +0000",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_54e9fc6b94a3",
-    "source": "The Defiant",
-    "title": "Azure Front Door Routing Issue Disrupts Microsoft 365 Access",
-    "url": "https://thedefiant.io/frontier/infrastructure/azure-front-door-routing-issue-disrupts-microsoft-365-access",
-    "published_at": "Mon, 14 Dec 2026 16:48:00 GMT",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_41bc84e43dd6",
-    "source": "The Defiant",
-    "title": "FBI and Partners Disrupt Akira Ransomware Network",
-    "url": "https://thedefiant.io/news/hacks/fbi-and-partners-disrupt-akira-ransomware-network",
-    "published_at": "Mon, 14 Dec 2026 16:19:18 GMT",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_28d93d07f91f",
-    "source": "The Defiant",
-    "title": "Tydro Ranks No. 2 on Aave V3 With $514 Million in Loans",
-    "url": "https://thedefiant.io/news/defi/tydro-ranks-no-2-on-aave-v3-with-514-million-in-loans",
-    "published_at": "Mon, 14 Dec 2026 15:51:31 GMT",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_dd996c603460",
-    "source": "The Defiant",
-    "title": "Anthropic Shares Rebound Ahead of IPO Lockup Release",
-    "url": "https://thedefiant.io/frontier/markets/anthropic-shares-rebound-ahead-of-ipo-lockup-release",
-    "published_at": "Mon, 14 Dec 2026 15:29:33 GMT",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_957103ab09b1",
-    "source": "The Defiant",
-    "title": "Kraken Pro Adds Bitcoin-Backed USDC Loans Through Tydro",
-    "url": "https://thedefiant.io/news/defi/kraken-pro-adds-bitcoin-backed-usdc-loans-through-tydro",
-    "published_at": "Mon, 14 Dec 2026 15:24:29 GMT",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_ad83a495660b",
-    "source": "The Defiant",
-    "title": "Figure Says Users Can Seek Credit From Goldman Sachs",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/figure-says-users-can-seek-credit-from-goldman-sachs",
-    "published_at": "Mon, 14 Dec 2026 15:15:07 GMT",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_cb084361a9d9",
-    "source": "The Defiant",
-    "title": "Old NiftyConnect Contract Used to Drain 29 Ethereum NFTs",
-    "url": "https://thedefiant.io/news/hacks/old-niftyconnect-contract-used-to-drain-29-ethereum-nfts",
-    "published_at": "Mon, 14 Dec 2026 15:11:50 GMT",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_ffd1a1a9b45c",
-    "source": "The Defiant",
-    "title": "QCP Posts Tokenized Fund Shares as After-Hours Margin",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/qcp-posts-tokenized-fund-shares-as-after-hours-margin",
-    "published_at": "Mon, 14 Dec 2026 15:01:24 GMT",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_c22a41fdd80b",
-    "source": "The Defiant",
-    "title": "Zcash Sets Mainnet Block for Post-Quantum NU8 Upgrade",
-    "url": "https://thedefiant.io/news/blockchains/zcash-sets-mainnet-block-for-post-quantum-nu8-upgrade",
-    "published_at": "Mon, 14 Dec 2026 14:57:20 GMT",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_33ba5bccaf8c",
-    "source": "The Defiant",
-    "title": "Bottomline’s Chainlink Deal Gives Banks a Route Onchain",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/bottomline-s-chainlink-deal-gives-banks-a-route-onchain",
-    "published_at": "Mon, 14 Dec 2026 14:53:59 GMT",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_99f47e1bb3b2",
-    "source": "The Defiant",
-    "title": "Abstract Moves Shutdown Countdown to Noon Tuesday",
-    "url": "https://thedefiant.io/news/blockchains/abstract-moves-shutdown-countdown-to-noon-tuesday",
-    "published_at": "Mon, 14 Dec 2026 14:43:01 GMT",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_a029f03e7053",
-    "source": "The Defiant",
-    "title": "Velocity Shutdown Cuts Off Fee Revenue for Drift Recovery",
-    "url": "https://thedefiant.io/news/defi/velocity-shutdown-cuts-off-fee-revenue-for-drift-recovery",
-    "published_at": "Mon, 14 Dec 2026 14:41:35 GMT",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_0291de6dd95c",
-    "source": "The Defiant",
-    "title": "Trezor Says Skladon Breach Exposed 114,133 Customers’ Data",
-    "url": "https://thedefiant.io/news/security/trezor-says-skladon-breach-exposed-114-133-customers-data",
-    "published_at": "Mon, 14 Dec 2026 14:27:34 GMT",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_bac973f84acb",
-    "source": "The Defiant",
-    "title": "Trump Accounts Get First SpaceX Shares From Shotwells",
-    "url": "https://thedefiant.io/frontier/markets/trump-accounts-get-first-spacex-shares-from-shotwells",
-    "published_at": "Mon, 14 Dec 2026 14:26:28 GMT",
-    "fetched_at": "2026-12-14T17:10:31.771065+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026121417",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,827,006,567 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-14T17:10:33.757662+00:00",
-    "used": false
-  },
-  {
     "id": "rss_ebd7c912e55e",
     "source": "Cointelegraph Base",
     "title": "BNB Chain crosses $1B in tokenized stocks, ETFs as market hits $3.7B",
@@ -2733,6 +2562,222 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-21T08:42:17.184111+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d1c6bc429b29",
+    "source": "Cointelegraph Base",
+    "title": "Base completes Cobalt upgrade, adds new tools for tokenized assets",
+    "url": "https://cointelegraph.com/news/base-cobalt-upgrade-tokenized-finance-b20-kyc?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Wed, 30 Sep 2026 19:00:00 +0000",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_40578cb1fdb7",
+    "source": "CoinDesk",
+    "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+    "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+    "published_at": "Mon, 21 Dec 2026 16:45:59 +0000",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_6c07962d62fb",
+    "source": "CoinDesk",
+    "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+    "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+    "published_at": "Mon, 21 Dec 2026 12:49:28 +0000",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_bd5471eba858",
+    "source": "CoinDesk",
+    "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
+    "url": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
+    "published_at": "Mon, 21 Dec 2026 12:02:08 +0000",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b3f7bedfc165",
+    "source": "The Defiant",
+    "title": "JCB Tests Stablecoin Payments at Tokyo’s Matsuya Ginza",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/jcb-tests-stablecoin-payments-at-tokyo-s-matsuya-ginza",
+    "published_at": "Mon, 21 Dec 2026 18:07:43 GMT",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_cd2f50e95762",
+    "source": "The Defiant",
+    "title": "Re Reopens Instant reUSD Redemptions With a 0.25% Fee",
+    "url": "https://thedefiant.io/news/defi/re-reopens-instant-reusd-redemptions-with-a-0-25-fee",
+    "published_at": "Mon, 21 Dec 2026 17:59:07 GMT",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_6b8fb8ee53ab",
+    "source": "The Defiant",
+    "title": "Stripe’s Bridge Wins Final OCC Approval for Trust Bank",
+    "url": "https://thedefiant.io/converge/regulation/stripe-s-bridge-wins-final-occ-approval-for-trust-bank",
+    "published_at": "Mon, 21 Dec 2026 17:52:38 GMT",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_004953e16895",
+    "source": "The Defiant",
+    "title": "Hazel Opens Tokenized Deposit Network to US Banks",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/hazel-opens-tokenized-deposit-network-to-us-banks",
+    "published_at": "Mon, 21 Dec 2026 17:41:59 GMT",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c24b62f610b9",
+    "source": "The Defiant",
+    "title": "Casa Says Data Breach Exposed Emails, Not Wallet Keys",
+    "url": "https://thedefiant.io/news/security/casa-says-data-breach-exposed-emails-not-wallet-keys",
+    "published_at": "Mon, 21 Dec 2026 17:41:32 GMT",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_8734e98959f4",
+    "source": "The Defiant",
+    "title": "SynFutures Exploit Sends About 610,000 USDC to One Wallet",
+    "url": "https://thedefiant.io/news/hacks/synfutures-exploit-sends-about-610-000-usdc-to-one-wallet",
+    "published_at": "Mon, 21 Dec 2026 17:18:06 GMT",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_1234eff729a9",
+    "source": "The Defiant",
+    "title": "Mesh Payments Selects MoonPay to Bring Stablecoin Infrastructure to Global Spend Management",
+    "url": "https://thedefiant.io/news/tradfi-and-fintech/mesh-payments-moonpay-stablecoin-infrastructure-global-spend-management",
+    "published_at": "Mon, 21 Dec 2026 17:00:00 GMT",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_9e188176da50",
+    "source": "The Defiant",
+    "title": "ONDO Falls 24%, Far Outpacing Bitcoin’s Drop",
+    "url": "https://thedefiant.io/news/markets/ondo-falls-24-far-outpacing-bitcoin-s-drop",
+    "published_at": "Mon, 21 Dec 2026 16:54:54 GMT",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_524872d039ce",
+    "source": "The Defiant",
+    "title": "SpaceX and Musk’s Stock Gifts Reach Trump Accounts",
+    "url": "https://thedefiant.io/frontier/markets/spacex-and-musk-s-stock-gifts-reach-trump-accounts",
+    "published_at": "Mon, 21 Dec 2026 16:47:18 GMT",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_584b9427a259",
+    "source": "The Defiant",
+    "title": "Aero Overtakes PancakeSwap in 30-Day Spot DEX Volume",
+    "url": "https://thedefiant.io/news/defi/aero-overtakes-pancakeswap-in-30-day-spot-dex-volume",
+    "published_at": "Mon, 21 Dec 2026 16:22:37 GMT",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_64b14288f6a8",
+    "source": "The Defiant",
+    "title": "EU to Review Nvidia’s $12.9 Billion Hugging Face Deal",
+    "url": "https://thedefiant.io/frontier/regulation/eu-to-review-nvidia-s-12-9-billion-hugging-face-deal",
+    "published_at": "Mon, 21 Dec 2026 16:12:02 GMT",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_041eb74a2a84",
+    "source": "The Defiant",
+    "title": "Chainflip Restarts Cross-Chain Swaps After Vault Hack",
+    "url": "https://thedefiant.io/news/hacks/chainflip-restarts-cross-chain-swaps-after-vault-hack",
+    "published_at": "Mon, 21 Dec 2026 15:33:51 GMT",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d879b0e5638a",
+    "source": "The Defiant",
+    "title": "Swift Reiterates Blockchain Ledger Is Ready for Early Use",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/swift-reiterates-blockchain-ledger-is-ready-for-early-use",
+    "published_at": "Mon, 21 Dec 2026 15:08:48 GMT",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_8639d647cdf4",
+    "source": "The Defiant",
+    "title": "Anthropic Shares Slide 9% on First Day in Nasdaq-100",
+    "url": "https://thedefiant.io/frontier/markets/anthropic-shares-slide-9-on-first-day-in-nasdaq-100",
+    "published_at": "Mon, 21 Dec 2026 15:01:31 GMT",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a01b795d8246",
+    "source": "The Defiant",
+    "title": "Warren Urges DOJ to Scrutinize Nvidia’s Hugging Face Deal",
+    "url": "https://thedefiant.io/frontier/regulation/warren-urges-doj-to-scrutinize-nvidia-s-hugging-face-deal",
+    "published_at": "Mon, 21 Dec 2026 14:51:05 GMT",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e963341b5ddf",
+    "source": "CryptoSlate",
+    "title": "Tether’s $55 million USDT wind-down reveals a growing liquidity divide",
+    "url": "https://cryptoslate.com/tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide/",
+    "published_at": "Mon, 21 Dec 2026 16:00:02 +0000",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5b5a1a78cd28",
+    "source": "CryptoSlate",
+    "title": "Zilliqa has frozen its blockchain. Who can claim ZIL on Ethereum?",
+    "url": "https://cryptoslate.com/zilliqas-blockchain-has-frozen-how-can-holders-get-their-zil-back/",
+    "published_at": "Mon, 21 Dec 2026 14:40:40 +0000",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e0af484da277",
+    "source": "Decrypt",
+    "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+    "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+    "published_at": "Mon, 21 Dec 2026 14:28:41 +0000",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_16477f269584",
+    "source": "Decrypt",
+    "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+    "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+    "published_at": "Mon, 21 Dec 2026 10:37:09 +0000",
+    "fetched_at": "2026-12-21T18:48:49.916180+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122118",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,884,419,304 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-21T18:48:52.069172+00:00",
     "used": false
   }
 ]
