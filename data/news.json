@@ -2779,5 +2779,167 @@
     "published_at": "",
     "fetched_at": "2026-12-21T18:48:52.069172+00:00",
     "used": false
+  },
+  {
+    "id": "rss_18d775190419",
+    "source": "Cointelegraph Base",
+    "title": "Base’s 1:1-backed tokenized equities launch ‘imminent,’ Pollak says",
+    "url": "https://cointelegraph.com/news/bases-tokenized-equities-imminent-pollak?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Tue, 21 Jul 2026 07:06:12 +0000",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_35b554c42ad9",
+    "source": "The Defiant",
+    "title": "Kansas Declares Disaster After Unemployment System Hack",
+    "url": "https://thedefiant.io/frontier/ai/kansas-declares-disaster-after-unemployment-system-hack",
+    "published_at": "Tue, 22 Dec 2026 01:08:31 GMT",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_210c5620f914",
+    "source": "The Defiant",
+    "title": "US Weighs Curbs on Chinese Access to Domestic AI Compute",
+    "url": "https://thedefiant.io/frontier/regulation/us-weighs-curbs-on-chinese-access-to-domestic-ai-compute",
+    "published_at": "Tue, 22 Dec 2026 00:52:05 GMT",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ebc531d11dfa",
+    "source": "The Defiant",
+    "title": "BitGo Wins $100 Million Ruling in Galaxy Merger Fight",
+    "url": "https://thedefiant.io/converge/cefi/bitgo-wins-100-million-ruling-in-galaxy-merger-fight",
+    "published_at": "Mon, 21 Dec 2026 23:30:02 GMT",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ab83e48c3190",
+    "source": "The Defiant",
+    "title": "Aptos Enables Quantum-Resistant Signing on Mainnet",
+    "url": "https://thedefiant.io/news/blockchains/aptos-enables-quantum-resistant-signing-on-mainnet",
+    "published_at": "Mon, 21 Dec 2026 23:04:54 GMT",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_655ddb14a051",
+    "source": "The Defiant",
+    "title": "SpaceX’s Starship Deploys 24 Starlink V3 Satellites",
+    "url": "https://thedefiant.io/frontier/technology/spacex-s-starship-deploys-24-starlink-v3-satellites",
+    "published_at": "Mon, 21 Dec 2026 22:40:45 GMT",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c0b56401a0e4",
+    "source": "The Defiant",
+    "title": "Meta Rolls Out Muse Network to Let AI Agents Team Up",
+    "url": "https://thedefiant.io/frontier/ai/meta-rolls-out-muse-network-to-let-ai-agents-team-up",
+    "published_at": "Mon, 21 Dec 2026 22:15:34 GMT",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ad41f8c3db0a",
+    "source": "The Defiant",
+    "title": "OpenAI, Anthropic Float Paid Early AI Access: Axios",
+    "url": "https://thedefiant.io/frontier/ai/openai-anthropic-float-paid-early-ai-access-axios",
+    "published_at": "Mon, 21 Dec 2026 21:51:26 GMT",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5a5bc0234ae2",
+    "source": "The Defiant",
+    "title": "Nvidia GB300 Leads Kimi K3.1 Pro Power Efficiency Test",
+    "url": "https://thedefiant.io/frontier/ai/nvidia-gb300-leads-kimi-k3-1-pro-power-efficiency-test",
+    "published_at": "Mon, 21 Dec 2026 20:53:40 GMT",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_98f9ad0b08b0",
+    "source": "The Defiant",
+    "title": "OpenAI Details Tighter Controls for GPT-6.2 Cyber",
+    "url": "https://thedefiant.io/frontier/ai/openai-details-tighter-controls-for-gpt-6-2-cyber",
+    "published_at": "Mon, 21 Dec 2026 20:43:52 GMT",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_21e3ca87dad5",
+    "source": "The Defiant",
+    "title": "OpenAI Rolls Out GPT-6.2 Cyber to Select Security Teams",
+    "url": "https://thedefiant.io/frontier/ai/openai-rolls-out-gpt-6-2-cyber-to-select-security-teams",
+    "published_at": "Mon, 21 Dec 2026 20:43:29 GMT",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_f1c64dd8a2e6",
+    "source": "The Defiant",
+    "title": "Anthropic Launches Claude 5.6 With Wider Research Blocks",
+    "url": "https://thedefiant.io/frontier/ai/anthropic-launches-claude-5-6-with-wider-research-blocks",
+    "published_at": "Mon, 21 Dec 2026 20:42:46 GMT",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_951d77ba7051",
+    "source": "The Defiant",
+    "title": "Mistral Upgrades Voxtral Speech Models at the Same Price",
+    "url": "https://thedefiant.io/frontier/ai/mistral-upgrades-voxtral-speech-models-at-the-same-price",
+    "published_at": "Mon, 21 Dec 2026 20:41:30 GMT",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_7e0eead336f0",
+    "source": "The Defiant",
+    "title": "Anthropic Launches Opus 5.6 With AI Research Limits",
+    "url": "https://thedefiant.io/frontier/ai/anthropic-launches-opus-5-6-with-ai-research-limits",
+    "published_at": "Mon, 21 Dec 2026 20:01:31 GMT",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d6812f27bbe1",
+    "source": "The Defiant",
+    "title": "Aave Votes on Borrowing Speed Limits for Ethereum Core",
+    "url": "https://thedefiant.io/news/defi/aave-votes-on-borrowing-speed-limits-for-ethereum-core",
+    "published_at": "Mon, 21 Dec 2026 19:57:43 GMT",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_6fa162fdf953",
+    "source": "The Defiant",
+    "title": "micro1 Agrees to Buy AI Coding Platform OpenHands",
+    "url": "https://thedefiant.io/frontier/ai/micro1-agrees-to-buy-ai-coding-platform-openhands",
+    "published_at": "Mon, 21 Dec 2026 19:23:23 GMT",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3e185bb5bf71",
+    "source": "CryptoSlate",
+    "title": "BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities",
+    "url": "https://cryptoslate.com/bitmine-has-9-3-billion-in-ethereum-but-just-211-million-in-cash-and-marketable-securities/",
+    "published_at": "Mon, 21 Dec 2026 21:30:18 +0000",
+    "fetched_at": "2026-12-22T01:16:24.462238+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122201",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,882,156,432 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-22T01:16:26.385598+00:00",
+    "used": false
   }
 ]
