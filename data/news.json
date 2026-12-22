@@ -2941,5 +2941,95 @@
     "published_at": "",
     "fetched_at": "2026-12-22T01:16:26.385598+00:00",
     "used": false
+  },
+  {
+    "id": "rss_fdcc4572b44b",
+    "source": "CoinDesk",
+    "title": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
+    "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
+    "published_at": "Tue, 22 Dec 2026 06:27:57 +0000",
+    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_8ddcd3149966",
+    "source": "CoinDesk",
+    "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+    "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+    "published_at": "Tue, 22 Dec 2026 05:28:05 +0000",
+    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a8689368439d",
+    "source": "The Defiant",
+    "title": "Curve Pauses New Loans in Some LlamaLend Markets",
+    "url": "https://thedefiant.io/news/security/curve-pauses-new-loans-in-some-llamalend-markets",
+    "published_at": "Tue, 22 Dec 2026 07:52:22 GMT",
+    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_8decdd4d4e11",
+    "source": "The Defiant",
+    "title": "Web3Auth Opens Recovery Form for Affected Keplr Users",
+    "url": "https://thedefiant.io/news/hacks/web3auth-opens-recovery-form-for-affected-keplr-users",
+    "published_at": "Tue, 22 Dec 2026 06:56:24 GMT",
+    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_87091b6e19dc",
+    "source": "The Defiant",
+    "title": "Eclipse Sets February ETH Bridge Cutoffs Before Shutdown",
+    "url": "https://thedefiant.io/news/blockchains/eclipse-sets-february-eth-bridge-cutoffs-before-shutdown",
+    "published_at": "Tue, 22 Dec 2026 06:20:39 GMT",
+    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_62132ecede89",
+    "source": "The Defiant",
+    "title": "Notional to Shut Down, With App Access Ending March 1",
+    "url": "https://thedefiant.io/news/defi/notional-to-shut-down-with-app-access-ending-march-1",
+    "published_at": "Tue, 22 Dec 2026 04:43:44 GMT",
+    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_dc99ddd1c540",
+    "source": "The Defiant",
+    "title": "OKX CEO Disputes Report of 10 Exchange Security Flaws",
+    "url": "https://thedefiant.io/news/security/okx-ceo-disputes-report-of-10-exchange-security-flaws",
+    "published_at": "Tue, 22 Dec 2026 03:48:38 GMT",
+    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_bd65397af836",
+    "source": "The Defiant",
+    "title": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit",
+    "published_at": "Tue, 22 Dec 2026 03:01:49 GMT",
+    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c0e7330e98ad",
+    "source": "The Defiant",
+    "title": "Kimi K3.2 Flash Matches Pro’s Score on AI Benchmark",
+    "url": "https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark",
+    "published_at": "Tue, 22 Dec 2026 02:53:54 GMT",
+    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122207",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $3,894,590,507 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-22T07:53:09.336114+00:00",
+    "used": false
   }
 ]
