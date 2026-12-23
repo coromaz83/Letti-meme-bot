@@ -3247,5 +3247,122 @@
     "published_at": "",
     "fetched_at": "2026-12-23T08:37:53.547496+00:00",
     "used": false
+  },
+  {
+    "id": "rss_e7b739cd0177",
+    "source": "The Defiant",
+    "title": "Anthropic Shares Jump 9.6%, Erasing Tuesday’s Loss",
+    "url": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-9-6-erasing-tuesday-s-loss",
+    "published_at": "Wed, 23 Dec 2026 15:56:10 GMT",
+    "fetched_at": "2026-12-23T16:27:20.610722+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d70d277c665d",
+    "source": "The Defiant",
+    "title": "Axelar Sets Earlier Deadline to Bridge Out of Scroll",
+    "url": "https://thedefiant.io/news/infrastructure/axelar-sets-earlier-deadline-to-bridge-out-of-scroll",
+    "published_at": "Wed, 23 Dec 2026 15:35:10 GMT",
+    "fetched_at": "2026-12-23T16:27:20.610722+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d263199ffa67",
+    "source": "The Defiant",
+    "title": "Cielo to Shut Down Multichain Wallet Tracking and Trading",
+    "url": "https://thedefiant.io/news/infrastructure/cielo-to-shut-down-multichain-wallet-tracking-and-trading",
+    "published_at": "Wed, 23 Dec 2026 15:24:07 GMT",
+    "fetched_at": "2026-12-23T16:27:20.610722+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_f538f603314d",
+    "source": "The Defiant",
+    "title": "OKX’s X Layer Adds Post-Quantum Signature Checks",
+    "url": "https://thedefiant.io/news/blockchains/okx-s-x-layer-adds-post-quantum-signature-checks",
+    "published_at": "Wed, 23 Dec 2026 14:40:28 GMT",
+    "fetched_at": "2026-12-23T16:27:20.610722+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_44a02512bb00",
+    "source": "The Defiant",
+    "title": "US Core Inflation Rises to 3.4% as Monthly Pace Slows",
+    "url": "https://thedefiant.io/news/markets/us-core-inflation-rises-to-3-4-as-monthly-pace-slows",
+    "published_at": "Wed, 23 Dec 2026 13:44:12 GMT",
+    "fetched_at": "2026-12-23T16:27:20.610722+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_2309800d9fad",
+    "source": "The Defiant",
+    "title": "ZKsync Era Adds Hash-Based Proof After BN254 Warning",
+    "url": "https://thedefiant.io/news/security/zksync-era-adds-hash-based-proof-after-bn254-warning",
+    "published_at": "Wed, 23 Dec 2026 13:43:45 GMT",
+    "fetched_at": "2026-12-23T16:27:20.610722+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d94f96d3ca54",
+    "source": "The Defiant",
+    "title": "California Proposes $2.5 Million Waymo Fine Over Minors",
+    "url": "https://thedefiant.io/frontier/technology/california-proposes-2-5-million-waymo-fine-over-minors",
+    "published_at": "Wed, 23 Dec 2026 13:03:48 GMT",
+    "fetched_at": "2026-12-23T16:27:20.610722+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5dad52a516dd",
+    "source": "The Defiant",
+    "title": "SOL Strategies Posts C$102.1M Loss, Discloses Waived Default",
+    "url": "https://thedefiant.io/news/tokens/sol-strategies-posts-c-102-1m-loss-discloses-waived-default",
+    "published_at": "Wed, 23 Dec 2026 12:52:15 GMT",
+    "fetched_at": "2026-12-23T16:27:20.610722+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_1e66494d9e9f",
+    "source": "The Defiant",
+    "title": "Aster Opens Vote on Burning ASTER Bought With Protocol Fees",
+    "url": "https://thedefiant.io/news/defi/aster-opens-vote-on-burning-aster-bought-with-protocol-fees",
+    "published_at": "Wed, 23 Dec 2026 12:14:26 GMT",
+    "fetched_at": "2026-12-23T16:27:20.610722+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c53eceeb65f1",
+    "source": "The Defiant",
+    "title": "Cohere Closes Aleph Alpha Deal in Sovereign AI Push",
+    "url": "https://thedefiant.io/frontier/ai/cohere-closes-aleph-alpha-deal-in-sovereign-ai-push",
+    "published_at": "Wed, 23 Dec 2026 11:06:38 GMT",
+    "fetched_at": "2026-12-23T16:27:20.610722+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_236b9cf00ba0",
+    "source": "The Defiant",
+    "title": "SpaceX on Track for $250B in Nvidia Chips in 2027: NYT",
+    "url": "https://thedefiant.io/frontier/ai/spacex-on-track-for-250b-in-nvidia-chips-in-2027-nyt",
+    "published_at": "Wed, 23 Dec 2026 11:01:30 GMT",
+    "fetched_at": "2026-12-23T16:27:20.610722+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b41853b91e3e",
+    "source": "The Defiant",
+    "title": "AI Labs Tighten Guardrails on Cryptography Research",
+    "url": "https://thedefiant.io/frontier/ai/ai-labs-tighten-guardrails-on-cryptography-research",
+    "published_at": "Wed, 23 Dec 2026 10:34:31 GMT",
+    "fetched_at": "2026-12-23T16:27:20.610722+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122316",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,015,435,035 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-23T16:27:23.165083+00:00",
+    "used": false
   }
 ]
