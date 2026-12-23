@@ -1,230 +1,5 @@
 [
   {
-    "id": "rss_865568549b20",
-    "source": "Cointelegraph Base",
-    "title": "Anchorage Digital adds institutional access to Frgmnt’s fUSD stablecoin",
-    "url": "https://cointelegraph.com/news/anchorage-digital-adds-institutional-access-to-frgmnts-fusd-stablecoin?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Fri, 11 Sep 2026 16:05:15 +0000",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_144b5c8f4840",
-    "source": "Cointelegraph Base",
-    "title": "Optimism moves 546.9M OP from future airdrops to ecosystem growth fund",
-    "url": "https://cointelegraph.com/news/optimism-moves-5469m-op-from-future-airdrops-to-ecosystem-growth-fund?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Thu, 20 Aug 2026 15:43:00 +0000",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3cbb9fdb2d7f",
-    "source": "Cointelegraph Base",
-    "title": "Base’s social bet left it trailing in prediction markets and perps: Pollak",
-    "url": "https://cointelegraph.com/news/bases-social-bet-left-it-trailing-in-prediction-markets-and-perps-pollak?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Thu, 16 Jul 2026 01:14:58 +0000",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_4c538d194794",
-    "source": "CoinDesk",
-    "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
-    "url": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
-    "published_at": "Wed, 16 Dec 2026 13:00:00 +0000",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_296bf86cab11",
-    "source": "CoinDesk",
-    "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-    "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-    "published_at": "Wed, 16 Dec 2026 12:21:44 +0000",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3a8e53db36cf",
-    "source": "The Defiant",
-    "title": "Jeffries’ AI ‘Bill of Rights’ Calls for Prelaunch Review",
-    "url": "https://thedefiant.io/frontier/regulation/jeffries-ai-bill-of-rights-calls-for-prelaunch-review",
-    "published_at": "Wed, 16 Dec 2026 17:45:42 GMT",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_36b0b40f410e",
-    "source": "The Defiant",
-    "title": "Abstract’s Proposed Post-Shutdown Claim Excludes USDC",
-    "url": "https://thedefiant.io/news/blockchains/abstract-s-proposed-post-shutdown-claim-excludes-usdc",
-    "published_at": "Wed, 16 Dec 2026 17:33:17 GMT",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3abcd3206257",
-    "source": "The Defiant",
-    "title": "Bitcoin Falls Below $43,000, Erasing Most of Its Rebound",
-    "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-43-000-erasing-most-of-its-rebound",
-    "published_at": "Wed, 16 Dec 2026 17:23:37 GMT",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_c88b3c714914",
-    "source": "The Defiant",
-    "title": "DOJ Names Five Banks in Political Debanking Report",
-    "url": "https://thedefiant.io/converge/regulation/doj-names-five-banks-in-political-debanking-report",
-    "published_at": "Wed, 16 Dec 2026 17:21:40 GMT",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3672f7a51380",
-    "source": "The Defiant",
-    "title": "Aave Adds Seven Coinbase Stock Tokens as Collateral on Base",
-    "url": "https://thedefiant.io/news/defi/aave-adds-seven-coinbase-stock-tokens-as-collateral-on-base",
-    "published_at": "Wed, 16 Dec 2026 17:07:43 GMT",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b9c91940f91a",
-    "source": "The Defiant",
-    "title": "Anthropic in Talks for $17 Billion in Chip Debt: Bloomberg",
-    "url": "https://thedefiant.io/frontier/ai/anthropic-in-talks-for-17-billion-in-chip-debt-bloomberg",
-    "published_at": "Wed, 16 Dec 2026 17:04:02 GMT",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_ccd3c6f4faf7",
-    "source": "The Defiant",
-    "title": "Optimism Sets 2027 Target for Post-Quantum Upgrades",
-    "url": "https://thedefiant.io/news/blockchains/optimism-sets-2027-target-for-post-quantum-upgrades",
-    "published_at": "Wed, 16 Dec 2026 17:01:54 GMT",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_e56d5e1e5cf6",
-    "source": "The Defiant",
-    "title": "OpenAI Faces Bank Resistance on Pre-IPO Credit: Reuters",
-    "url": "https://thedefiant.io/frontier/ai/openai-faces-bank-resistance-on-pre-ipo-credit-reuters",
-    "published_at": "Wed, 16 Dec 2026 17:00:51 GMT",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_0d30b188d20d",
-    "source": "The Defiant",
-    "title": "Texas Approves Air Permits for Chevron’s Kilby Plant",
-    "url": "https://thedefiant.io/frontier/technology/texas-approves-air-permits-for-chevron-s-kilby-plant",
-    "published_at": "Wed, 16 Dec 2026 16:37:41 GMT",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_8d5f8a8b4b52",
-    "source": "The Defiant",
-    "title": "Aave Liquidator Receives 27,680 WETH From Borrower",
-    "url": "https://thedefiant.io/news/defi/aave-liquidator-receives-27-680-weth-from-borrower",
-    "published_at": "Wed, 16 Dec 2026 16:24:50 GMT",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b496738bca2e",
-    "source": "The Defiant",
-    "title": "Replit Buys Cline, the Open-Source AI Coding Agent",
-    "url": "https://thedefiant.io/frontier/ai/replit-buys-cline-the-open-source-ai-coding-agent",
-    "published_at": "Wed, 16 Dec 2026 16:22:24 GMT",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_05c6bc0c9af5",
-    "source": "The Defiant",
-    "title": "Anthropic Confirms Arm Helped Build AI Hardware Standard",
-    "url": "https://thedefiant.io/frontier/ai/anthropic-confirms-arm-helped-build-ai-hardware-standard",
-    "published_at": "Wed, 16 Dec 2026 16:12:19 GMT",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3626905d011b",
-    "source": "The Defiant",
-    "title": "Google Debuts Gemini Titanium for Vetted Defenders",
-    "url": "https://thedefiant.io/frontier/ai/google-debuts-gemini-titanium-for-vetted-defenders",
-    "published_at": "Wed, 16 Dec 2026 16:11:39 GMT",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_8eeef03759c9",
-    "source": "The Defiant",
-    "title": "Arm Details Fleet Support for Anthropic’s AI Hardware Standard",
-    "url": "https://thedefiant.io/frontier/ai/arm-details-fleet-support-for-anthropic-s-ai-hardware-standard",
-    "published_at": "Wed, 16 Dec 2026 16:10:50 GMT",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_a5bb2ef0bf77",
-    "source": "The Defiant",
-    "title": "Tesla Seeks California Permit for Driverless Testing",
-    "url": "https://thedefiant.io/frontier/technology/tesla-seeks-california-permit-for-driverless-testing",
-    "published_at": "Wed, 16 Dec 2026 16:03:11 GMT",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_9d269640bf9a",
-    "source": "CryptoSlate",
-    "title": "Tether overtakes Ethereum even as USDT shrinks",
-    "url": "https://cryptoslate.com/tether-overtakes-ethereum-as-bloomberg-strategist-warns-bitcoin-could-be-next/",
-    "published_at": "Wed, 16 Dec 2026 16:30:47 +0000",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_48179e7ee416",
-    "source": "CryptoSlate",
-    "title": "Ethereum’s quantum upgrade could undermine one of the biggest conveniences of crypto payments",
-    "url": "https://cryptoslate.com/ethereums-quantum-upgrade-could-undermine-one-of-the-biggest-conveniences-of-crypto-payments/",
-    "published_at": "Wed, 16 Dec 2026 12:30:13 +0000",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_47f434fb7e53",
-    "source": "Decrypt",
-    "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-    "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-    "published_at": "Wed, 16 Dec 2026 13:01:02 +0000",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_dc870137e0c3",
-    "source": "Bankless",
-    "title": "HYPE Passes BNB by Fully Diluted Value as It Hits Records Against BTC, ETH and SOL",
-    "url": "https://www.bankless.com/read/news/hype-passes-bnb-by-fully-diluted-value-as-it-hits-records-against-btc-eth-and-sol",
-    "published_at": "Wed, 16 Dec 2026 10:39:40 -0500",
-    "fetched_at": "2026-12-16T17:52:25.048440+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026121617",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,603,656,805 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-16T17:52:26.911361+00:00",
-    "used": false
-  },
-  {
     "id": "rss_5042c0144542",
     "source": "The Defiant",
     "title": "Tunica-Biloxi Tribe Opens Trading on Kalshi-Backed SaltTrade",
@@ -3363,6 +3138,87 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-23T16:27:23.165083+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3bedded62d1c",
+    "source": "The Defiant",
+    "title": "Aave Activates Dynamic Borrow Caps on Ethereum Core",
+    "url": "https://thedefiant.io/news/defi/aave-activates-dynamic-borrow-caps-on-ethereum-core",
+    "published_at": "Wed, 23 Dec 2026 19:50:15 GMT",
+    "fetched_at": "2026-12-23T21:29:08.414675+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_360ec900fd50",
+    "source": "The Defiant",
+    "title": "Coinbase to Suspend Trading in BLUR, DOLO and Three Others",
+    "url": "https://thedefiant.io/news/cefi/coinbase-to-suspend-trading-in-blur-dolo-and-three-others",
+    "published_at": "Wed, 23 Dec 2026 19:29:48 GMT",
+    "fetched_at": "2026-12-23T21:29:08.414675+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ed6576f72832",
+    "source": "The Defiant",
+    "title": "Treasury Sets Rules for State-Licensed Stablecoin Issuers",
+    "url": "https://thedefiant.io/converge/regulation/treasury-sets-rules-for-state-licensed-stablecoin-issuers",
+    "published_at": "Wed, 23 Dec 2026 18:50:03 GMT",
+    "fetched_at": "2026-12-23T21:29:08.414675+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_55efec1f2bc4",
+    "source": "The Defiant",
+    "title": "Brickken Says BKN Sale Breached Token-Holding Terms",
+    "url": "https://thedefiant.io/news/cefi/brickken-says-bkn-sale-breached-token-holding-terms",
+    "published_at": "Wed, 23 Dec 2026 17:39:53 GMT",
+    "fetched_at": "2026-12-23T21:29:08.414675+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a63559232804",
+    "source": "The Defiant",
+    "title": "Aave App Adds US Direct Deposit With Virtual Accounts",
+    "url": "https://thedefiant.io/news/defi/aave-app-adds-us-direct-deposit-with-virtual-accounts",
+    "published_at": "Wed, 23 Dec 2026 16:33:39 GMT",
+    "fetched_at": "2026-12-23T21:29:08.414675+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_31bb489be524",
+    "source": "CryptoSlate",
+    "title": "Ethereum has 20% more ETH waiting to move between validators than to exit staking",
+    "url": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/",
+    "published_at": "Wed, 23 Dec 2026 21:10:00 +0000",
+    "fetched_at": "2026-12-23T21:29:08.414675+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ce4c3d8f83c3",
+    "source": "Decrypt",
+    "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+    "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+    "published_at": "Wed, 23 Dec 2026 21:01:03 +0000",
+    "fetched_at": "2026-12-23T21:29:08.414675+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5b2969468d36",
+    "source": "Bankless",
+    "title": "Draft Proposal Would Put Solana Validator Locations Onchain",
+    "url": "https://www.bankless.com/read/news/draft-proposal-would-put-solana-validator-locations-onchain",
+    "published_at": "Wed, 23 Dec 2026 13:25:07 -0500",
+    "fetched_at": "2026-12-23T21:29:08.414675+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122321",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,048,469,662 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-23T21:29:11.135256+00:00",
     "used": false
   }
 ]
