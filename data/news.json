@@ -1,95 +1,5 @@
 [
   {
-    "id": "rss_c124fe824076",
-    "source": "The Defiant",
-    "title": "Notcoin More Than Doubles Ahead of Upbit Won Trading",
-    "url": "https://thedefiant.io/news/markets/notcoin-more-than-doubles-ahead-of-upbit-won-trading",
-    "published_at": "Thu, 17 Dec 2026 05:18:28 GMT",
-    "fetched_at": "2026-12-17T05:37:12.435386+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_83347bd41125",
-    "source": "The Defiant",
-    "title": "Zcash Activates Opt-In Quantum Protection With NU8",
-    "url": "https://thedefiant.io/news/blockchains/zcash-activates-opt-in-quantum-protection-with-nu8",
-    "published_at": "Thu, 17 Dec 2026 04:23:11 GMT",
-    "fetched_at": "2026-12-17T05:37:12.435386+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_86e19e63cb30",
-    "source": "The Defiant",
-    "title": "Brazil’s Senate Passes Crypto Customer Protection Bill",
-    "url": "https://thedefiant.io/news/regulation/brazil-s-senate-passes-crypto-customer-protection-bill",
-    "published_at": "Thu, 17 Dec 2026 04:21:25 GMT",
-    "fetched_at": "2026-12-17T05:37:12.435386+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_45d551cbd204",
-    "source": "The Defiant",
-    "title": "Société Générale Uses EURCV in Treasury, Report Says",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/soci-t-g-n-rale-uses-eurcv-in-treasury-report-says",
-    "published_at": "Thu, 17 Dec 2026 02:23:23 GMT",
-    "fetched_at": "2026-12-17T05:37:12.435386+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_1f123a876b1c",
-    "source": "The Defiant",
-    "title": "LayerZero Sets Dec. 18 for First Fork in Zero’s Post-Quantum Plan",
-    "url": "https://thedefiant.io/news/blockchains/layerzero-sets-dec-18-for-first-fork-in-zero-s-post-quantum-plan",
-    "published_at": "Thu, 17 Dec 2026 02:19:39 GMT",
-    "fetched_at": "2026-12-17T05:37:12.435386+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_1301ca4f05ad",
-    "source": "The Defiant",
-    "title": "G20 Leaders’ Miami Declaration Leaves Out Crypto",
-    "url": "https://thedefiant.io/news/regulation/g20-leaders-miami-declaration-leaves-out-crypto",
-    "published_at": "Thu, 17 Dec 2026 02:12:58 GMT",
-    "fetched_at": "2026-12-17T05:37:12.435386+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_c4c3c83afc4f",
-    "source": "The Defiant",
-    "title": "Artificial Analysis Ranks AI Models on What They Refuse",
-    "url": "https://thedefiant.io/frontier/ai/artificial-analysis-ranks-ai-models-on-what-they-refuse",
-    "published_at": "Thu, 17 Dec 2026 01:54:15 GMT",
-    "fetched_at": "2026-12-17T05:37:12.435386+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_777e95d59ac6",
-    "source": "The Defiant",
-    "title": "Ex-OpenAI and Anthropic Staff Question Safety Decisions",
-    "url": "https://thedefiant.io/frontier/ai/ex-openai-and-anthropic-staff-question-safety-decisions",
-    "published_at": "Thu, 17 Dec 2026 00:41:25 GMT",
-    "fetched_at": "2026-12-17T05:37:12.435386+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_e12e62d917ff",
-    "source": "The Defiant",
-    "title": "Trump Clears Amazon and Microsoft to Sign AI Safety Pact",
-    "url": "https://thedefiant.io/frontier/ai/trump-clears-amazon-and-microsoft-to-sign-ai-safety-pact",
-    "published_at": "Thu, 17 Dec 2026 00:32:03 GMT",
-    "fetched_at": "2026-12-17T05:37:12.435386+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026121705",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,763,448,057 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-17T05:37:14.425338+00:00",
-    "used": false
-  },
-  {
     "id": "rss_c1f763f989aa",
     "source": "The Defiant",
     "title": "Japan’s FSA Leans Toward Stablecoin Trading Registrations for Megabanks: Report",
@@ -3174,6 +3084,78 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-24T01:48:39.307112+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_dacf392a5c35",
+    "source": "The Defiant",
+    "title": "SK Hynix Plans $10 Billion AI and Chip Fund Investment",
+    "url": "https://thedefiant.io/frontier/ai/sk-hynix-plans-10-billion-ai-and-chip-fund-investment",
+    "published_at": "Thu, 24 Dec 2026 08:30:12 GMT",
+    "fetched_at": "2026-12-24T08:38:22.284723+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_7d4e65a71caf",
+    "source": "The Defiant",
+    "title": "Singapore to Charge Megaspeed Over Alleged Criminal Proceeds",
+    "url": "https://thedefiant.io/frontier/regulation/singapore-to-charge-megaspeed-over-alleged-criminal-proceeds",
+    "published_at": "Thu, 24 Dec 2026 08:13:14 GMT",
+    "fetched_at": "2026-12-24T08:38:22.284723+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_9ab4039defa5",
+    "source": "The Defiant",
+    "title": "SEC Staff Suggested ‘Super Intelligence’ for Anthropic IPO",
+    "url": "https://thedefiant.io/frontier/regulation/sec-staff-suggested-super-intelligence-for-anthropic-ipo",
+    "published_at": "Thu, 24 Dec 2026 06:50:54 GMT",
+    "fetched_at": "2026-12-24T08:38:22.284723+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_1c7bc1bb3915",
+    "source": "The Defiant",
+    "title": "Tencent Releases Hy4.1 Flash Weights With vLLM Support",
+    "url": "https://thedefiant.io/frontier/ai/tencent-releases-hy4-1-flash-weights-with-vllm-support",
+    "published_at": "Thu, 24 Dec 2026 05:25:29 GMT",
+    "fetched_at": "2026-12-24T08:38:22.284723+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_4204ac3ec9b1",
+    "source": "The Defiant",
+    "title": "US Says China Trade Truce Extended to July 10, 2027",
+    "url": "https://thedefiant.io/frontier/regulation/us-says-china-trade-truce-extended-to-july-10-2027",
+    "published_at": "Thu, 24 Dec 2026 03:41:12 GMT",
+    "fetched_at": "2026-12-24T08:38:22.284723+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_0913852d0caf",
+    "source": "The Defiant",
+    "title": "Paribu Reopens Withdrawals After $13.6 Million Hack",
+    "url": "https://thedefiant.io/news/hacks/paribu-reopens-withdrawals-after-13-6-million-hack",
+    "published_at": "Thu, 24 Dec 2026 03:30:35 GMT",
+    "fetched_at": "2026-12-24T08:38:22.284723+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c252e3797fe8",
+    "source": "CryptoSlate",
+    "title": "Ethereum plans to suspend a key staking penalty in its January 26 upgrade",
+    "url": "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/",
+    "published_at": "Thu, 24 Dec 2026 03:30:59 +0000",
+    "fetched_at": "2026-12-24T08:38:22.284723+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122408",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,092,492,733 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-24T08:38:23.989565+00:00",
     "used": false
   }
 ]
