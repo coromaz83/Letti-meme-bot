@@ -1,167 +1,5 @@
 [
   {
-    "id": "rss_6eac1fc4a1b1",
-    "source": "CoinDesk",
-    "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-    "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-    "published_at": "Thu, 17 Dec 2026 18:00:00 +0000",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_db2b246af82a",
-    "source": "The Defiant",
-    "title": "Meta Opens Muse’s Realtime Voice Model to Developers",
-    "url": "https://thedefiant.io/frontier/ai/meta-opens-muse-s-realtime-voice-model-to-developers",
-    "published_at": "Thu, 17 Dec 2026 18:15:28 GMT",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_102e8b2ce900",
-    "source": "The Defiant",
-    "title": "Perplexity CLI Matches Copilot Fusion’s Rounded Score of 60",
-    "url": "https://thedefiant.io/frontier/ai/perplexity-cli-matches-copilot-fusion-s-rounded-score-of-60",
-    "published_at": "Thu, 17 Dec 2026 18:09:22 GMT",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_83942265bd28",
-    "source": "The Defiant",
-    "title": "Oracle Patches Critical Flaw in Its Database Server",
-    "url": "https://thedefiant.io/frontier/technology/oracle-patches-critical-flaw-in-its-database-server",
-    "published_at": "Thu, 17 Dec 2026 17:48:55 GMT",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_7e45caef7f93",
-    "source": "The Defiant",
-    "title": "Anthropic Offers Grants to Test Claude’s Biology Ideas",
-    "url": "https://thedefiant.io/frontier/ai/anthropic-offers-grants-to-test-claude-s-biology-ideas",
-    "published_at": "Thu, 17 Dec 2026 17:30:20 GMT",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_e0e0d2e2bde4",
-    "source": "The Defiant",
-    "title": "Review: 11 Privacy Tools Give Others Instant Power Over Funds",
-    "url": "https://thedefiant.io/news/security/review-11-privacy-tools-give-others-instant-power-over-funds",
-    "published_at": "Thu, 17 Dec 2026 17:16:06 GMT",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_65ff0ff9a618",
-    "source": "The Defiant",
-    "title": "Eigen Labs Seeks End to Scheduled EIGEN Issuance in AI Shift",
-    "url": "https://thedefiant.io/news/tokens/eigen-labs-seeks-end-to-scheduled-eigen-issuance-in-ai-shift",
-    "published_at": "Thu, 17 Dec 2026 17:16:04 GMT",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_0c1a31f34028",
-    "source": "The Defiant",
-    "title": "Solana Moves Post-Quantum Finality Target to February",
-    "url": "https://thedefiant.io/news/blockchains/solana-moves-post-quantum-finality-target-to-february",
-    "published_at": "Thu, 17 Dec 2026 17:05:44 GMT",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3abe0d871f3f",
-    "source": "The Defiant",
-    "title": "Justin Drake Urges Quick Withdrawals From Tornado Cash",
-    "url": "https://thedefiant.io/news/security/justin-drake-urges-quick-withdrawals-from-tornado-cash",
-    "published_at": "Thu, 17 Dec 2026 17:02:42 GMT",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_8e7ee54b2d3a",
-    "source": "The Defiant",
-    "title": "House of Doge Drops Nasdaq Appeal, Faces $5.82M Demand",
-    "url": "https://thedefiant.io/news/cefi/house-of-doge-drops-nasdaq-appeal-faces-5-82m-demand",
-    "published_at": "Thu, 17 Dec 2026 16:58:29 GMT",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_fcf3f3e01c30",
-    "source": "The Defiant",
-    "title": "Linea Targets February to Replace BN254 in Final Proof",
-    "url": "https://thedefiant.io/news/security/linea-targets-february-to-replace-bn254-in-final-proof",
-    "published_at": "Thu, 17 Dec 2026 16:51:39 GMT",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_16dae85dfda0",
-    "source": "The Defiant",
-    "title": "Binance Sets Dates for Post-Quantum Security Upgrades",
-    "url": "https://thedefiant.io/news/security/binance-sets-dates-for-post-quantum-security-upgrades",
-    "published_at": "Thu, 17 Dec 2026 16:50:28 GMT",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_0f4ae8ca34ee",
-    "source": "The Defiant",
-    "title": "Bitcoin Rebounds Above $45,000 as Ether Jumps 11.6%",
-    "url": "https://thedefiant.io/news/markets/bitcoin-rebounds-above-45-000-as-ether-jumps-11-6",
-    "published_at": "Thu, 17 Dec 2026 16:48:51 GMT",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_67c276775b75",
-    "source": "The Defiant",
-    "title": "Ethereum Clients Prepare for a 200M Gas Limit",
-    "url": "https://thedefiant.io/news/blockchains/ethereum-clients-prepare-for-a-200m-gas-limit",
-    "published_at": "Thu, 17 Dec 2026 16:44:47 GMT",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_333feae9dfd1",
-    "source": "The Defiant",
-    "title": "BN254 Warning Shows Which Privacy Pools Can Upgrade",
-    "url": "https://thedefiant.io/news/security/bn254-warning-shows-which-privacy-pools-can-upgrade",
-    "published_at": "Thu, 17 Dec 2026 16:42:30 GMT",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b3c60f1c73f6",
-    "source": "The Defiant",
-    "title": "Texas Grid Counts 1.1 GW of Cipher Demand in Planning",
-    "url": "https://thedefiant.io/frontier/infrastructure/texas-grid-counts-1-1-gw-of-cipher-demand-in-planning",
-    "published_at": "Thu, 17 Dec 2026 16:38:21 GMT",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_72d9c48f209a",
-    "source": "Decrypt",
-    "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-    "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-    "published_at": "Thu, 17 Dec 2026 16:26:58 +0000",
-    "fetched_at": "2026-12-17T18:17:15.516645+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026121718",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,826,795,546 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-17T18:17:17.619180+00:00",
-    "used": false
-  },
-  {
     "id": "rss_b3de09567bac",
     "source": "Cointelegraph Base",
     "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
@@ -3147,6 +2985,51 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-24T16:18:22.695682+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b834aea3e2a8",
+    "source": "The Defiant",
+    "title": "Algorand Tests More Quantum-Resistant Transaction Signatures",
+    "url": "https://thedefiant.io/news/blockchains/algorand-tests-more-quantum-resistant-transaction-signatures",
+    "published_at": "Thu, 24 Dec 2026 17:56:00 GMT",
+    "fetched_at": "2026-12-24T21:25:11.718271+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_9defb8c28dd9",
+    "source": "The Defiant",
+    "title": "Microsoft Warns of Unpatched Windows File-Sharing Flaw",
+    "url": "https://thedefiant.io/frontier/technology/microsoft-warns-of-unpatched-windows-file-sharing-flaw",
+    "published_at": "Thu, 24 Dec 2026 16:54:37 GMT",
+    "fetched_at": "2026-12-24T21:25:11.718271+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e9b56197313a",
+    "source": "The Defiant",
+    "title": "Kamino Says $19M Called Back From Commodity Loans",
+    "url": "https://thedefiant.io/news/defi/kamino-says-19m-called-back-from-commodity-loans",
+    "published_at": "Thu, 24 Dec 2026 16:22:40 GMT",
+    "fetched_at": "2026-12-24T21:25:11.718271+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_48e65ed8a59e",
+    "source": "CryptoSlate",
+    "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders?",
+    "url": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/",
+    "published_at": "Thu, 24 Dec 2026 18:00:31 +0000",
+    "fetched_at": "2026-12-24T21:25:11.718271+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122421",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,108,205,288 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-24T21:25:14.448191+00:00",
     "used": false
   }
 ]
