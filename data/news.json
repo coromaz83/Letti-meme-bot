@@ -1,122 +1,5 @@
 [
   {
-    "id": "rss_c1f763f989aa",
-    "source": "The Defiant",
-    "title": "Japan’s FSA Leans Toward Stablecoin Trading Registrations for Megabanks: Report",
-    "url": "https://thedefiant.io/converge/regulation/japan-s-fsa-leans-toward-stablecoin-trading-registrations-for-megabanks-report",
-    "published_at": "Thu, 17 Dec 2026 12:31:40 GMT",
-    "fetched_at": "2026-12-17T12:47:53.583377+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_321e8b927476",
-    "source": "The Defiant",
-    "title": "Senate Leaders Plan to Seek Nvidia Board Testimony: Reuters",
-    "url": "https://thedefiant.io/frontier/regulation/senate-leaders-plan-to-seek-nvidia-board-testimony-reuters",
-    "published_at": "Thu, 17 Dec 2026 12:22:09 GMT",
-    "fetched_at": "2026-12-17T12:47:53.583377+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_0d0134f9a1cc",
-    "source": "The Defiant",
-    "title": "Bullish Says $4.2 Billion Equiniti Deal Clears Regulators",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/bullish-says-4-2-billion-equiniti-deal-clears-regulators",
-    "published_at": "Thu, 17 Dec 2026 11:59:17 GMT",
-    "fetched_at": "2026-12-17T12:47:53.583377+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_edbbef24e098",
-    "source": "The Defiant",
-    "title": "THORChain’s Bitcoin and Ethereum Swaps Remain Intermittent",
-    "url": "https://thedefiant.io/news/defi/thorchain-s-bitcoin-and-ethereum-swaps-remain-intermittent",
-    "published_at": "Thu, 17 Dec 2026 11:18:25 GMT",
-    "fetched_at": "2026-12-17T12:47:53.583377+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_e9a9bd0ce4bd",
-    "source": "The Defiant",
-    "title": "Microsoft Investigates 365 Sign-In Problems in Europe",
-    "url": "https://thedefiant.io/frontier/infrastructure/microsoft-investigates-365-sign-in-problems-in-europe",
-    "published_at": "Thu, 17 Dec 2026 10:18:24 GMT",
-    "fetched_at": "2026-12-17T12:47:53.583377+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_7e6237aa5abe",
-    "source": "The Defiant",
-    "title": "Conflux Details Mining Flaw Behind 30-Hour Finality Halt",
-    "url": "https://thedefiant.io/news/blockchains/conflux-details-mining-flaw-behind-30-hour-finality-halt",
-    "published_at": "Thu, 17 Dec 2026 09:11:25 GMT",
-    "fetched_at": "2026-12-17T12:47:53.583377+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_72b55115b9ea",
-    "source": "The Defiant",
-    "title": "Scroll Narrows Vote on Pivot to Private AI Network",
-    "url": "https://thedefiant.io/news/blockchains/scroll-narrows-vote-on-pivot-to-private-ai-network",
-    "published_at": "Thu, 17 Dec 2026 08:17:21 GMT",
-    "fetched_at": "2026-12-17T12:47:53.583377+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_4c66c53e2b21",
-    "source": "The Defiant",
-    "title": "Binance Custodian Seeks Return of $1.17B in Frozen USDC",
-    "url": "https://thedefiant.io/news/hacks/binance-custodian-seeks-return-of-1-17b-in-frozen-usdc",
-    "published_at": "Thu, 17 Dec 2026 07:24:04 GMT",
-    "fetched_at": "2026-12-17T12:47:53.583377+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_128ab4888ce1",
-    "source": "The Defiant",
-    "title": "Goldman Grants Musk a Waiver for SpaceX Share Gift",
-    "url": "https://thedefiant.io/frontier/markets/goldman-grants-musk-a-waiver-for-spacex-share-gift",
-    "published_at": "Thu, 17 Dec 2026 06:19:51 GMT",
-    "fetched_at": "2026-12-17T12:47:53.583377+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_9b49215f31c1",
-    "source": "CryptoSlate",
-    "title": "Bitcoin’s 85-day Coinbase discount may be sending traders the wrong signal",
-    "url": "https://cryptoslate.com/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal/",
-    "published_at": "Thu, 17 Dec 2026 12:25:46 +0000",
-    "fetched_at": "2026-12-17T12:47:53.583377+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b9b663fc4c5a",
-    "source": "CryptoSlate",
-    "title": "Coinbase brings BlackRock’s stock, gold and Treasury ETFs to a market that never closes",
-    "url": "https://cryptoslate.com/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-closes/",
-    "published_at": "Thu, 17 Dec 2026 09:30:26 +0000",
-    "fetched_at": "2026-12-17T12:47:53.583377+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_eb60cb48b0f2",
-    "source": "Bankless",
-    "title": "Tacit Opens Its Starfish Privacy Pool on Ethereum",
-    "url": "https://www.bankless.com/read/news/tacit-opens-its-starfish-privacy-pool-on-ethereum",
-    "published_at": "Thu, 17 Dec 2026 04:07:51 -0500",
-    "fetched_at": "2026-12-17T12:47:53.583377+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026121712",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,816,617,166 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-17T12:47:56.059493+00:00",
-    "used": false
-  },
-  {
     "id": "rss_6eac1fc4a1b1",
     "source": "CoinDesk",
     "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
@@ -3156,6 +3039,114 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-24T08:38:23.989565+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3f6cbc0d7968",
+    "source": "The Defiant",
+    "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
+    "url": "https://thedefiant.io/news/hacks/onyx-halts-bridge-after-exploit-involving-over-6b-xcn",
+    "published_at": "Thu, 24 Dec 2026 15:50:09 GMT",
+    "fetched_at": "2026-12-24T16:18:20.672427+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c5a4f1dabd28",
+    "source": "The Defiant",
+    "title": "Anthropic Shares Hit Record $160.86 in Christmas Eve Trading",
+    "url": "https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-160-86-in-christmas-eve-trading",
+    "published_at": "Thu, 24 Dec 2026 15:48:21 GMT",
+    "fetched_at": "2026-12-24T16:18:20.672427+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_78b152165c34",
+    "source": "The Defiant",
+    "title": "OpenAI Plans EIM-1 Return Under Tighter Restrictions",
+    "url": "https://thedefiant.io/frontier/ai/openai-plans-eim-1-return-under-tighter-restrictions",
+    "published_at": "Thu, 24 Dec 2026 14:51:28 GMT",
+    "fetched_at": "2026-12-24T16:18:20.672427+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_cd70b7d3a629",
+    "source": "The Defiant",
+    "title": "Gunzilla Games Pauses GUNZ Chain, Citing Cyberattack",
+    "url": "https://thedefiant.io/news/security/gunzilla-games-pauses-gunz-chain-citing-cyberattack",
+    "published_at": "Thu, 24 Dec 2026 14:14:14 GMT",
+    "fetched_at": "2026-12-24T16:18:20.672427+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_0b0de11b4693",
+    "source": "The Defiant",
+    "title": "DTCC Says Over 100 Securities Are Eligible for Tokenization",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/dtcc-says-over-100-securities-are-eligible-for-tokenization",
+    "published_at": "Thu, 24 Dec 2026 14:10:37 GMT",
+    "fetched_at": "2026-12-24T16:18:20.672427+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_0df327a34b3d",
+    "source": "The Defiant",
+    "title": "Scroll DAO Approves Pivot to Private AI Network",
+    "url": "https://thedefiant.io/news/blockchains/scroll-dao-approves-pivot-to-private-ai-network",
+    "published_at": "Thu, 24 Dec 2026 13:11:15 GMT",
+    "fetched_at": "2026-12-24T16:18:20.672427+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5e7e742b358e",
+    "source": "The Defiant",
+    "title": "Dutch Court Bans Sales of Certain Meta AI Glasses",
+    "url": "https://thedefiant.io/frontier/ai/dutch-court-bans-sales-of-certain-meta-ai-glasses",
+    "published_at": "Thu, 24 Dec 2026 12:10:34 GMT",
+    "fetched_at": "2026-12-24T16:18:20.672427+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d2e3556a44a7",
+    "source": "The Defiant",
+    "title": "21Shares and ProShares to Close Eight US Crypto ETFs",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-and-proshares-to-close-eight-us-crypto-etfs",
+    "published_at": "Thu, 24 Dec 2026 11:47:04 GMT",
+    "fetched_at": "2026-12-24T16:18:20.672427+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_8d7da3020f77",
+    "source": "The Defiant",
+    "title": "Bank of Japan Weighs Two Paths to Blockchain Settlement",
+    "url": "https://thedefiant.io/converge/infrastructure/bank-of-japan-weighs-two-paths-to-blockchain-settlement",
+    "published_at": "Thu, 24 Dec 2026 11:34:53 GMT",
+    "fetched_at": "2026-12-24T16:18:20.672427+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a6435c711017",
+    "source": "The Defiant",
+    "title": "Butter Network Exploit Reaches Tron, Blockaid Says",
+    "url": "https://thedefiant.io/news/hacks/blockaid-reports-2-8-million-butter-network-exploit",
+    "published_at": "Thu, 24 Dec 2026 10:49:23 GMT",
+    "fetched_at": "2026-12-24T16:18:20.672427+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_092b5a405a36",
+    "source": "The Defiant",
+    "title": "Bithumb and Coinone to Delist INIT as Withdrawals Stay Frozen",
+    "url": "https://thedefiant.io/news/cefi/bithumb-and-coinone-to-delist-init-as-withdrawals-stay-frozen",
+    "published_at": "Thu, 24 Dec 2026 09:02:07 GMT",
+    "fetched_at": "2026-12-24T16:18:20.672427+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122416",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,173,365,184 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-24T16:18:22.695682+00:00",
     "used": false
   }
 ]
