@@ -1,131 +1,5 @@
 [
   {
-    "id": "rss_d1f24faf30e4",
-    "source": "The Defiant",
-    "title": "USD.AI Moves to Replace LayerZero With Chainlink CCIP",
-    "url": "https://thedefiant.io/news/infrastructure/usd-ai-moves-to-replace-layerzero-with-chainlink-ccip",
-    "published_at": "Fri, 18 Dec 2026 14:40:25 GMT",
-    "fetched_at": "2026-12-18T14:55:20.747316+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_2e3f8bd95bf2",
-    "source": "The Defiant",
-    "title": "1Password to Retire Corporate Linux Devices After Breach",
-    "url": "https://thedefiant.io/news/security/1password-to-retire-corporate-linux-devices-after-breach",
-    "published_at": "Fri, 18 Dec 2026 14:37:04 GMT",
-    "fetched_at": "2026-12-18T14:55:20.747316+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_a6b9ae758441",
-    "source": "The Defiant",
-    "title": "Constellation to Shut Hypergraph and Move DAG to Base",
-    "url": "https://thedefiant.io/news/blockchains/constellation-to-shut-hypergraph-and-move-dag-to-base",
-    "published_at": "Fri, 18 Dec 2026 14:11:48 GMT",
-    "fetched_at": "2026-12-18T14:55:20.747316+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_e025f9671477",
-    "source": "The Defiant",
-    "title": "Nvidia Asks AI Clouds to Report Export Violations: CNBC",
-    "url": "https://thedefiant.io/frontier/ai/nvidia-asks-ai-clouds-to-report-export-violations-cnbc",
-    "published_at": "Fri, 18 Dec 2026 13:58:46 GMT",
-    "fetched_at": "2026-12-18T14:55:20.747316+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_f23da0a5ba6d",
-    "source": "The Defiant",
-    "title": "Starknet Foundation Plans Larger Validator Delegations",
-    "url": "https://thedefiant.io/news/blockchains/starknet-foundation-plans-larger-validator-delegations",
-    "published_at": "Fri, 18 Dec 2026 13:00:20 GMT",
-    "fetched_at": "2026-12-18T14:55:20.747316+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_fa5b17a892f5",
-    "source": "The Defiant",
-    "title": "Reuters: Huawei Targets Over 2 Million AI Chips in 2027",
-    "url": "https://thedefiant.io/frontier/ai/reuters-huawei-targets-over-2-million-ai-chips-in-2027",
-    "published_at": "Fri, 18 Dec 2026 12:22:40 GMT",
-    "fetched_at": "2026-12-18T14:55:20.747316+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_0d7c08d8b8cb",
-    "source": "The Defiant",
-    "title": "Chainflip Says Deposits and Withdrawals Are Back",
-    "url": "https://thedefiant.io/news/hacks/chainflip-says-deposits-and-withdrawals-are-back",
-    "published_at": "Fri, 18 Dec 2026 10:41:53 GMT",
-    "fetched_at": "2026-12-18T14:55:20.747316+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_190fb9b708dd",
-    "source": "The Defiant",
-    "title": "Japan Proposes Dropping a Tax Filing for Stablecoin Trusts",
-    "url": "https://thedefiant.io/converge/regulation/japan-proposes-dropping-a-tax-filing-for-stablecoin-trusts",
-    "published_at": "Fri, 18 Dec 2026 10:29:51 GMT",
-    "fetched_at": "2026-12-18T14:55:20.747316+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_9f34671f8c99",
-    "source": "The Defiant",
-    "title": "Curve Contains Withdrawal Bug in Its Twocrypto Pools",
-    "url": "https://thedefiant.io/news/security/curve-contains-withdrawal-bug-in-its-twocrypto-pools",
-    "published_at": "Fri, 18 Dec 2026 09:54:31 GMT",
-    "fetched_at": "2026-12-18T14:55:20.747316+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_69850845a33f",
-    "source": "The Defiant",
-    "title": "Verne and Pony.ai Widen Zagreb’s Driverless Robotaxi Trial",
-    "url": "https://thedefiant.io/frontier/technology/verne-and-pony-ai-widen-zagreb-s-driverless-robotaxi-trial",
-    "published_at": "Fri, 18 Dec 2026 09:10:01 GMT",
-    "fetched_at": "2026-12-18T14:55:20.747316+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_a421f1142422",
-    "source": "The Defiant",
-    "title": "European Council Appoints Hernández de Cos to Lead ECB",
-    "url": "https://thedefiant.io/converge/regulation/european-council-appoints-hern-ndez-de-cos-to-lead-ecb",
-    "published_at": "Fri, 18 Dec 2026 08:28:02 GMT",
-    "fetched_at": "2026-12-18T14:55:20.747316+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_347ea3e53a19",
-    "source": "The Defiant",
-    "title": "Monad’s MON Jumps 34% in a Week Ahead of Token Unlock",
-    "url": "https://thedefiant.io/news/tokens/monad-s-mon-jumps-34-in-a-week-ahead-of-token-unlock",
-    "published_at": "Fri, 18 Dec 2026 08:26:01 GMT",
-    "fetched_at": "2026-12-18T14:55:20.747316+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_22c4f40ae37a",
-    "source": "CryptoSlate",
-    "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
-    "url": "https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/",
-    "published_at": "Fri, 18 Dec 2026 13:50:26 +0000",
-    "fetched_at": "2026-12-18T14:55:20.747316+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026121814",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,765,464,868 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-18T14:55:23.530069+00:00",
-    "used": false
-  },
-  {
     "id": "rss_62dd4c8d00f0",
     "source": "CoinDesk",
     "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
@@ -2769,6 +2643,42 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-25T08:51:16.175996+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_85c19197d650",
+    "source": "CoinDesk",
+    "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+    "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+    "published_at": "Fri, 25 Dec 2026 15:00:00 +0000",
+    "fetched_at": "2026-12-25T16:25:36.585573+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3bb6ec3711c6",
+    "source": "CoinDesk",
+    "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+    "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+    "published_at": "Fri, 25 Dec 2026 14:24:30 +0000",
+    "fetched_at": "2026-12-25T16:25:36.585573+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_abf86da8ee12",
+    "source": "CryptoSlate",
+    "title": "US regulator rethinks stablecoin rule that could make some business models financially unviable",
+    "url": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
+    "published_at": "Fri, 25 Dec 2026 12:30:46 +0000",
+    "fetched_at": "2026-12-25T16:25:36.585573+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122516",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,181,845,958 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-25T16:25:39.007949+00:00",
     "used": false
   }
 ]
