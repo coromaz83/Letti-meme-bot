@@ -1,122 +1,5 @@
 [
   {
-    "id": "rss_a8892b5aaf66",
-    "source": "The Defiant",
-    "title": "US Banks Face AI-Assisted Cyberattacks, WSJ Reports",
-    "url": "https://thedefiant.io/frontier/ai/us-banks-face-ai-assisted-cyberattacks-wsj-reports",
-    "published_at": "Fri, 18 Dec 2026 01:14:08 GMT",
-    "fetched_at": "2026-12-18T01:40:18.013335+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b93616d405d1",
-    "source": "The Defiant",
-    "title": "FBI Warns of North Korean Job Scam Targeting Crypto Staff",
-    "url": "https://thedefiant.io/news/security/fbi-warns-of-north-korean-job-scam-targeting-crypto-staff",
-    "published_at": "Thu, 17 Dec 2026 23:46:29 GMT",
-    "fetched_at": "2026-12-18T01:40:18.013335+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_fb804906ea6f",
-    "source": "The Defiant",
-    "title": "Bitcoin’s Waystone Proposal Drops the P-521 Tripwire",
-    "url": "https://thedefiant.io/news/security/bitcoin-s-waystone-proposal-drops-the-p-521-tripwire",
-    "published_at": "Thu, 17 Dec 2026 22:38:07 GMT",
-    "fetched_at": "2026-12-18T01:40:18.013335+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026121801",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,841,590,263 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-18T01:40:20.000467+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_1df96bb5770f",
-    "source": "The Defiant",
-    "title": "Telos Begins EVM Recovery With Transactions Still Paused",
-    "url": "https://thedefiant.io/news/hacks/telos-begins-evm-recovery-with-transactions-still-paused",
-    "published_at": "Fri, 18 Dec 2026 07:51:16 GMT",
-    "fetched_at": "2026-12-18T07:59:02.534869+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_9c27df65df56",
-    "source": "The Defiant",
-    "title": "PlatON Pauses Cross-Chain Bridge After Security Incident",
-    "url": "https://thedefiant.io/news/security/platon-pauses-cross-chain-bridge-after-security-incident",
-    "published_at": "Fri, 18 Dec 2026 07:40:22 GMT",
-    "fetched_at": "2026-12-18T07:59:02.534869+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_81cf4bb1fcbd",
-    "source": "The Defiant",
-    "title": "THORChain Says It Halted Ethereum Double-Spend Attempt",
-    "url": "https://thedefiant.io/news/hacks/thorchain-says-it-halted-ethereum-double-spend-attempt",
-    "published_at": "Fri, 18 Dec 2026 07:17:31 GMT",
-    "fetched_at": "2026-12-18T07:59:02.534869+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_4f95477e2cc2",
-    "source": "The Defiant",
-    "title": "Micron Shares Slide Despite Forecast Above Estimates",
-    "url": "https://thedefiant.io/frontier/ai/micron-shares-slide-despite-forecast-above-estimates",
-    "published_at": "Fri, 18 Dec 2026 06:23:41 GMT",
-    "fetched_at": "2026-12-18T07:59:02.534869+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_92f235eaf5be",
-    "source": "The Defiant",
-    "title": "Bank of Japan Raises Overnight Rate Target to Around 1.5%",
-    "url": "https://thedefiant.io/news/markets/bank-of-japan-raises-overnight-rate-target-to-around-1-5",
-    "published_at": "Fri, 18 Dec 2026 03:13:29 GMT",
-    "fetched_at": "2026-12-18T07:59:02.534869+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_952cee481a1f",
-    "source": "The Defiant",
-    "title": "Node.js 26.15.1 Fixes Critical Flaw in JSON Parsing",
-    "url": "https://thedefiant.io/frontier/technology/node-js-26-15-1-fixes-critical-flaw-in-json-parsing",
-    "published_at": "Fri, 18 Dec 2026 02:11:14 GMT",
-    "fetched_at": "2026-12-18T07:59:02.534869+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_79c829849e44",
-    "source": "The Defiant",
-    "title": "Thinking Machines Opens Inkling Interaction Preview",
-    "url": "https://thedefiant.io/frontier/ai/thinking-machines-opens-inkling-interaction-preview",
-    "published_at": "Fri, 18 Dec 2026 01:40:35 GMT",
-    "fetched_at": "2026-12-18T07:59:02.534869+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_9054174b3eb8",
-    "source": "CryptoSlate",
-    "title": "Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards",
-    "url": "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/",
-    "published_at": "Fri, 18 Dec 2026 03:30:54 +0000",
-    "fetched_at": "2026-12-18T07:59:02.534869+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026121807",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,784,126,217 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-18T07:59:05.737120+00:00",
-    "used": false
-  },
-  {
     "id": "rss_d1f24faf30e4",
     "source": "The Defiant",
     "title": "USD.AI Moves to Replace LayerZero With Chainlink CCIP",
@@ -2859,6 +2742,33 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-25T01:39:58.077842+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b3de09567bac",
+    "source": "Cointelegraph Base",
+    "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+    "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Thu, 17 Dec 2026 21:44:08 +0000",
+    "fetched_at": "2026-12-25T08:51:14.451548+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3f43b0be1e6f",
+    "source": "CryptoSlate",
+    "title": "The US government is now DeFi’s toughest competitor",
+    "url": "https://cryptoslate.com/defi-us-government-competition/",
+    "published_at": "Fri, 25 Dec 2026 08:30:42 +0000",
+    "fetched_at": "2026-12-25T08:51:14.451548+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122508",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,205,090,048 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-25T08:51:16.175996+00:00",
     "used": false
   }
 ]
