@@ -1,167 +1,5 @@
 [
   {
-    "id": "rss_62dd4c8d00f0",
-    "source": "CoinDesk",
-    "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-    "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-    "published_at": "Fri, 18 Dec 2026 19:02:37 +0000",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3b5e55d945b0",
-    "source": "The Defiant",
-    "title": "Bloomberg Links CITA Lab to $6.3 Billion Binance Hack",
-    "url": "https://thedefiant.io/news/hacks/bloomberg-links-cita-lab-to-6-3-billion-binance-hack",
-    "published_at": "Fri, 18 Dec 2026 19:31:27 GMT",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_252041087649",
-    "source": "The Defiant",
-    "title": "States Win Limits on Chat Transfers in Character.AI Sale",
-    "url": "https://thedefiant.io/frontier/ai/states-win-limits-on-chat-transfers-in-character-ai-sale",
-    "published_at": "Fri, 18 Dec 2026 19:22:08 GMT",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_77debf9d3cf0",
-    "source": "The Defiant",
-    "title": "Ethereum Proposes Post-Quantum Accounts Without Wallet Code",
-    "url": "https://thedefiant.io/news/blockchains/ethereum-proposes-post-quantum-accounts-without-wallet-code",
-    "published_at": "Fri, 18 Dec 2026 19:14:21 GMT",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_04ad7d844ba3",
-    "source": "The Defiant",
-    "title": "Anthropic Updates Prototype to Flag AI Model Swaps",
-    "url": "https://thedefiant.io/frontier/ai/anthropic-updates-prototype-to-flag-ai-model-swaps",
-    "published_at": "Fri, 18 Dec 2026 19:06:03 GMT",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_5762a1b8e2b2",
-    "source": "The Defiant",
-    "title": "Anthropic Previews Rattle, a Language Built for Proofs",
-    "url": "https://thedefiant.io/frontier/ai/anthropic-previews-rattle-a-language-built-for-proofs",
-    "published_at": "Fri, 18 Dec 2026 18:45:28 GMT",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_466c3f1d75ca",
-    "source": "The Defiant",
-    "title": "Oak Ridge Marks Opening of Lux AI Supercomputer",
-    "url": "https://thedefiant.io/frontier/ai/oak-ridge-marks-opening-of-lux-ai-supercomputer",
-    "published_at": "Fri, 18 Dec 2026 18:40:56 GMT",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_fd4b78eb1ae1",
-    "source": "The Defiant",
-    "title": "Bybit Bars Transfers With KuCoin Global After EU Sanctions",
-    "url": "https://thedefiant.io/news/regulation/bybit-bars-transfers-with-kucoin-global-after-eu-sanctions",
-    "published_at": "Fri, 18 Dec 2026 18:21:18 GMT",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_c5f220a41c1e",
-    "source": "The Defiant",
-    "title": "Amazon to Add Zipline Drone Deliveries Alongside Prime Air",
-    "url": "https://thedefiant.io/frontier/technology/amazon-to-add-zipline-drone-deliveries-alongside-prime-air",
-    "published_at": "Fri, 18 Dec 2026 18:18:23 GMT",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_dfd0b017cc4a",
-    "source": "The Defiant",
-    "title": "US Adds Megaspeed Indonesia to Export Blacklist",
-    "url": "https://thedefiant.io/frontier/technology/us-adds-megaspeed-indonesia-to-export-blacklist",
-    "published_at": "Fri, 18 Dec 2026 18:14:11 GMT",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_a966a57bcd25",
-    "source": "The Defiant",
-    "title": "3Jane Turns to Weekly Auctions for USD3 Redemptions",
-    "url": "https://thedefiant.io/news/defi/3jane-turns-to-weekly-auctions-for-usd3-redemptions",
-    "published_at": "Fri, 18 Dec 2026 17:34:23 GMT",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_8be30265dd53",
-    "source": "The Defiant",
-    "title": "Google’s Gemini Helium Ties Opus 5.5 for Less in Benchmark",
-    "url": "https://thedefiant.io/frontier/ai/google-s-gemini-helium-ties-opus-5-5-for-less-in-benchmark",
-    "published_at": "Fri, 18 Dec 2026 17:25:18 GMT",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b2904d929be5",
-    "source": "The Defiant",
-    "title": "Swedish Police Warn Crypto Holders After Robbery Spate",
-    "url": "https://thedefiant.io/news/security/swedish-police-warn-crypto-holders-after-robbery-spate",
-    "published_at": "Fri, 18 Dec 2026 17:22:51 GMT",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_232f1c5b5271",
-    "source": "The Defiant",
-    "title": "IOTA EVM to Shut Down Jan. 31 as Withdrawals Reopen",
-    "url": "https://thedefiant.io/news/blockchains/iota-evm-to-shut-down-jan-31-as-withdrawals-reopen",
-    "published_at": "Fri, 18 Dec 2026 17:21:32 GMT",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_02ee539c9052",
-    "source": "The Defiant",
-    "title": "CFTC Prediction Market Plan Worries Wall Street Firms",
-    "url": "https://thedefiant.io/converge/regulation/cftc-prediction-market-plan-worries-wall-street-firms",
-    "published_at": "Fri, 18 Dec 2026 17:21:09 GMT",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_02b86e8de19d",
-    "source": "The Defiant",
-    "title": "Hydration Says It Cleared Bad Debt From Dec. 3 Exploit",
-    "url": "https://thedefiant.io/news/hacks/hydration-says-it-cleared-bad-debt-from-dec-3-exploit",
-    "published_at": "Fri, 18 Dec 2026 17:18:37 GMT",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_10399d654c82",
-    "source": "Decrypt",
-    "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-    "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-    "published_at": "Fri, 18 Dec 2026 17:52:03 +0000",
-    "fetched_at": "2026-12-18T19:38:24.392955+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026121819",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,839,213,009 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-18T19:38:27.019081+00:00",
-    "used": false
-  },
-  {
     "id": "rss_368b668e5d41",
     "source": "The Defiant",
     "title": "University of Toronto Tells Staff to Plan for Cyber Outages",
@@ -2679,6 +2517,24 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-25T16:25:39.007949+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e6c3516410f4",
+    "source": "CryptoSlate",
+    "title": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
+    "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+    "published_at": "Fri, 25 Dec 2026 19:00:16 +0000",
+    "fetched_at": "2026-12-25T21:29:26.884070+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122521",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,170,301,102 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-25T21:29:29.695822+00:00",
     "used": false
   }
 ]
