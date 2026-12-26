@@ -1,41 +1,5 @@
 [
   {
-    "id": "rss_4cddaa3091a5",
-    "source": "The Defiant",
-    "title": "Panoptic Halts V2 Options Markets After Funds Drained",
-    "url": "https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained",
-    "published_at": "Sat, 19 Dec 2026 08:55:43 GMT",
-    "fetched_at": "2026-12-19T10:36:07.744954+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_6f70edc73307",
-    "source": "The Defiant",
-    "title": "3Jane Turns to Auctions as Re Works to Reopen Redemptions",
-    "url": "https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions",
-    "published_at": "Sat, 19 Dec 2026 05:19:14 GMT",
-    "fetched_at": "2026-12-19T10:36:07.744954+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_682e45978bde",
-    "source": "The Defiant",
-    "title": "Prime Intellect Releases INTELLECT-4 With Open Weights",
-    "url": "https://thedefiant.io/frontier/ai/prime-intellect-releases-intellect-4-with-open-weights",
-    "published_at": "Sat, 19 Dec 2026 05:16:54 GMT",
-    "fetched_at": "2026-12-19T10:36:07.744954+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026121910",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,971,217,218 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-19T10:36:10.297916+00:00",
-    "used": false
-  },
-  {
     "id": "rss_59350c097c02",
     "source": "Cointelegraph Base",
     "title": "Tokenized stock transfer volume jumps 415% in 30 days to $29.5B",
@@ -2328,6 +2292,15 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-26T08:29:08.183843+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122615",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,172,954,234 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-26T15:13:18.766639+00:00",
     "used": false
   }
 ]
