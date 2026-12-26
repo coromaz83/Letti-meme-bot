@@ -1,158 +1,5 @@
 [
   {
-    "id": "rss_368b668e5d41",
-    "source": "The Defiant",
-    "title": "University of Toronto Tells Staff to Plan for Cyber Outages",
-    "url": "https://thedefiant.io/frontier/ai/university-of-toronto-tells-staff-to-plan-for-cyber-outages",
-    "published_at": "Fri, 18 Dec 2026 23:19:39 GMT",
-    "fetched_at": "2026-12-18T23:30:25.211097+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_460e3f8f5938",
-    "source": "The Defiant",
-    "title": "Soldier Guilty of Wire Fraud in Maduro Polymarket Case",
-    "url": "https://thedefiant.io/news/regulation/soldier-guilty-of-wire-fraud-in-maduro-polymarket-case",
-    "published_at": "Fri, 18 Dec 2026 23:01:21 GMT",
-    "fetched_at": "2026-12-18T23:30:25.211097+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_cdd7053268bc",
-    "source": "The Defiant",
-    "title": "Backpack Touts Stock Transfers for Crypto Margin",
-    "url": "https://thedefiant.io/news/cefi/backpack-touts-stock-transfers-for-crypto-margin",
-    "published_at": "Fri, 18 Dec 2026 22:48:40 GMT",
-    "fetched_at": "2026-12-18T23:30:25.211097+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_2af242d86450",
-    "source": "The Defiant",
-    "title": "Anthropic Shares Jump 12.78% to Close at Record $155.07",
-    "url": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07",
-    "published_at": "Fri, 18 Dec 2026 21:53:44 GMT",
-    "fetched_at": "2026-12-18T23:30:25.211097+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_6fada7cd32da",
-    "source": "The Defiant",
-    "title": "GALA Falls Up to 23% on OKX After 3.5 Billion Tokens Are Minted",
-    "url": "https://thedefiant.io/news/hacks/gala-falls-up-to-23-on-okx-after-3-5-billion-tokens-are-minted",
-    "published_at": "Fri, 18 Dec 2026 21:50:25 GMT",
-    "fetched_at": "2026-12-18T23:30:25.211097+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_0cc9f7f6554e",
-    "source": "The Defiant",
-    "title": "OpenAI Brings ChatGPT’s Skydive Desktop Agent to Windows",
-    "url": "https://thedefiant.io/frontier/ai/openai-brings-chatgpt-s-skydive-desktop-agent-to-windows",
-    "published_at": "Fri, 18 Dec 2026 21:47:08 GMT",
-    "fetched_at": "2026-12-18T23:30:25.211097+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_cb346512a043",
-    "source": "The Defiant",
-    "title": "EDX Markets to Add SoFiUSD for Trading and Collateral",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/edx-markets-to-add-sofiusd-for-trading-and-collateral",
-    "published_at": "Fri, 18 Dec 2026 21:44:43 GMT",
-    "fetched_at": "2026-12-18T23:30:25.211097+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_67422850dedf",
-    "source": "The Defiant",
-    "title": "Galaxy Says Wallet Moves Inflated Bitcoin Loss Data",
-    "url": "https://thedefiant.io/news/markets/galaxy-says-wallet-moves-inflated-bitcoin-loss-data",
-    "published_at": "Fri, 18 Dec 2026 21:44:02 GMT",
-    "fetched_at": "2026-12-18T23:30:25.211097+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_d41c787443fd",
-    "source": "The Defiant",
-    "title": "Spiko Fund Approved for USDe Can Cap Ethena’s Withdrawals",
-    "url": "https://thedefiant.io/news/defi/spiko-fund-approved-for-usde-can-cap-ethena-s-withdrawals",
-    "published_at": "Fri, 18 Dec 2026 21:40:28 GMT",
-    "fetched_at": "2026-12-18T23:30:25.211097+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_d05f985d8c17",
-    "source": "The Defiant",
-    "title": "Boston Dynamics Aims to Double Atlas’ Factory Speed",
-    "url": "https://thedefiant.io/frontier/technology/boston-dynamics-aims-to-double-atlas-factory-speed",
-    "published_at": "Fri, 18 Dec 2026 21:33:14 GMT",
-    "fetched_at": "2026-12-18T23:30:25.211097+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_1e66eb7d218e",
-    "source": "The Defiant",
-    "title": "Neel Nanda Quits Google DeepMind, Urges AI Slowdown",
-    "url": "https://thedefiant.io/frontier/ai/neel-nanda-quits-google-deepmind-urges-ai-slowdown",
-    "published_at": "Fri, 18 Dec 2026 21:09:08 GMT",
-    "fetched_at": "2026-12-18T23:30:25.211097+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_e8d261a41787",
-    "source": "The Defiant",
-    "title": "Pluralis Runs DeepSeek V4 Pro Across Seven Countries",
-    "url": "https://thedefiant.io/frontier/ai/pluralis-runs-deepseek-v4-pro-across-seven-countries",
-    "published_at": "Fri, 18 Dec 2026 21:01:26 GMT",
-    "fetched_at": "2026-12-18T23:30:25.211097+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_551d88f5e3a3",
-    "source": "The Defiant",
-    "title": "Trezor Says Safe 7 Chip Flaw Alone Can’t Expose Funds",
-    "url": "https://thedefiant.io/news/security/trezor-says-safe-7-chip-flaw-alone-can-t-expose-funds",
-    "published_at": "Fri, 18 Dec 2026 20:56:57 GMT",
-    "fetched_at": "2026-12-18T23:30:25.211097+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3c6e3d95d441",
-    "source": "The Defiant",
-    "title": "NVIDIA Unveils SuperSONIC Humanoid AI, Code Still to Come",
-    "url": "https://thedefiant.io/frontier/ai/nvidia-unveils-supersonic-humanoid-ai-code-still-to-come",
-    "published_at": "Fri, 18 Dec 2026 20:47:25 GMT",
-    "fetched_at": "2026-12-18T23:30:25.211097+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_680c8c5a6918",
-    "source": "The Defiant",
-    "title": "Microsoft Previews Three Meta Muse AI Models on Azure",
-    "url": "https://thedefiant.io/frontier/ai/microsoft-previews-three-meta-muse-ai-models-on-azure",
-    "published_at": "Fri, 18 Dec 2026 20:42:47 GMT",
-    "fetched_at": "2026-12-18T23:30:25.211097+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_fbd45ae90291",
-    "source": "CryptoSlate",
-    "title": "Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit",
-    "url": "https://cryptoslate.com/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-april-exploit/",
-    "published_at": "Fri, 18 Dec 2026 21:10:16 +0000",
-    "fetched_at": "2026-12-18T23:30:25.211097+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026121823",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,860,331,369 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-18T23:30:27.547989+00:00",
-    "used": false
-  },
-  {
     "id": "rss_1c20553f2797",
     "source": "The Defiant",
     "title": "DeepMind Extends Security Proofs for an Arm Build of libsignal",
@@ -2535,6 +2382,15 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-25T21:29:29.695822+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122601",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,207,866,747 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-26T01:40:51.408998+00:00",
     "used": false
   }
 ]
