@@ -1,41 +1,5 @@
 [
   {
-    "id": "rss_41e761e87a7b",
-    "source": "The Defiant",
-    "title": "TeraWulf Offers $100M in Kentucky Power Bill Credits",
-    "url": "https://thedefiant.io/frontier/infrastructure/terawulf-offers-100m-in-kentucky-power-bill-credits",
-    "published_at": "Sat, 19 Dec 2026 16:13:36 GMT",
-    "fetched_at": "2026-12-19T19:41:40.186439+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026121919",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,977,489,375 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-19T19:42:23.137202+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_85d5ab2596d8",
-    "source": "The Defiant",
-    "title": "Canton Network Activates Post-Quantum Signing on Mainnet",
-    "url": "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet",
-    "published_at": "Sat, 19 Dec 2026 20:43:42 GMT",
-    "fetched_at": "2026-12-19T22:54:55.694269+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026121922",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,968,607,227 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-19T22:54:57.369608+00:00",
-    "used": false
-  },
-  {
     "id": "rss_ec0369489b16",
     "source": "Cointelegraph Base",
     "title": "Tx launches USTX stablecoin to pull RWA liquidity onto its chain",
@@ -2274,6 +2238,24 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-26T19:38:04.738747+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_59350c097c02",
+    "source": "Cointelegraph Base",
+    "title": "Tokenized stock transfer volume jumps 415% in 30 days to $29.5B",
+    "url": "https://cointelegraph.com/markets/tokenized-stock-transfer-volume-jumps-416-in-30-days-to-295b?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Sat, 29 Aug 2026 16:27:28 +0000",
+    "fetched_at": "2026-12-26T23:30:20.951697+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122623",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,181,350,675 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-26T23:30:22.780632+00:00",
     "used": false
   }
 ]
