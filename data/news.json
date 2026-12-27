@@ -1,50 +1,5 @@
 [
   {
-    "id": "rss_5da984499e61",
-    "source": "The Defiant",
-    "title": "Metaplanet Delays Capital Vote After Missing Quorum",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum",
-    "published_at": "Sun, 20 Dec 2026 13:23:20 GMT",
-    "fetched_at": "2026-12-20T14:18:15.484562+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_c73faffbde85",
-    "source": "The Defiant",
-    "title": "Tornado Cash Net Outflows Hit $118 Million After Warning",
-    "url": "https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning",
-    "published_at": "Sun, 20 Dec 2026 09:29:35 GMT",
-    "fetched_at": "2026-12-20T14:18:15.484562+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_363795623361",
-    "source": "The Defiant",
-    "title": "EU Escalates MiCA Cases Against Poland and Romania",
-    "url": "https://thedefiant.io/news/regulation/eu-escalates-mica-cases-against-poland-and-romania",
-    "published_at": "Sun, 20 Dec 2026 08:42:59 GMT",
-    "fetched_at": "2026-12-20T14:18:15.484562+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_5d9df7b92544",
-    "source": "CryptoSlate",
-    "title": "Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss",
-    "url": "https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/",
-    "published_at": "Sun, 20 Dec 2026 08:30:31 +0000",
-    "fetched_at": "2026-12-20T14:18:15.484562+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026122014",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,992,256,727 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-20T14:18:17.777607+00:00",
-    "used": false
-  },
-  {
     "id": "rss_03c1cbf97587",
     "source": "Cointelegraph Base",
     "title": "Trueo prediction market moves from Base to Ethereum",
@@ -2418,6 +2373,60 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-27T11:59:17.260153+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_4fb9680bc12e",
+    "source": "The Defiant",
+    "title": "Bank of Korea Sets February for Bigger Deposit Token Trial",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/bank-of-korea-sets-february-for-bigger-deposit-token-trial",
+    "published_at": "Sun, 27 Dec 2026 16:14:33 GMT",
+    "fetched_at": "2026-12-27T17:59:13.714288+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_fa567792c901",
+    "source": "The Defiant",
+    "title": "Jupiter DAO Extends Staking Rewards at Half the Rate",
+    "url": "https://thedefiant.io/news/defi/jupiter-dao-extends-staking-rewards-at-half-the-rate",
+    "published_at": "Sun, 27 Dec 2026 15:26:04 GMT",
+    "fetched_at": "2026-12-27T17:59:13.714288+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e8e92b5dd7d0",
+    "source": "The Defiant",
+    "title": "Russian Senate Backs VAT Break for Eligible USDT Sales",
+    "url": "https://thedefiant.io/converge/regulation/russian-senate-backs-vat-break-for-eligible-usdt-sales",
+    "published_at": "Sun, 27 Dec 2026 12:51:00 GMT",
+    "fetched_at": "2026-12-27T17:59:13.714288+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_73bd51b1fb4a",
+    "source": "CryptoSlate",
+    "title": "Tokenized gold kept trading over Christmas as the price gap between Tether and Paxos widened 61%",
+    "url": "https://cryptoslate.com/tokenized-gold-kept-trading-over-christmas-as-the-price-gap-between-tether-and-paxos-widened-61/",
+    "published_at": "Sun, 27 Dec 2026 15:04:45 +0000",
+    "fetched_at": "2026-12-27T17:59:13.714288+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5e506b0f8b27",
+    "source": "CryptoSlate",
+    "title": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
+    "url": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
+    "published_at": "Sun, 27 Dec 2026 12:04:40 +0000",
+    "fetched_at": "2026-12-27T17:59:13.714288+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122717",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,220,464,350 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-27T17:59:15.937508+00:00",
     "used": false
   }
 ]
