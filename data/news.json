@@ -1,41 +1,5 @@
 [
   {
-    "id": "rss_d7ca13e230a9",
-    "source": "The Defiant",
-    "title": "OpenAI’s Astra Fails More Often in Stop-Warning Tests",
-    "url": "https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests",
-    "published_at": "Sun, 20 Dec 2026 07:05:22 GMT",
-    "fetched_at": "2026-12-20T07:52:08.000228+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_e078924a6d74",
-    "source": "The Defiant",
-    "title": "OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture",
-    "url": "https://thedefiant.io/frontier/ai/openai-claims-proof-of-birch-and-swinnerton-dyer-rank-conjecture",
-    "published_at": "Sun, 20 Dec 2026 01:54:11 GMT",
-    "fetched_at": "2026-12-20T07:52:08.000228+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_6a9a48a2bfb0",
-    "source": "The Defiant",
-    "title": "OpenAI Posts Claimed Proof of a Millennium Prize Problem",
-    "url": "https://thedefiant.io/frontier/ai/openai-posts-claimed-proof-of-a-millennium-prize-problem",
-    "published_at": "Sun, 20 Dec 2026 01:48:21 GMT",
-    "fetched_at": "2026-12-20T07:52:08.000228+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026122007",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,942,535,275 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-20T07:53:09.094856+00:00",
-    "used": false
-  },
-  {
     "id": "rss_5da984499e61",
     "source": "The Defiant",
     "title": "Metaplanet Delays Capital Vote After Missing Quorum",
@@ -2292,6 +2256,168 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-27T05:24:44.513564+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ec0369489b16",
+    "source": "Cointelegraph Base",
+    "title": "Tx launches USTX stablecoin to pull RWA liquidity onto its chain",
+    "url": "https://cointelegraph.com/news/tx-ustx-stablecoin-rwa-liquidity-chain?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Tue, 20 Oct 2026 12:30:00 +0000",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_287140871b21",
+    "source": "Cointelegraph Base",
+    "title": "Moonbeam to pivot from Polkadot to Base, unveils AI agent framework",
+    "url": "https://cointelegraph.com/news/moonbeam-pivots-from-polkadot-to-base-unveils-ai-agent-framework?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Sun, 05 Jul 2026 00:50:30 +0000",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d419181997f0",
+    "source": "The Defiant",
+    "title": "FSL Pledges Jan. 4 Payouts After MOOAR Cyberattack",
+    "url": "https://thedefiant.io/news/hacks/fsl-pledges-jan-4-payouts-after-mooar-cyberattack",
+    "published_at": "Sun, 27 Dec 2026 08:21:50 GMT",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_26d6d1305f7c",
+    "source": "The Defiant",
+    "title": "Paribu Links $13.6 Million Theft to Security Tool Flaw",
+    "url": "https://thedefiant.io/news/hacks/paribu-links-13-6-million-theft-to-security-tool-flaw",
+    "published_at": "Sun, 27 Dec 2026 06:33:05 GMT",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_52eec7af8360",
+    "source": "The Defiant",
+    "title": "Samani-Linked Wallets Send 180,509 SOL to FalconX",
+    "url": "https://thedefiant.io/news/markets/samani-linked-wallets-send-180-509-sol-to-falconx",
+    "published_at": "Sun, 27 Dec 2026 06:22:40 GMT",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3942272608a6",
+    "source": "The Defiant",
+    "title": "FT Links AI Tools to South Korean Bank Breaches",
+    "url": "https://thedefiant.io/frontier/ai/ft-links-ai-tools-to-south-korean-bank-breaches",
+    "published_at": "Sun, 27 Dec 2026 06:20:31 GMT",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c6a15a494485",
+    "source": "The Defiant",
+    "title": "Orlando Health Links Cyberattack to AI Hacking Tool",
+    "url": "https://thedefiant.io/frontier/hacks/orlando-health-links-cyberattack-to-ai-hacking-tool",
+    "published_at": "Sun, 27 Dec 2026 06:18:09 GMT",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d27c5ed683f4",
+    "source": "The Defiant",
+    "title": "Early Repayments Traced After Butter Network Exploit",
+    "url": "https://thedefiant.io/news/hacks/early-repayments-traced-after-butter-network-exploit",
+    "published_at": "Sun, 27 Dec 2026 06:15:17 GMT",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a0f4cc7e11af",
+    "source": "The Defiant",
+    "title": "zkLink Nova to Shut Down Jan. 25 With Five Exit Routes",
+    "url": "https://thedefiant.io/news/blockchains/zklink-nova-to-shut-down-jan-25-with-five-exit-routes",
+    "published_at": "Sun, 27 Dec 2026 06:08:01 GMT",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_6b93db0fe34b",
+    "source": "The Defiant",
+    "title": "X Layer Mints Left a Data Backlog, Study Finds",
+    "url": "https://thedefiant.io/news/blockchains/x-layer-mints-left-a-data-backlog-study-finds",
+    "published_at": "Sun, 27 Dec 2026 06:06:47 GMT",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_20d92c0c3b9d",
+    "source": "The Defiant",
+    "title": "SK hynix Begins Mass Production of HBM4E AI Memory",
+    "url": "https://thedefiant.io/frontier/ai/sk-hynix-begins-mass-production-of-hbm4e-ai-memory",
+    "published_at": "Sun, 27 Dec 2026 06:06:29 GMT",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_8b18be852114",
+    "source": "The Defiant",
+    "title": "Nvidia’s AI Model Bet Is on Specialists, Huang Says",
+    "url": "https://thedefiant.io/frontier/ai/nvidia-s-ai-model-bet-is-on-specialists-huang-says",
+    "published_at": "Sun, 27 Dec 2026 05:57:02 GMT",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d1086ada7f01",
+    "source": "The Defiant",
+    "title": "Bitcoin Heads for Its First Back-to-Back Losing Years",
+    "url": "https://thedefiant.io/news/markets/bitcoin-heads-for-its-first-back-to-back-losing-years",
+    "published_at": "Sun, 27 Dec 2026 05:56:04 GMT",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_1431ec32a396",
+    "source": "The Defiant",
+    "title": "Sky Proposes Returning 50.3 Million USDS to Its Reserve",
+    "url": "https://thedefiant.io/news/defi/sky-proposes-returning-50-3-million-usds-to-its-reserve",
+    "published_at": "Sun, 27 Dec 2026 05:55:46 GMT",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_81d1428ee7dc",
+    "source": "The Defiant",
+    "title": "New York’s DEC Permit Pause Reaches 20 MW Data Centers",
+    "url": "https://thedefiant.io/frontier/regulation/new-york-s-dec-permit-pause-reaches-20-mw-data-centers",
+    "published_at": "Sun, 27 Dec 2026 05:47:00 GMT",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b060f24564fe",
+    "source": "The Defiant",
+    "title": "SBI to Open Ethereum Transfers for Yen Stablecoin JPYSC",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/sbi-to-open-ethereum-transfers-for-yen-stablecoin-jpysc",
+    "published_at": "Sun, 27 Dec 2026 05:41:06 GMT",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_7d81098e61c0",
+    "source": "The Defiant",
+    "title": "China Draft Would Count Making Rigs as Crypto Mining",
+    "url": "https://thedefiant.io/news/regulation/china-draft-would-count-making-rigs-as-crypto-mining",
+    "published_at": "Sun, 27 Dec 2026 05:34:57 GMT",
+    "fetched_at": "2026-12-27T11:59:15.151904+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122711",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,202,547,127 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-27T11:59:17.260153+00:00",
     "used": false
   }
 ]
