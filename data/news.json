@@ -1,95 +1,5 @@
 [
   {
-    "id": "rss_fdcc4572b44b",
-    "source": "CoinDesk",
-    "title": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
-    "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
-    "published_at": "Tue, 22 Dec 2026 06:27:57 +0000",
-    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_8ddcd3149966",
-    "source": "CoinDesk",
-    "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-    "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
-    "published_at": "Tue, 22 Dec 2026 05:28:05 +0000",
-    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_a8689368439d",
-    "source": "The Defiant",
-    "title": "Curve Pauses New Loans in Some LlamaLend Markets",
-    "url": "https://thedefiant.io/news/security/curve-pauses-new-loans-in-some-llamalend-markets",
-    "published_at": "Tue, 22 Dec 2026 07:52:22 GMT",
-    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_8decdd4d4e11",
-    "source": "The Defiant",
-    "title": "Web3Auth Opens Recovery Form for Affected Keplr Users",
-    "url": "https://thedefiant.io/news/hacks/web3auth-opens-recovery-form-for-affected-keplr-users",
-    "published_at": "Tue, 22 Dec 2026 06:56:24 GMT",
-    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_87091b6e19dc",
-    "source": "The Defiant",
-    "title": "Eclipse Sets February ETH Bridge Cutoffs Before Shutdown",
-    "url": "https://thedefiant.io/news/blockchains/eclipse-sets-february-eth-bridge-cutoffs-before-shutdown",
-    "published_at": "Tue, 22 Dec 2026 06:20:39 GMT",
-    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_62132ecede89",
-    "source": "The Defiant",
-    "title": "Notional to Shut Down, With App Access Ending March 1",
-    "url": "https://thedefiant.io/news/defi/notional-to-shut-down-with-app-access-ending-march-1",
-    "published_at": "Tue, 22 Dec 2026 04:43:44 GMT",
-    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_dc99ddd1c540",
-    "source": "The Defiant",
-    "title": "OKX CEO Disputes Report of 10 Exchange Security Flaws",
-    "url": "https://thedefiant.io/news/security/okx-ceo-disputes-report-of-10-exchange-security-flaws",
-    "published_at": "Tue, 22 Dec 2026 03:48:38 GMT",
-    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_bd65397af836",
-    "source": "The Defiant",
-    "title": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit",
-    "published_at": "Tue, 22 Dec 2026 03:01:49 GMT",
-    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_c0e7330e98ad",
-    "source": "The Defiant",
-    "title": "Kimi K3.2 Flash Matches Pro’s Score on AI Benchmark",
-    "url": "https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark",
-    "published_at": "Tue, 22 Dec 2026 02:53:54 GMT",
-    "fetched_at": "2026-12-22T07:53:07.314247+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026122207",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,894,590,507 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-22T07:53:09.336114+00:00",
-    "used": false
-  },
-  {
     "id": "rss_3738bd51dbc8",
     "source": "CoinDesk",
     "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
@@ -2247,6 +2157,168 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-29T03:56:16.868563+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_18d775190419",
+    "source": "Cointelegraph Base",
+    "title": "Base’s 1:1-backed tokenized equities launch ‘imminent,’ Pollak says",
+    "url": "https://cointelegraph.com/news/bases-tokenized-equities-imminent-pollak?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Tue, 21 Jul 2026 07:06:12 +0000",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c91e46500b1a",
+    "source": "CoinDesk",
+    "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+    "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+    "published_at": "Tue, 29 Dec 2026 05:10:02 +0000",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_2db40870910d",
+    "source": "The Defiant",
+    "title": "Kasplex to End Layer 2 Services, Urges KAS Withdrawals",
+    "url": "https://thedefiant.io/news/blockchains/kasplex-to-end-layer-2-services-urges-kas-withdrawals",
+    "published_at": "Tue, 29 Dec 2026 12:12:00 GMT",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5285233071d3",
+    "source": "The Defiant",
+    "title": "Coinbase Shares Deposit Bug Details With Crypto ISAC",
+    "url": "https://thedefiant.io/news/security/coinbase-shares-deposit-bug-details-with-crypto-isac",
+    "published_at": "Tue, 29 Dec 2026 12:10:15 GMT",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_193face59c4e",
+    "source": "The Defiant",
+    "title": "US Producer Prices for Electronic Components Jump 47.8%",
+    "url": "https://thedefiant.io/frontier/technology/us-producer-prices-for-electronic-components-jump-47-8",
+    "published_at": "Tue, 29 Dec 2026 11:41:47 GMT",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_285ef158f957",
+    "source": "The Defiant",
+    "title": "USDT Stays Above 9% as Crypto Market Value Shrinks",
+    "url": "https://thedefiant.io/news/markets/usdt-stays-above-9-as-crypto-market-value-shrinks",
+    "published_at": "Tue, 29 Dec 2026 11:39:39 GMT",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_43b6a88a870f",
+    "source": "The Defiant",
+    "title": "Shanghai Targets 20,000 Robots With Embodied AI by 2028",
+    "url": "https://thedefiant.io/frontier/ai/shanghai-targets-20-000-robots-with-embodied-ai-by-2028",
+    "published_at": "Tue, 29 Dec 2026 11:34:53 GMT",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_fd6642e2e716",
+    "source": "The Defiant",
+    "title": "ByteDance’s UI-TARS Server Flaw Still Has No npm Patch",
+    "url": "https://thedefiant.io/frontier/ai/bytedance-s-ui-tars-server-flaw-still-has-no-npm-patch",
+    "published_at": "Tue, 29 Dec 2026 11:11:29 GMT",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e00ef0168859",
+    "source": "The Defiant",
+    "title": "GPT-5.6 Shot a Protester in 21 of 30 Simulated Runs",
+    "url": "https://thedefiant.io/frontier/ai/gpt-5-6-shot-a-protester-in-21-of-30-simulated-runs",
+    "published_at": "Tue, 29 Dec 2026 10:31:21 GMT",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b6283dcea5cd",
+    "source": "The Defiant",
+    "title": "FCA Poll: 12% Would Let an AI Agent Invest £100 Without Per-Trade Approval",
+    "url": "https://thedefiant.io/frontier/ai/fca-poll-12-would-let-an-ai-agent-invest-100-without-per-trade-approval",
+    "published_at": "Tue, 29 Dec 2026 10:05:23 GMT",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_daf29b950009",
+    "source": "The Defiant",
+    "title": "Hong Kong Links Instant Payments to UnionPay QR Network",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/hong-kong-links-instant-payments-to-unionpay-qr-network",
+    "published_at": "Tue, 29 Dec 2026 10:01:01 GMT",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_cd651bce0993",
+    "source": "The Defiant",
+    "title": "Bitcoin Treasuries Pass US Spot ETFs in SoSoValue Tally",
+    "url": "https://thedefiant.io/converge/markets/bitcoin-treasuries-pass-us-spot-etfs-in-sosovalue-tally",
+    "published_at": "Tue, 29 Dec 2026 09:44:21 GMT",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ab101306190d",
+    "source": "The Defiant",
+    "title": "Pareto Urges Users to Revoke Old Idle Finance Approvals",
+    "url": "https://thedefiant.io/news/security/pareto-urges-users-to-revoke-old-idle-finance-approvals",
+    "published_at": "Tue, 29 Dec 2026 09:43:05 GMT",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_af8d9a8f529e",
+    "source": "The Defiant",
+    "title": "Bitcoin Tops 1 Million Daily Transactions for First Time",
+    "url": "https://thedefiant.io/news/blockchains/bitcoin-tops-1-million-daily-transactions-for-first-time",
+    "published_at": "Tue, 29 Dec 2026 09:27:15 GMT",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_19999ad611dc",
+    "source": "The Defiant",
+    "title": "Musk Disputes Report of Nvidia Chip Discounts for SpaceX",
+    "url": "https://thedefiant.io/frontier/ai/musk-disputes-report-of-nvidia-chip-discounts-for-spacex",
+    "published_at": "Tue, 29 Dec 2026 09:08:07 GMT",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_df9553f3cd79",
+    "source": "The Defiant",
+    "title": "Scam Sniffer Flags Suspected Theft at Brasil Bitcoin",
+    "url": "https://thedefiant.io/news/hacks/scam-sniffer-flags-suspected-theft-at-brasil-bitcoin",
+    "published_at": "Tue, 29 Dec 2026 08:53:56 GMT",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_20dd4c18ff97",
+    "source": "The Defiant",
+    "title": "CertiK Links Swerve Exploit Wallet to About a Dozen Hacks",
+    "url": "https://thedefiant.io/news/hacks/certik-links-swerve-exploit-wallet-to-about-a-dozen-hacks",
+    "published_at": "Tue, 29 Dec 2026 08:53:48 GMT",
+    "fetched_at": "2026-12-29T12:17:10.344431+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122912",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,095,599,895 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-29T12:17:12.896464+00:00",
     "used": false
   }
 ]
