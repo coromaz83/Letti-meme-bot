@@ -1,185 +1,5 @@
 [
   {
-    "id": "rss_3738bd51dbc8",
-    "source": "CoinDesk",
-    "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
-    "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
-    "published_at": "Tue, 22 Dec 2026 09:32:09 +0000",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3091de126890",
-    "source": "The Defiant",
-    "title": "Jupiter DAO Votes on Halving or Ending Staking Rewards",
-    "url": "https://thedefiant.io/news/defi/jupiter-dao-votes-on-halving-or-ending-staking-rewards",
-    "published_at": "Tue, 22 Dec 2026 15:23:20 GMT",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_8cdfbc10abd1",
-    "source": "The Defiant",
-    "title": "Texas Senator Seeks Fast Repeal of Data Center Tax Break",
-    "url": "https://thedefiant.io/frontier/regulation/texas-senator-seeks-fast-repeal-of-data-center-tax-break",
-    "published_at": "Tue, 22 Dec 2026 15:14:40 GMT",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_86614ee396bb",
-    "source": "The Defiant",
-    "title": "CFTC Sues California Over Bid to Block Kalshi Sports Trades",
-    "url": "https://thedefiant.io/news/regulation/cftc-sues-california-over-bid-to-block-kalshi-sports-trades",
-    "published_at": "Tue, 22 Dec 2026 15:14:17 GMT",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_204af47ccbfc",
-    "source": "The Defiant",
-    "title": "Metis Reopens Ethereum Bridge With Reserve Gap Unfilled",
-    "url": "https://thedefiant.io/news/hacks/metis-reopens-ethereum-bridge-with-reserve-gap-unfilled",
-    "published_at": "Tue, 22 Dec 2026 14:54:28 GMT",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_9f8335e6a4d3",
-    "source": "The Defiant",
-    "title": "Payward Names Virgo and Abra for First xPO Token Sales",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/payward-names-virgo-and-abra-for-first-xpo-token-sales",
-    "published_at": "Tue, 22 Dec 2026 14:30:45 GMT",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_f238c4623651",
-    "source": "The Defiant",
-    "title": "Aragon Adds Post-Quantum Signing to Existing Multisigs",
-    "url": "https://thedefiant.io/news/security/aragon-adds-post-quantum-signing-to-existing-multisigs",
-    "published_at": "Tue, 22 Dec 2026 14:30:43 GMT",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_a9c44b32a2f9",
-    "source": "The Defiant",
-    "title": "Kraken Investigates Crypto and Cash Withdrawal Disruption",
-    "url": "https://thedefiant.io/news/cefi/kraken-investigates-crypto-and-cash-withdrawal-disruption",
-    "published_at": "Tue, 22 Dec 2026 14:20:07 GMT",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_37a29e5fe9d7",
-    "source": "The Defiant",
-    "title": "Malicious AI Skills Topped the skills.sh Leaderboards",
-    "url": "https://thedefiant.io/frontier/ai/malicious-ai-skills-topped-the-skills-sh-leaderboards",
-    "published_at": "Tue, 22 Dec 2026 13:49:23 GMT",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_89278e5e4e61",
-    "source": "The Defiant",
-    "title": "Bitmine Unveils Post-Quantum Alliance for Ethereum",
-    "url": "https://thedefiant.io/news/infrastructure/bitmine-unveils-post-quantum-alliance-for-ethereum",
-    "published_at": "Tue, 22 Dec 2026 13:48:02 GMT",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_1a592c3beba1",
-    "source": "The Defiant",
-    "title": "French Panel Seeks Permanent EU Tokenization Pilot",
-    "url": "https://thedefiant.io/converge/regulation/french-panel-seeks-permanent-eu-tokenization-pilot",
-    "published_at": "Tue, 22 Dec 2026 13:22:28 GMT",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_046003f12df8",
-    "source": "The Defiant",
-    "title": "Milvus Pulls Compromised Python SDK Release From PyPI",
-    "url": "https://thedefiant.io/frontier/ai/milvus-pulls-compromised-python-sdk-release-from-pypi",
-    "published_at": "Tue, 22 Dec 2026 12:53:24 GMT",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b03d74e712c2",
-    "source": "The Defiant",
-    "title": "Apple Patches iPhone Flaw Suspected in Targeted Attack",
-    "url": "https://thedefiant.io/frontier/security/apple-patches-iphone-flaw-suspected-in-targeted-attack",
-    "published_at": "Tue, 22 Dec 2026 12:32:41 GMT",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b4ceecbdeacb",
-    "source": "The Defiant",
-    "title": "Ecuador’s Assembly Passes Reform With Stablecoin Provision",
-    "url": "https://thedefiant.io/converge/regulation/ecuador-s-assembly-passes-reform-with-stablecoin-provision",
-    "published_at": "Tue, 22 Dec 2026 12:13:34 GMT",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_f22e90e7a81f",
-    "source": "The Defiant",
-    "title": "Ivanti Takes IT Help Desk Cloud Offline After Attack",
-    "url": "https://thedefiant.io/frontier/ai/ivanti-takes-it-help-desk-cloud-offline-after-attack",
-    "published_at": "Tue, 22 Dec 2026 11:43:22 GMT",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_ed27cd1db342",
-    "source": "The Defiant",
-    "title": "Israel Signs $780 Million Deal for Nebius AI Compute",
-    "url": "https://thedefiant.io/frontier/ai/israel-signs-780-million-deal-for-nebius-ai-compute",
-    "published_at": "Tue, 22 Dec 2026 11:32:50 GMT",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_2ea98a2e3bb0",
-    "source": "CryptoSlate",
-    "title": "Metis says its Ethereum bridge is back online but a 12,025-token funding gap remains",
-    "url": "https://cryptoslate.com/metis-says-its-ethereum-bridge-is-back-online-but-a-12025-token-funding-gap-remains/",
-    "published_at": "Tue, 22 Dec 2026 14:40:38 +0000",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_e1952d9f60ef",
-    "source": "CryptoSlate",
-    "title": "Coinbase could bring stablecoins to 43 million users without convincing them to own crypto",
-    "url": "https://cryptoslate.com/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-to-own-crypto/",
-    "published_at": "Tue, 22 Dec 2026 11:00:27 +0000",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_dc2b62a9fb25",
-    "source": "Decrypt",
-    "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
-    "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
-    "published_at": "Tue, 22 Dec 2026 13:06:49 +0000",
-    "fetched_at": "2026-12-22T15:44:00.223354+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026122215",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,915,269,834 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-22T15:44:02.382253+00:00",
-    "used": false
-  },
-  {
     "id": "rss_ebd7c912e55e",
     "source": "Cointelegraph Base",
     "title": "BNB Chain crosses $1B in tokenized stocks, ETFs as market hits $3.7B",
@@ -2319,6 +2139,177 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-29T12:17:12.896464+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c0d07ec1e85e",
+    "source": "CoinDesk",
+    "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+    "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
+    "published_at": "Tue, 29 Dec 2026 19:11:41 +0000",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a6f4aa7b810c",
+    "source": "The Defiant",
+    "title": "CFTC Plans Appeal of Single-Stock Perpetuals Ruling",
+    "url": "https://thedefiant.io/converge/regulation/cftc-plans-appeal-of-single-stock-perpetuals-ruling",
+    "published_at": "Tue, 29 Dec 2026 20:03:21 GMT",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_76d7a0e48349",
+    "source": "The Defiant",
+    "title": "Lean Code for Langlands Claim Passes Initial Checks",
+    "url": "https://thedefiant.io/frontier/ai/lean-code-for-langlands-claim-passes-initial-checks",
+    "published_at": "Tue, 29 Dec 2026 20:00:34 GMT",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_38e152ac686f",
+    "source": "The Defiant",
+    "title": "UAE Targets Jan. 1 Start for Crypto Tax Data Collection",
+    "url": "https://thedefiant.io/news/regulation/uae-targets-jan-1-start-for-crypto-tax-data-collection",
+    "published_at": "Tue, 29 Dec 2026 19:48:59 GMT",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_47bc77a4eea1",
+    "source": "The Defiant",
+    "title": "CEX.IO Halts Withdrawals After Detecting Unusual Activity",
+    "url": "https://thedefiant.io/news/cefi/cex-io-halts-withdrawals-after-detecting-unusual-activity",
+    "published_at": "Tue, 29 Dec 2026 19:34:12 GMT",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_6b476c92de99",
+    "source": "The Defiant",
+    "title": "Judge Suspends CFTC Approvals for Single-Stock Perps",
+    "url": "https://thedefiant.io/converge/regulation/judge-suspends-cftc-approvals-for-single-stock-perps",
+    "published_at": "Tue, 29 Dec 2026 18:34:34 GMT",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_24535a7a5336",
+    "source": "The Defiant",
+    "title": "Hadassah Plans to Host a 128-Qubit Quantum Computer",
+    "url": "https://thedefiant.io/frontier/technology/hadassah-plans-to-host-a-128-qubit-quantum-computer",
+    "published_at": "Tue, 29 Dec 2026 18:19:41 GMT",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a1c1e3919cba",
+    "source": "The Defiant",
+    "title": "Solana Sets $150.8M Monthly Onchain Card Record: Paymentscan",
+    "url": "https://thedefiant.io/news/tradfi-and-fintech/solana-sets-150-8m-monthly-onchain-card-record-paymentscan",
+    "published_at": "Tue, 29 Dec 2026 18:14:20 GMT",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5b53d517e317",
+    "source": "The Defiant",
+    "title": "Robbyant Raises 6 Billion Yuan for a Shared Robot 'Brain'",
+    "url": "https://thedefiant.io/frontier/technology/robbyant-raises-6-billion-yuan-for-a-shared-robot-brain",
+    "published_at": "Tue, 29 Dec 2026 18:11:54 GMT",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_9e02f7f7a0d5",
+    "source": "The Defiant",
+    "title": "Aave Approves Up to 39,639 ETH for Ethereum Shortfall",
+    "url": "https://thedefiant.io/news/defi/aave-approves-up-to-39-639-eth-for-ethereum-shortfall",
+    "published_at": "Tue, 29 Dec 2026 18:11:17 GMT",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_56e3b83548ac",
+    "source": "The Defiant",
+    "title": "Argentina Bars Crypto Payments for Investment Citizenship",
+    "url": "https://thedefiant.io/news/regulation/argentina-bars-crypto-payments-for-investment-citizenship",
+    "published_at": "Tue, 29 Dec 2026 18:08:46 GMT",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_8d5015fe185f",
+    "source": "The Defiant",
+    "title": "North Korea-Linked Wallets Move Stolen Stablecoins Faster",
+    "url": "https://thedefiant.io/news/hacks/north-korea-linked-wallets-move-stolen-stablecoins-faster",
+    "published_at": "Tue, 29 Dec 2026 18:06:24 GMT",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c76b11300a1a",
+    "source": "The Defiant",
+    "title": "Ethereum Splits Hegotá to Speed Up Validator Key Switch",
+    "url": "https://thedefiant.io/news/blockchains/ethereum-splits-hegot-to-speed-up-validator-key-switch",
+    "published_at": "Tue, 29 Dec 2026 17:49:27 GMT",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_fd121b8e50b3",
+    "source": "The Defiant",
+    "title": "SoFi, Paxos Reportedly Seek GENIUS Act Approval",
+    "url": "https://thedefiant.io/converge/regulation/sofi-paxos-reportedly-seek-genius-act-approval",
+    "published_at": "Tue, 29 Dec 2026 17:48:29 GMT",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_54b1cd24b0a8",
+    "source": "The Defiant",
+    "title": "1X Starts NEO Robot Deliveries to Friends and Family",
+    "url": "https://thedefiant.io/frontier/technology/1x-starts-neo-robot-deliveries-to-friends-and-family",
+    "published_at": "Tue, 29 Dec 2026 17:48:09 GMT",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_1eee12362b78",
+    "source": "The Defiant",
+    "title": "Aave V4 Deposits on Avalanche Climb to $675 Million",
+    "url": "https://thedefiant.io/news/defi/aave-v4-deposits-on-avalanche-climb-to-675-million",
+    "published_at": "Tue, 29 Dec 2026 17:47:50 GMT",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_88792239953d",
+    "source": "Decrypt",
+    "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+    "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+    "published_at": "Tue, 29 Dec 2026 20:08:10 +0000",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_570db6cad935",
+    "source": "Decrypt",
+    "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+    "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+    "published_at": "Tue, 29 Dec 2026 16:34:37 +0000",
+    "fetched_at": "2026-12-29T20:21:54.163505+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026122920",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,080,923,316 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-29T20:21:57.573762+00:00",
     "used": false
   }
 ]
