@@ -1,185 +1,5 @@
 [
   {
-    "id": "rss_ebd7c912e55e",
-    "source": "Cointelegraph Base",
-    "title": "BNB Chain crosses $1B in tokenized stocks, ETFs as market hits $3.7B",
-    "url": "https://cointelegraph.com/markets/bnb-chain-1-billion-tokenized-assets-market-3-7-billion?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Fri, 02 Oct 2026 11:40:21 +0000",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_5313c0110933",
-    "source": "The Defiant",
-    "title": "Anthropic Shares Slide 11% From Record Close in Two Sessions",
-    "url": "https://thedefiant.io/frontier/markets/anthropic-shares-slide-11-from-record-close-in-two-sessions",
-    "published_at": "Tue, 22 Dec 2026 21:16:47 GMT",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_006ed8f98e3b",
-    "source": "The Defiant",
-    "title": "Boba Network Plans February Shutdown for Its Layer 2",
-    "url": "https://thedefiant.io/news/blockchains/boba-network-plans-february-shutdown-for-its-layer-2",
-    "published_at": "Tue, 22 Dec 2026 20:49:11 GMT",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_e9840da8e432",
-    "source": "The Defiant",
-    "title": "BoursoBank Gets MiCA Clearance to Route Crypto Orders",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/boursobank-gets-mica-clearance-to-route-crypto-orders",
-    "published_at": "Tue, 22 Dec 2026 20:46:27 GMT",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_1d44fb2eec23",
-    "source": "The Defiant",
-    "title": "Anthropic Posts Quantum Notes on Bitcoin and Zcash",
-    "url": "https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash",
-    "published_at": "Tue, 22 Dec 2026 20:01:58 GMT",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_838bf1f68e71",
-    "source": "The Defiant",
-    "title": "SpaceX Catches Both Stages of Starship on Flight 16",
-    "url": "https://thedefiant.io/frontier/technology/spacex-catches-both-stages-of-starship-on-flight-16",
-    "published_at": "Tue, 22 Dec 2026 19:53:02 GMT",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_55287afc59f2",
-    "source": "The Defiant",
-    "title": "OpenAI Discloses Nearly Six-Week Pause on One Model’s Agent Fleets",
-    "url": "https://thedefiant.io/frontier/ai/openai-discloses-nearly-six-week-pause-on-one-model-s-agent-fleets",
-    "published_at": "Tue, 22 Dec 2026 19:39:44 GMT",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_82a1ae98dfe9",
-    "source": "The Defiant",
-    "title": "White House Tells Agencies to Use Existing Laws on AI",
-    "url": "https://thedefiant.io/frontier/regulation/white-house-tells-agencies-to-use-existing-laws-on-ai",
-    "published_at": "Tue, 22 Dec 2026 19:39:36 GMT",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_20c051808f30",
-    "source": "The Defiant",
-    "title": "Prime Intellect Says AI Ran a 1,024-GPU Training Cluster",
-    "url": "https://thedefiant.io/frontier/ai/prime-intellect-says-ai-ran-a-1-024-gpu-training-cluster",
-    "published_at": "Tue, 22 Dec 2026 19:35:55 GMT",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_c37987b66f26",
-    "source": "The Defiant",
-    "title": "OpenAI Requires Safety Cases for All Research Inference",
-    "url": "https://thedefiant.io/frontier/ai/openai-requires-safety-cases-for-all-research-inference",
-    "published_at": "Tue, 22 Dec 2026 19:33:32 GMT",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_ec191fc36c2c",
-    "source": "The Defiant",
-    "title": "METR Warns of Sabotage Risk From Anthropic’s AI Agents",
-    "url": "https://thedefiant.io/frontier/ai/metr-warns-of-sabotage-risk-from-anthropic-s-ai-agents",
-    "published_at": "Tue, 22 Dec 2026 19:32:13 GMT",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_dae6ffbda18d",
-    "source": "The Defiant",
-    "title": "Telos Says AI Audit Missed Key Flaw Before 23.2M TLOS Theft",
-    "url": "https://thedefiant.io/news/hacks/telos-says-ai-audit-missed-key-flaw-before-23-2m-tlos-theft",
-    "published_at": "Tue, 22 Dec 2026 19:21:40 GMT",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_276089f185da",
-    "source": "The Defiant",
-    "title": "ApeChain Launches App for Switch to Chainlink CCIP",
-    "url": "https://thedefiant.io/news/infrastructure/apechain-launches-app-for-switch-to-chainlink-ccip",
-    "published_at": "Tue, 22 Dec 2026 17:27:40 GMT",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_e6536600d04a",
-    "source": "The Defiant",
-    "title": "OpenRouter Lets AI Agents Buy Credits With Stablecoins",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/openrouter-lets-ai-agents-buy-credits-with-stablecoins",
-    "published_at": "Tue, 22 Dec 2026 17:22:53 GMT",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_37d2e6174db0",
-    "source": "The Defiant",
-    "title": "EMURGO and Yoroi Retire as Cardano Voting Delegates",
-    "url": "https://thedefiant.io/news/blockchains/emurgo-and-yoroi-retire-as-cardano-voting-delegates",
-    "published_at": "Tue, 22 Dec 2026 17:16:39 GMT",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_6d57654d6c8d",
-    "source": "The Defiant",
-    "title": "Ethereum Picks PQ-Orbit to Lead Its Izar Upgrade",
-    "url": "https://thedefiant.io/news/blockchains/ethereum-picks-pq-orbit-to-lead-its-izar-upgrade",
-    "published_at": "Tue, 22 Dec 2026 16:24:24 GMT",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_f0a15899678d",
-    "source": "Bankless",
-    "title": "🏴 Ethereum's Key Retirement",
-    "url": "https://www.bankless.com/read/ethereums-key-retirement-newsletter",
-    "published_at": "Tue, 22 Dec 2026 16:00:00 -0500",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_5be0adfea1c2",
-    "source": "Bankless",
-    "title": "Tom Lee's Bitmine Hits Its Goal of Owning 5% of ETH Supply",
-    "url": "https://www.bankless.com/read/news/tom-lee-s-bitmine-hits-its-goal-of-owning-5-of-eth-supply",
-    "published_at": "Tue, 22 Dec 2026 14:35:24 -0500",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_d82016b4593f",
-    "source": "Bankless",
-    "title": "The Right Time to Retire Your Ethereum Key?",
-    "url": "https://www.bankless.com/read/the-right-time-to-retire-your-ethereum-key",
-    "published_at": "Tue, 22 Dec 2026 11:30:52 -0500",
-    "fetched_at": "2026-12-22T21:21:05.483955+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026122221",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $3,931,168,115 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-22T21:21:07.744862+00:00",
-    "used": false
-  },
-  {
     "id": "rss_1af4250a9073",
     "source": "The Defiant",
     "title": "Chip Stocks Slide 4.6% the Day After House Passes Export Bill",
@@ -2310,6 +2130,132 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-29T20:21:57.573762+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_f5e9fd2db847",
+    "source": "The Defiant",
+    "title": "BlackRock’s Bitcoin ETF Options Rival Four Crypto Exchanges",
+    "url": "https://thedefiant.io/converge/markets/blackrock-s-bitcoin-etf-options-rival-four-crypto-exchanges",
+    "published_at": "Wed, 30 Dec 2026 00:39:23 GMT",
+    "fetched_at": "2026-12-30T01:30:00.863533+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_890c0ae6ddc4",
+    "source": "The Defiant",
+    "title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-to-liquidate-ethereum-solana-and-dogecoin-etfs",
+    "published_at": "Wed, 30 Dec 2026 00:39:06 GMT",
+    "fetched_at": "2026-12-30T01:30:00.863533+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_506be11ec1ad",
+    "source": "The Defiant",
+    "title": "Brazil’s Crypto Transfer Hold Takes Effect Jan. 1",
+    "url": "https://thedefiant.io/news/regulation/brazil-s-crypto-transfer-hold-takes-effect-jan-1",
+    "published_at": "Wed, 30 Dec 2026 00:06:33 GMT",
+    "fetched_at": "2026-12-30T01:30:00.863533+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5701522c09f7",
+    "source": "The Defiant",
+    "title": "White House Calls for Security Missions Near the Moon",
+    "url": "https://thedefiant.io/frontier/technology/white-house-calls-for-security-missions-near-the-moon",
+    "published_at": "Tue, 29 Dec 2026 22:51:40 GMT",
+    "fetched_at": "2026-12-30T01:30:00.863533+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_7a041862d83b",
+    "source": "The Defiant",
+    "title": "Major Linux Distributions Patch 26-Year-Old Glibc Flaw",
+    "url": "https://thedefiant.io/frontier/technology/major-linux-distributions-patch-26-year-old-glibc-flaw",
+    "published_at": "Tue, 29 Dec 2026 22:40:59 GMT",
+    "fetched_at": "2026-12-30T01:30:00.863533+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_524530416599",
+    "source": "The Defiant",
+    "title": "Zcash Holders Reject 44 of 55 Funding Requests",
+    "url": "https://thedefiant.io/news/blockchains/zcash-holders-reject-44-of-55-funding-requests",
+    "published_at": "Tue, 29 Dec 2026 21:42:01 GMT",
+    "fetched_at": "2026-12-30T01:30:00.863533+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b6e63583b61c",
+    "source": "The Defiant",
+    "title": "Oh My Pi Missed Its AI Reviewer's Call for a Human",
+    "url": "https://thedefiant.io/frontier/ai/oh-my-pi-missed-its-ai-reviewer-s-call-for-a-human",
+    "published_at": "Tue, 29 Dec 2026 21:11:46 GMT",
+    "fetched_at": "2026-12-30T01:30:00.863533+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c3b0d33ec828",
+    "source": "The Defiant",
+    "title": "BRICS Bank Plans a Distributed-Ledger Financing Platform",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/brics-bank-plans-a-distributed-ledger-financing-platform",
+    "published_at": "Tue, 29 Dec 2026 21:08:15 GMT",
+    "fetched_at": "2026-12-30T01:30:00.863533+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3d9bfdd3b1c2",
+    "source": "The Defiant",
+    "title": "Google, IBM, Nomura and Three Others to Leave Hedera Council",
+    "url": "https://thedefiant.io/news/blockchains/google-ibm-nomura-and-three-others-to-leave-hedera-council",
+    "published_at": "Tue, 29 Dec 2026 20:40:19 GMT",
+    "fetched_at": "2026-12-30T01:30:00.863533+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_6e877731bab6",
+    "source": "CryptoSlate",
+    "title": "Aave proposal could expose $139.6 million Ethereum staking strategy to premature liquidations",
+    "url": "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/",
+    "published_at": "Wed, 30 Dec 2026 00:10:12 +0000",
+    "fetched_at": "2026-12-30T01:30:00.863533+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_f512fa240808",
+    "source": "CryptoSlate",
+    "title": "Coinbase attacker generated $178 million in apparent deposits using the same USDC",
+    "url": "https://cryptoslate.com/coinbase-attacker-generated-178-million-in-apparent-deposits-using-the-same-usdc/",
+    "published_at": "Tue, 29 Dec 2026 22:50:20 +0000",
+    "fetched_at": "2026-12-30T01:30:00.863533+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_93aad7173e82",
+    "source": "CryptoSlate",
+    "title": "Ethereum upgrade could leave some Lido validators without rewards for 73 days",
+    "url": "https://cryptoslate.com/ethereum-upgrade-could-leave-some-lido-validators-without-rewards-for-73-days/",
+    "published_at": "Tue, 29 Dec 2026 21:40:52 +0000",
+    "fetched_at": "2026-12-30T01:30:00.863533+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_85ff0ea0d17d",
+    "source": "Decrypt",
+    "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+    "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+    "published_at": "Tue, 29 Dec 2026 21:36:03 +0000",
+    "fetched_at": "2026-12-30T01:30:00.863533+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026123001",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,090,170,531 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-30T01:30:03.614268+00:00",
     "used": false
   }
 ]
