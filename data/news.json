@@ -1,86 +1,5 @@
 [
   {
-    "id": "rss_3bedded62d1c",
-    "source": "The Defiant",
-    "title": "Aave Activates Dynamic Borrow Caps on Ethereum Core",
-    "url": "https://thedefiant.io/news/defi/aave-activates-dynamic-borrow-caps-on-ethereum-core",
-    "published_at": "Wed, 23 Dec 2026 19:50:15 GMT",
-    "fetched_at": "2026-12-23T21:29:08.414675+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_360ec900fd50",
-    "source": "The Defiant",
-    "title": "Coinbase to Suspend Trading in BLUR, DOLO and Three Others",
-    "url": "https://thedefiant.io/news/cefi/coinbase-to-suspend-trading-in-blur-dolo-and-three-others",
-    "published_at": "Wed, 23 Dec 2026 19:29:48 GMT",
-    "fetched_at": "2026-12-23T21:29:08.414675+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_ed6576f72832",
-    "source": "The Defiant",
-    "title": "Treasury Sets Rules for State-Licensed Stablecoin Issuers",
-    "url": "https://thedefiant.io/converge/regulation/treasury-sets-rules-for-state-licensed-stablecoin-issuers",
-    "published_at": "Wed, 23 Dec 2026 18:50:03 GMT",
-    "fetched_at": "2026-12-23T21:29:08.414675+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_55efec1f2bc4",
-    "source": "The Defiant",
-    "title": "Brickken Says BKN Sale Breached Token-Holding Terms",
-    "url": "https://thedefiant.io/news/cefi/brickken-says-bkn-sale-breached-token-holding-terms",
-    "published_at": "Wed, 23 Dec 2026 17:39:53 GMT",
-    "fetched_at": "2026-12-23T21:29:08.414675+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_a63559232804",
-    "source": "The Defiant",
-    "title": "Aave App Adds US Direct Deposit With Virtual Accounts",
-    "url": "https://thedefiant.io/news/defi/aave-app-adds-us-direct-deposit-with-virtual-accounts",
-    "published_at": "Wed, 23 Dec 2026 16:33:39 GMT",
-    "fetched_at": "2026-12-23T21:29:08.414675+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_31bb489be524",
-    "source": "CryptoSlate",
-    "title": "Ethereum has 20% more ETH waiting to move between validators than to exit staking",
-    "url": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/",
-    "published_at": "Wed, 23 Dec 2026 21:10:00 +0000",
-    "fetched_at": "2026-12-23T21:29:08.414675+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_ce4c3d8f83c3",
-    "source": "Decrypt",
-    "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-    "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-    "published_at": "Wed, 23 Dec 2026 21:01:03 +0000",
-    "fetched_at": "2026-12-23T21:29:08.414675+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_5b2969468d36",
-    "source": "Bankless",
-    "title": "Draft Proposal Would Put Solana Validator Locations Onchain",
-    "url": "https://www.bankless.com/read/news/draft-proposal-would-put-solana-validator-locations-onchain",
-    "published_at": "Wed, 23 Dec 2026 13:25:07 -0500",
-    "fetched_at": "2026-12-23T21:29:08.414675+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026122321",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,048,469,662 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-23T21:29:11.135256+00:00",
-    "used": false
-  },
-  {
     "id": "rss_865568549b20",
     "source": "Cointelegraph Base",
     "title": "Anchorage Digital adds institutional access to Frgmnt’s fUSD stablecoin",
@@ -2265,6 +2184,168 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-30T16:55:27.667891+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_9b86793102a9",
+    "source": "The Defiant",
+    "title": "Trump Signs Law Requiring FAA Supersonic Noise Rules",
+    "url": "https://thedefiant.io/frontier/regulation/trump-signs-law-requiring-faa-supersonic-noise-rules",
+    "published_at": "Wed, 30 Dec 2026 22:11:03 GMT",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5a44fb9f60c9",
+    "source": "The Defiant",
+    "title": "Chainalysis Links Bittensor Theft to SynFutures Attack",
+    "url": "https://thedefiant.io/news/hacks/chainalysis-links-bittensor-theft-to-synfutures-attack",
+    "published_at": "Wed, 30 Dec 2026 21:58:31 GMT",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_975226842477",
+    "source": "The Defiant",
+    "title": "Riot Extends $573M Data Center Credit at Higher Cost",
+    "url": "https://thedefiant.io/news/markets/riot-extends-573m-data-center-credit-at-higher-cost",
+    "published_at": "Wed, 30 Dec 2026 21:42:04 GMT",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_172fff5cf383",
+    "source": "The Defiant",
+    "title": "Mazrael Says BONE Stakers Are Covered After Exploit",
+    "url": "https://thedefiant.io/news/hacks/mazrael-says-bone-stakers-are-covered-after-exploit",
+    "published_at": "Wed, 30 Dec 2026 21:38:34 GMT",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e0634576fbcb",
+    "source": "The Defiant",
+    "title": "Tezos Weighs Dropping One of Its Two Upgrade Votes",
+    "url": "https://thedefiant.io/news/blockchains/tezos-weighs-dropping-one-of-its-two-upgrade-votes",
+    "published_at": "Wed, 30 Dec 2026 21:38:33 GMT",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_0bbb7a176255",
+    "source": "The Defiant",
+    "title": "One Aave Position Holds About 94% of Avalanche’s USDe",
+    "url": "https://thedefiant.io/news/defi/one-aave-position-holds-about-94-of-avalanche-s-usde",
+    "published_at": "Wed, 30 Dec 2026 21:37:58 GMT",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_0527a888ea67",
+    "source": "The Defiant",
+    "title": "Securitize Says Assets Are Back Above $5 Billion",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/securitize-says-assets-are-back-above-5-billion",
+    "published_at": "Wed, 30 Dec 2026 21:12:56 GMT",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_da07d80af20b",
+    "source": "The Defiant",
+    "title": "Waystone Draft Keeps Bitcoin’s Current Schnorr Option",
+    "url": "https://thedefiant.io/news/infrastructure/waystone-draft-keeps-bitcoin-s-current-schnorr-option",
+    "published_at": "Wed, 30 Dec 2026 20:55:41 GMT",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_8a20ca847af9",
+    "source": "The Defiant",
+    "title": "vLLM Details Image and Video Serving on Google’s TPUs",
+    "url": "https://thedefiant.io/frontier/ai/vllm-details-image-and-video-serving-on-google-s-tpus",
+    "published_at": "Wed, 30 Dec 2026 20:16:39 GMT",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_75f40dac4da4",
+    "source": "The Defiant",
+    "title": "Why OpenAI’s IPO Tax Boost Could Come Later",
+    "url": "https://thedefiant.io/frontier/ai/why-openai-s-ipo-tax-boost-could-come-later",
+    "published_at": "Wed, 30 Dec 2026 19:41:53 GMT",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_0fc6f911d564",
+    "source": "The Defiant",
+    "title": "Baseten Opens Applications for Security AI Program",
+    "url": "https://thedefiant.io/frontier/ai/baseten-opens-applications-for-security-ai-program",
+    "published_at": "Wed, 30 Dec 2026 19:26:38 GMT",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5d5fb9efa765",
+    "source": "The Defiant",
+    "title": "Canadian Banknotes in Circulation Rise C$3.3B in a Week",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/canadian-banknotes-in-circulation-rise-c-3-3b-in-a-week",
+    "published_at": "Wed, 30 Dec 2026 19:17:43 GMT",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a5e9d973faa7",
+    "source": "The Defiant",
+    "title": "Fed Minutes Show Broad Support for Further Rate Hikes",
+    "url": "https://thedefiant.io/news/markets/fed-minutes-show-broad-support-for-further-rate-hikes",
+    "published_at": "Wed, 30 Dec 2026 19:09:45 GMT",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_237d4311a786",
+    "source": "The Defiant",
+    "title": "Fed Officials See Case for More Hikes, Minutes Show",
+    "url": "https://thedefiant.io/news/markets/fed-officials-see-case-for-more-hikes-minutes-show",
+    "published_at": "Wed, 30 Dec 2026 19:07:54 GMT",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d3920245fe80",
+    "source": "The Defiant",
+    "title": "Base More Than Doubles Its Share of Spot DEX Volume",
+    "url": "https://thedefiant.io/news/defi/base-more-than-doubles-its-share-of-spot-dex-volume",
+    "published_at": "Wed, 30 Dec 2026 17:32:23 GMT",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a7be605379bb",
+    "source": "Decrypt",
+    "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+    "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+    "published_at": "Wed, 30 Dec 2026 17:01:02 +0000",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_97a4290ec8b6",
+    "source": "Bankless",
+    "title": "Ethereum Devs Pick pq-orbit to Headline the Izar Upgrade",
+    "url": "https://www.bankless.com/read/news/ethereum-devs-pick-pq-orbit-to-headline-the-izar-upgrade",
+    "published_at": "Wed, 23 Dec 2026 01:22:55 -0500",
+    "fetched_at": "2026-12-30T22:43:32.776609+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026123022",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,166,713,271 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-30T22:43:34.564324+00:00",
     "used": false
   }
 ]
