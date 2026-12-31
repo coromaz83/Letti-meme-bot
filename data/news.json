@@ -1,77 +1,5 @@
 [
   {
-    "id": "rss_dacf392a5c35",
-    "source": "The Defiant",
-    "title": "SK Hynix Plans $10 Billion AI and Chip Fund Investment",
-    "url": "https://thedefiant.io/frontier/ai/sk-hynix-plans-10-billion-ai-and-chip-fund-investment",
-    "published_at": "Thu, 24 Dec 2026 08:30:12 GMT",
-    "fetched_at": "2026-12-24T08:38:22.284723+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_7d4e65a71caf",
-    "source": "The Defiant",
-    "title": "Singapore to Charge Megaspeed Over Alleged Criminal Proceeds",
-    "url": "https://thedefiant.io/frontier/regulation/singapore-to-charge-megaspeed-over-alleged-criminal-proceeds",
-    "published_at": "Thu, 24 Dec 2026 08:13:14 GMT",
-    "fetched_at": "2026-12-24T08:38:22.284723+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_9ab4039defa5",
-    "source": "The Defiant",
-    "title": "SEC Staff Suggested ‘Super Intelligence’ for Anthropic IPO",
-    "url": "https://thedefiant.io/frontier/regulation/sec-staff-suggested-super-intelligence-for-anthropic-ipo",
-    "published_at": "Thu, 24 Dec 2026 06:50:54 GMT",
-    "fetched_at": "2026-12-24T08:38:22.284723+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_1c7bc1bb3915",
-    "source": "The Defiant",
-    "title": "Tencent Releases Hy4.1 Flash Weights With vLLM Support",
-    "url": "https://thedefiant.io/frontier/ai/tencent-releases-hy4-1-flash-weights-with-vllm-support",
-    "published_at": "Thu, 24 Dec 2026 05:25:29 GMT",
-    "fetched_at": "2026-12-24T08:38:22.284723+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_4204ac3ec9b1",
-    "source": "The Defiant",
-    "title": "US Says China Trade Truce Extended to July 10, 2027",
-    "url": "https://thedefiant.io/frontier/regulation/us-says-china-trade-truce-extended-to-july-10-2027",
-    "published_at": "Thu, 24 Dec 2026 03:41:12 GMT",
-    "fetched_at": "2026-12-24T08:38:22.284723+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_0913852d0caf",
-    "source": "The Defiant",
-    "title": "Paribu Reopens Withdrawals After $13.6 Million Hack",
-    "url": "https://thedefiant.io/news/hacks/paribu-reopens-withdrawals-after-13-6-million-hack",
-    "published_at": "Thu, 24 Dec 2026 03:30:35 GMT",
-    "fetched_at": "2026-12-24T08:38:22.284723+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_c252e3797fe8",
-    "source": "CryptoSlate",
-    "title": "Ethereum plans to suspend a key staking penalty in its January 26 upgrade",
-    "url": "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/",
-    "published_at": "Thu, 24 Dec 2026 03:30:59 +0000",
-    "fetched_at": "2026-12-24T08:38:22.284723+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026122408",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,092,492,733 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-24T08:38:23.989565+00:00",
-    "used": false
-  },
-  {
     "id": "rss_3f6cbc0d7968",
     "source": "The Defiant",
     "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
@@ -2319,6 +2247,186 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-31T03:33:17.097090+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_865568549b20",
+    "source": "Cointelegraph Base",
+    "title": "Anchorage Digital adds institutional access to Frgmnt’s fUSD stablecoin",
+    "url": "https://cointelegraph.com/news/anchorage-digital-adds-institutional-access-to-frgmnts-fusd-stablecoin?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Fri, 11 Sep 2026 16:05:15 +0000",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_144b5c8f4840",
+    "source": "Cointelegraph Base",
+    "title": "Optimism moves 546.9M OP from future airdrops to ecosystem growth fund",
+    "url": "https://cointelegraph.com/news/optimism-moves-5469m-op-from-future-airdrops-to-ecosystem-growth-fund?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Thu, 20 Aug 2026 15:43:00 +0000",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3cbb9fdb2d7f",
+    "source": "Cointelegraph Base",
+    "title": "Base’s social bet left it trailing in prediction markets and perps: Pollak",
+    "url": "https://cointelegraph.com/news/bases-social-bet-left-it-trailing-in-prediction-markets-and-perps-pollak?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Thu, 16 Jul 2026 01:14:58 +0000",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_05cd6bd08461",
+    "source": "The Defiant",
+    "title": "Velocity Says It Went Offline and Returned User Funds",
+    "url": "https://thedefiant.io/news/defi/velocity-says-it-went-offline-and-returned-user-funds",
+    "published_at": "Thu, 31 Dec 2026 11:37:42 GMT",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c58e109eba7e",
+    "source": "The Defiant",
+    "title": "Ethereum Devnet Tests Cut Block Copies on Slow Links",
+    "url": "https://thedefiant.io/news/blockchains/ethereum-devnet-tests-cut-block-copies-on-slow-links",
+    "published_at": "Thu, 31 Dec 2026 11:26:02 GMT",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_0ebacc9feba6",
+    "source": "The Defiant",
+    "title": "CoinAnk Logs $643M in Crypto Short Liquidations in 24 Hours",
+    "url": "https://thedefiant.io/news/markets/coinank-logs-643m-in-crypto-short-liquidations-in-24-hours",
+    "published_at": "Thu, 31 Dec 2026 11:25:07 GMT",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_abcedc0e67e4",
+    "source": "The Defiant",
+    "title": "Bitcoin Active Addresses Fall 11% as Transactions Rise",
+    "url": "https://thedefiant.io/news/blockchains/bitcoin-active-addresses-fall-11-as-transactions-rise",
+    "published_at": "Thu, 31 Dec 2026 10:47:31 GMT",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_4c3d9ce3572f",
+    "source": "The Defiant",
+    "title": "Airbus Prepares to Move 70 Sensitive Apps From AWS",
+    "url": "https://thedefiant.io/frontier/infrastructure/airbus-prepares-to-move-70-sensitive-apps-from-aws",
+    "published_at": "Thu, 31 Dec 2026 09:19:24 GMT",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5cc56e7a0e72",
+    "source": "The Defiant",
+    "title": "Broadcom Climbs 15% as Nvidia and Chip ETF Slide",
+    "url": "https://thedefiant.io/frontier/markets/broadcom-climbs-15-as-nvidia-and-chip-etf-slide",
+    "published_at": "Thu, 31 Dec 2026 09:11:34 GMT",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_6d040bf3934c",
+    "source": "The Defiant",
+    "title": "Alibaba’s Qwen Audio 4 Live Alpha Tops Customer-Service Test",
+    "url": "https://thedefiant.io/frontier/ai/alibaba-s-qwen-audio-4-live-alpha-tops-customer-service-test",
+    "published_at": "Thu, 31 Dec 2026 08:58:01 GMT",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3157d726fe1c",
+    "source": "The Defiant",
+    "title": "TRON Sets Jan. 25 Deadline for Mandatory Node Upgrade",
+    "url": "https://thedefiant.io/news/blockchains/tron-sets-jan-25-deadline-for-mandatory-node-upgrade",
+    "published_at": "Thu, 31 Dec 2026 08:41:56 GMT",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b6ce8049b61a",
+    "source": "The Defiant",
+    "title": "Crypto.com Warns of Possible Exchange Data Exposure",
+    "url": "https://thedefiant.io/news/security/crypto-com-warns-of-possible-exchange-data-exposure",
+    "published_at": "Thu, 31 Dec 2026 08:27:06 GMT",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_15b7248a4594",
+    "source": "The Defiant",
+    "title": "Meteora Says Fees Put 3.9 Million Positions in Profit",
+    "url": "https://thedefiant.io/news/defi/meteora-says-fees-put-3-9-million-positions-in-profit",
+    "published_at": "Thu, 31 Dec 2026 08:10:16 GMT",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_471bd67e5401",
+    "source": "The Defiant",
+    "title": "Most Major Altcoins Fell Less Than Bitcoin in Selloff",
+    "url": "https://thedefiant.io/news/markets/most-major-altcoins-fell-less-than-bitcoin-in-selloff",
+    "published_at": "Thu, 31 Dec 2026 08:07:41 GMT",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a3bf12af38cf",
+    "source": "The Defiant",
+    "title": "Arisk Links Bittensor Hack Funds to Cross-Chain Wallet Network",
+    "url": "https://thedefiant.io/news/hacks/arisk-links-bittensor-hack-funds-to-cross-chain-wallet-network",
+    "published_at": "Thu, 31 Dec 2026 08:05:12 GMT",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e4126f6868da",
+    "source": "The Defiant",
+    "title": "Nvidia’s SceneAnything Turns Video Into Editable 3D Scenes",
+    "url": "https://thedefiant.io/frontier/ai/nvidia-s-sceneanything-turns-video-into-editable-3d-scenes",
+    "published_at": "Thu, 31 Dec 2026 07:23:08 GMT",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_cd8cbf147835",
+    "source": "The Defiant",
+    "title": "Aave Raises syrupUSDC Deposit Cap to 95 Million on Monad",
+    "url": "https://thedefiant.io/news/defi/aave-raises-syrupusdc-deposit-cap-to-95-million-on-monad",
+    "published_at": "Thu, 31 Dec 2026 07:22:23 GMT",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_4d151863b455",
+    "source": "The Defiant",
+    "title": "South Korea Proposes Letting Courts Check Debtors’ Crypto",
+    "url": "https://thedefiant.io/news/regulation/south-korea-proposes-letting-courts-check-debtors-crypto",
+    "published_at": "Thu, 31 Dec 2026 07:21:18 GMT",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_6615e7ed541c",
+    "source": "CryptoSlate",
+    "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
+    "url": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
+    "published_at": "Thu, 31 Dec 2026 04:50:47 +0000",
+    "fetched_at": "2026-12-31T12:06:10.550634+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026123112",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,299,761,156 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-31T12:06:12.993217+00:00",
     "used": false
   }
 ]
