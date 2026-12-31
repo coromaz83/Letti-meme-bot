@@ -1,113 +1,5 @@
 [
   {
-    "id": "rss_865568549b20",
-    "source": "Cointelegraph Base",
-    "title": "Anchorage Digital adds institutional access to Frgmnt’s fUSD stablecoin",
-    "url": "https://cointelegraph.com/news/anchorage-digital-adds-institutional-access-to-frgmnts-fusd-stablecoin?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Fri, 11 Sep 2026 16:05:15 +0000",
-    "fetched_at": "2026-12-24T01:48:37.691547+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_144b5c8f4840",
-    "source": "Cointelegraph Base",
-    "title": "Optimism moves 546.9M OP from future airdrops to ecosystem growth fund",
-    "url": "https://cointelegraph.com/news/optimism-moves-5469m-op-from-future-airdrops-to-ecosystem-growth-fund?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Thu, 20 Aug 2026 15:43:00 +0000",
-    "fetched_at": "2026-12-24T01:48:37.691547+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3cbb9fdb2d7f",
-    "source": "Cointelegraph Base",
-    "title": "Base’s social bet left it trailing in prediction markets and perps: Pollak",
-    "url": "https://cointelegraph.com/news/bases-social-bet-left-it-trailing-in-prediction-markets-and-perps-pollak?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Thu, 16 Jul 2026 01:14:58 +0000",
-    "fetched_at": "2026-12-24T01:48:37.691547+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_aa9e8f50f668",
-    "source": "The Defiant",
-    "title": "Evernode Plans Shutdown and Relaunch After Hack",
-    "url": "https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack",
-    "published_at": "Thu, 24 Dec 2026 01:46:00 GMT",
-    "fetched_at": "2026-12-24T01:48:37.691547+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_d4be8f6408ba",
-    "source": "The Defiant",
-    "title": "Drift Hack Suit Tests Circle’s Duty to Freeze USDC",
-    "url": "https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc",
-    "published_at": "Thu, 24 Dec 2026 01:14:35 GMT",
-    "fetched_at": "2026-12-24T01:48:37.691547+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_abb7b098e8be",
-    "source": "The Defiant",
-    "title": "OpenAI Adds a Sound Model to ChatGPT and Codex",
-    "url": "https://thedefiant.io/frontier/ai/openai-adds-a-sound-model-to-chatgpt-and-codex",
-    "published_at": "Thu, 24 Dec 2026 00:25:54 GMT",
-    "fetched_at": "2026-12-24T01:48:37.691547+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_136d1bcad981",
-    "source": "The Defiant",
-    "title": "Zcash Opens Polls on Proposed Sapling Freeze for Jan. 12",
-    "url": "https://thedefiant.io/news/blockchains/zcash-opens-polls-on-proposed-sapling-freeze-for-jan-12",
-    "published_at": "Wed, 23 Dec 2026 23:51:45 GMT",
-    "fetched_at": "2026-12-24T01:48:37.691547+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_9d4cd45c7220",
-    "source": "The Defiant",
-    "title": "Tesla Delivers Its First Cybercab to a Private Buyer",
-    "url": "https://thedefiant.io/frontier/technology/tesla-delivers-its-first-cybercab-to-a-private-buyer",
-    "published_at": "Wed, 23 Dec 2026 23:49:29 GMT",
-    "fetched_at": "2026-12-24T01:48:37.691547+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_740a5da7acf7",
-    "source": "The Defiant",
-    "title": "Missouri Declares Cyber Emergency to Protect State Systems",
-    "url": "https://thedefiant.io/frontier/ai/missouri-declares-cyber-emergency-to-protect-state-systems",
-    "published_at": "Wed, 23 Dec 2026 23:01:28 GMT",
-    "fetched_at": "2026-12-24T01:48:37.691547+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_9d2cb3ec379c",
-    "source": "The Defiant",
-    "title": "Sui Group Gets Nasdaq Warning Over $1 Minimum Bid",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/sui-group-gets-nasdaq-warning-over-1-minimum-bid",
-    "published_at": "Wed, 23 Dec 2026 22:29:01 GMT",
-    "fetched_at": "2026-12-24T01:48:37.691547+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_316edf7790ab",
-    "source": "CryptoSlate",
-    "title": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds",
-    "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
-    "published_at": "Thu, 24 Dec 2026 01:00:50 +0000",
-    "fetched_at": "2026-12-24T01:48:37.691547+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026122401",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,056,089,447 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-24T01:48:39.307112+00:00",
-    "used": false
-  },
-  {
     "id": "rss_dacf392a5c35",
     "source": "The Defiant",
     "title": "SK Hynix Plans $10 Billion AI and Chip Fund Investment",
@@ -2346,6 +2238,87 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-30T22:43:34.564324+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_060f240ca0aa",
+    "source": "The Defiant",
+    "title": "SK hynix to Buy ASML Chipmaking Tools in $6.9 Billion Deal",
+    "url": "https://thedefiant.io/frontier/technology/sk-hynix-to-buy-asml-chipmaking-tools-in-6-9-billion-deal",
+    "published_at": "Thu, 31 Dec 2026 03:01:09 GMT",
+    "fetched_at": "2026-12-31T03:33:14.710059+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c3de4ec2dff7",
+    "source": "The Defiant",
+    "title": "Variational Opens All New Omni Accounts on Circle’s Arc",
+    "url": "https://thedefiant.io/news/defi/variational-opens-all-new-omni-accounts-on-circle-s-arc",
+    "published_at": "Thu, 31 Dec 2026 02:44:20 GMT",
+    "fetched_at": "2026-12-31T03:33:14.710059+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_dfc757443a81",
+    "source": "The Defiant",
+    "title": "Musk Says Grok 5 Beta Is Open to a Select Group of Users",
+    "url": "https://thedefiant.io/frontier/ai/musk-says-grok-5-beta-is-open-to-a-select-group-of-users",
+    "published_at": "Thu, 31 Dec 2026 01:24:50 GMT",
+    "fetched_at": "2026-12-31T03:33:14.710059+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_09a6c466f5a8",
+    "source": "The Defiant",
+    "title": "Italy’s Count of Cyber Incidents With Confirmed Impact Rises More Than Tenfold",
+    "url": "https://thedefiant.io/frontier/technology/italy-s-count-of-cyber-incidents-with-confirmed-impact-rises-more-than-tenfold",
+    "published_at": "Thu, 31 Dec 2026 01:09:19 GMT",
+    "fetched_at": "2026-12-31T03:33:14.710059+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_279b2dfd817f",
+    "source": "The Defiant",
+    "title": "Chinese Banks Bring Back Manual Checks After Payment Thefts",
+    "url": "https://thedefiant.io/frontier/ai/chinese-banks-bring-back-manual-checks-after-payment-thefts",
+    "published_at": "Thu, 31 Dec 2026 00:48:10 GMT",
+    "fetched_at": "2026-12-31T03:33:14.710059+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_895e9bca9567",
+    "source": "The Defiant",
+    "title": "Sri Lanka Clears EHang’s Pilotless Air Taxis for Paid Flights",
+    "url": "https://thedefiant.io/frontier/technology/sri-lanka-clears-ehang-s-pilotless-air-taxis-for-paid-flights",
+    "published_at": "Wed, 30 Dec 2026 23:36:35 GMT",
+    "fetched_at": "2026-12-31T03:33:14.710059+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b0883186d6b2",
+    "source": "CryptoSlate",
+    "title": "Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement",
+    "url": "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/",
+    "published_at": "Wed, 30 Dec 2026 22:50:11 +0000",
+    "fetched_at": "2026-12-31T03:33:14.710059+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_5b2969468d36",
+    "source": "Bankless",
+    "title": "Draft Proposal Would Put Solana Validator Locations Onchain",
+    "url": "https://www.bankless.com/read/news/draft-proposal-would-put-solana-validator-locations-onchain",
+    "published_at": "Wed, 23 Dec 2026 13:25:07 -0500",
+    "fetched_at": "2026-12-31T03:33:14.710059+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2026123103",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,281,513,393 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2026-12-31T03:33:17.097090+00:00",
     "used": false
   }
 ]
