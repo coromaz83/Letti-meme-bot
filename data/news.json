@@ -1,41 +1,5 @@
 [
   {
-    "id": "rss_85c19197d650",
-    "source": "CoinDesk",
-    "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
-    "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
-    "published_at": "Fri, 25 Dec 2026 15:00:00 +0000",
-    "fetched_at": "2026-12-25T16:25:36.585573+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3bb6ec3711c6",
-    "source": "CoinDesk",
-    "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
-    "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-    "published_at": "Fri, 25 Dec 2026 14:24:30 +0000",
-    "fetched_at": "2026-12-25T16:25:36.585573+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_abf86da8ee12",
-    "source": "CryptoSlate",
-    "title": "US regulator rethinks stablecoin rule that could make some business models financially unviable",
-    "url": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
-    "published_at": "Fri, 25 Dec 2026 12:30:46 +0000",
-    "fetched_at": "2026-12-25T16:25:36.585573+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026122516",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,181,845,958 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-25T16:25:39.007949+00:00",
-    "used": false
-  },
-  {
     "id": "rss_e6c3516410f4",
     "source": "CryptoSlate",
     "title": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
@@ -2643,6 +2607,159 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2027-01-01T09:36:24.717773+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b3de09567bac",
+    "source": "Cointelegraph Base",
+    "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+    "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
+    "published_at": "Thu, 17 Dec 2026 21:44:08 +0000",
+    "fetched_at": "2027-01-01T18:03:19.897237+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b817f8b2580c",
+    "source": "The Defiant",
+    "title": "Binance Warns of Safari Attacks on Unpatched iPhones",
+    "url": "https://thedefiant.io/news/security/binance-warns-of-safari-attacks-on-unpatched-iphones",
+    "published_at": "Fri, 01 Jan 2027 17:40:18 GMT",
+    "fetched_at": "2027-01-01T18:03:19.897237+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3658738c262f",
+    "source": "The Defiant",
+    "title": "NEAR Plans to Deprecate Smart Contract Crypto Functions",
+    "url": "https://thedefiant.io/news/blockchains/near-plans-to-deprecate-smart-contract-crypto-functions",
+    "published_at": "Fri, 01 Jan 2027 16:57:51 GMT",
+    "fetched_at": "2027-01-01T18:03:19.897237+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_633f9336940d",
+    "source": "The Defiant",
+    "title": "Bitcoin Mining Difficulty Posts Its First Annual Drop",
+    "url": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-posts-its-first-annual-drop",
+    "published_at": "Fri, 01 Jan 2027 16:32:55 GMT",
+    "fetched_at": "2027-01-01T18:03:19.897237+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_4eecae0b36eb",
+    "source": "The Defiant",
+    "title": "Dell, Sandisk and Micron Stocks More Than Double in 2026",
+    "url": "https://thedefiant.io/frontier/markets/dell-sandisk-and-micron-stocks-more-than-double-in-2026",
+    "published_at": "Fri, 01 Jan 2027 16:12:30 GMT",
+    "fetched_at": "2027-01-01T18:03:19.897237+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c1ab8bedf52c",
+    "source": "The Defiant",
+    "title": "Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026",
+    "url": "https://thedefiant.io/news/blockchains/ethereum-mainnet-s-daily-median-fee-averaged-3-5-cents-in-2026",
+    "published_at": "Fri, 01 Jan 2027 16:03:46 GMT",
+    "fetched_at": "2027-01-01T18:03:19.897237+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_38bc81cb3f30",
+    "source": "The Defiant",
+    "title": "OpenAI Details an Agent’s Unreported Training Data Cut",
+    "url": "https://thedefiant.io/frontier/ai/openai-details-an-agent-s-unreported-training-data-cut",
+    "published_at": "Fri, 01 Jan 2027 15:08:29 GMT",
+    "fetched_at": "2027-01-01T18:03:19.897237+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_58427642df15",
+    "source": "The Defiant",
+    "title": "Romania Gives ASF Crypto Licensing Powers Under MiCA",
+    "url": "https://thedefiant.io/news/regulation/romania-gives-asf-crypto-licensing-powers-under-mica",
+    "published_at": "Fri, 01 Jan 2027 14:59:51 GMT",
+    "fetched_at": "2027-01-01T18:03:19.897237+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_f94c5671706f",
+    "source": "The Defiant",
+    "title": "Yann LeCun Cites Research Constraints in Meta Exit",
+    "url": "https://thedefiant.io/frontier/ai/yann-lecun-cites-research-constraints-in-meta-exit",
+    "published_at": "Fri, 01 Jan 2027 14:51:11 GMT",
+    "fetched_at": "2027-01-01T18:03:19.897237+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d421c9ead199",
+    "source": "The Defiant",
+    "title": "Washington Requires Hourly AI Companion Notices for Minors",
+    "url": "https://thedefiant.io/frontier/regulation/washington-requires-hourly-ai-companion-notices-for-minors",
+    "published_at": "Fri, 01 Jan 2027 14:16:20 GMT",
+    "fetched_at": "2027-01-01T18:03:19.897237+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_beff609ffacf",
+    "source": "The Defiant",
+    "title": "California’s AI Workplace Surveillance Limits Take Effect",
+    "url": "https://thedefiant.io/frontier/regulation/california-s-ai-workplace-surveillance-limits-take-effect",
+    "published_at": "Fri, 01 Jan 2027 14:01:37 GMT",
+    "fetched_at": "2027-01-01T18:03:19.897237+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_290f4a9d6515",
+    "source": "The Defiant",
+    "title": "Polymarket Reports Deposit and Withdrawal Disruptions",
+    "url": "https://thedefiant.io/news/cefi/polymarket-reports-deposit-and-withdrawal-disruptions",
+    "published_at": "Fri, 01 Jan 2027 13:57:36 GMT",
+    "fetched_at": "2027-01-01T18:03:19.897237+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_0ddbde36122a",
+    "source": "The Defiant",
+    "title": "Circle Test: AI Agents Scored Higher With USDC Budgets and Purchasing Tools",
+    "url": "https://thedefiant.io/frontier/ai/circle-test-ai-agents-scored-higher-with-usdc-budgets-and-purchasing-tools",
+    "published_at": "Fri, 01 Jan 2027 13:56:20 GMT",
+    "fetched_at": "2027-01-01T18:03:19.897237+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b241f73bf59a",
+    "source": "The Defiant",
+    "title": "Bitcoin Core 32.2 Fixes Multisig Transaction Exports",
+    "url": "https://thedefiant.io/news/infrastructure/bitcoin-core-32-2-fixes-multisig-transaction-exports",
+    "published_at": "Fri, 01 Jan 2027 13:42:44 GMT",
+    "fetched_at": "2027-01-01T18:03:19.897237+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_16be787590ab",
+    "source": "The Defiant",
+    "title": "Ohio Signs Law to Limit Data Center Power Cost Shifts",
+    "url": "https://thedefiant.io/frontier/regulation/ohio-signs-law-to-limit-data-center-power-cost-shifts",
+    "published_at": "Fri, 01 Jan 2027 13:11:09 GMT",
+    "fetched_at": "2027-01-01T18:03:19.897237+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_fde52dbfe25b",
+    "source": "The Defiant",
+    "title": "Polymarket International’s Tracked TVL Falls 28% at Year-End",
+    "url": "https://thedefiant.io/news/defi/polymarket-international-s-tracked-tvl-falls-28-at-year-end",
+    "published_at": "Fri, 01 Jan 2027 12:18:58 GMT",
+    "fetched_at": "2027-01-01T18:03:19.897237+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2027010118",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,188,472,303 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2027-01-01T18:03:22.765638+00:00",
     "used": false
   }
 ]
