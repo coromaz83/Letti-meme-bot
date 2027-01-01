@@ -1,50 +1,5 @@
 [
   {
-    "id": "rss_b834aea3e2a8",
-    "source": "The Defiant",
-    "title": "Algorand Tests More Quantum-Resistant Transaction Signatures",
-    "url": "https://thedefiant.io/news/blockchains/algorand-tests-more-quantum-resistant-transaction-signatures",
-    "published_at": "Thu, 24 Dec 2026 17:56:00 GMT",
-    "fetched_at": "2026-12-24T21:25:11.718271+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_9defb8c28dd9",
-    "source": "The Defiant",
-    "title": "Microsoft Warns of Unpatched Windows File-Sharing Flaw",
-    "url": "https://thedefiant.io/frontier/technology/microsoft-warns-of-unpatched-windows-file-sharing-flaw",
-    "published_at": "Thu, 24 Dec 2026 16:54:37 GMT",
-    "fetched_at": "2026-12-24T21:25:11.718271+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_e9b56197313a",
-    "source": "The Defiant",
-    "title": "Kamino Says $19M Called Back From Commodity Loans",
-    "url": "https://thedefiant.io/news/defi/kamino-says-19m-called-back-from-commodity-loans",
-    "published_at": "Thu, 24 Dec 2026 16:22:40 GMT",
-    "fetched_at": "2026-12-24T21:25:11.718271+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_48e65ed8a59e",
-    "source": "CryptoSlate",
-    "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders?",
-    "url": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/",
-    "published_at": "Thu, 24 Dec 2026 18:00:31 +0000",
-    "fetched_at": "2026-12-24T21:25:11.718271+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026122421",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,108,205,288 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-24T21:25:14.448191+00:00",
-    "used": false
-  },
-  {
     "id": "rss_6fd180f375ce",
     "source": "CryptoSlate",
     "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
@@ -2490,6 +2445,159 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2026-12-31T20:07:18.876833+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_8f152fb96d70",
+    "source": "The Defiant",
+    "title": "Zcash Posts Highest Daily Close Against Bitcoin Since 2018",
+    "url": "https://thedefiant.io/news/markets/zcash-posts-highest-daily-close-against-bitcoin-since-2018",
+    "published_at": "Fri, 01 Jan 2027 00:41:25 GMT",
+    "fetched_at": "2027-01-01T01:34:21.299324+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_8fed2d663407",
+    "source": "The Defiant",
+    "title": "River AI Releases Its 2.66 Trillion-Parameter Model",
+    "url": "https://thedefiant.io/frontier/ai/river-ai-releases-its-2-66-trillion-parameter-model",
+    "published_at": "Fri, 01 Jan 2027 00:31:28 GMT",
+    "fetched_at": "2027-01-01T01:34:21.299324+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_6d2fddb62c1a",
+    "source": "The Defiant",
+    "title": "One-Week Ethereum Sample Puts BN254 Pairing Use at 0.17%",
+    "url": "https://thedefiant.io/news/blockchains/one-week-ethereum-sample-puts-bn254-pairing-use-at-0-17",
+    "published_at": "Fri, 01 Jan 2027 00:20:05 GMT",
+    "fetched_at": "2027-01-01T01:34:21.299324+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b0eb65332319",
+    "source": "The Defiant",
+    "title": "Bitcoin Closes 2026 With a Second Straight Annual Loss",
+    "url": "https://thedefiant.io/news/markets/bitcoin-closes-2026-with-a-second-straight-annual-loss",
+    "published_at": "Fri, 01 Jan 2027 00:06:15 GMT",
+    "fetched_at": "2027-01-01T01:34:21.299324+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_4d5147202652",
+    "source": "The Defiant",
+    "title": "Claude 5.6 Gives Shorter, Less Informative Replies in Test",
+    "url": "https://thedefiant.io/frontier/ai/claude-5-6-gives-shorter-less-informative-replies-in-test",
+    "published_at": "Thu, 31 Dec 2026 23:50:05 GMT",
+    "fetched_at": "2027-01-01T01:34:21.299324+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e0b133276263",
+    "source": "The Defiant",
+    "title": "OpenAI Says Codex Sent Local Code With Analytics Off",
+    "url": "https://thedefiant.io/frontier/ai/openai-says-codex-sent-local-code-with-analytics-off",
+    "published_at": "Thu, 31 Dec 2026 23:41:24 GMT",
+    "fetched_at": "2027-01-01T01:34:21.299324+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c6a6f01ac397",
+    "source": "The Defiant",
+    "title": "El Salvador’s Bitcoin Reserve Grew, but Daily Buys Aren’t Proven",
+    "url": "https://thedefiant.io/news/regulation/el-salvador-s-bitcoin-reserve-grew-but-daily-buys-aren-t-proven",
+    "published_at": "Thu, 31 Dec 2026 23:39:02 GMT",
+    "fetched_at": "2027-01-01T01:34:21.299324+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_b06c2b77929a",
+    "source": "The Defiant",
+    "title": "China Writes the Digital Yuan Into Legal-Tender Law",
+    "url": "https://thedefiant.io/converge/regulation/china-writes-the-digital-yuan-into-legal-tender-law",
+    "published_at": "Thu, 31 Dec 2026 23:16:03 GMT",
+    "fetched_at": "2027-01-01T01:34:21.299324+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c753a299ec28",
+    "source": "The Defiant",
+    "title": "Bitcoin Falls 44% in 2026 While the S&P 500 Gains 6%",
+    "url": "https://thedefiant.io/news/markets/bitcoin-falls-44-in-2026-while-the-s-p-500-gains-6",
+    "published_at": "Thu, 31 Dec 2026 22:06:39 GMT",
+    "fetched_at": "2027-01-01T01:34:21.299324+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_3e24c2d46673",
+    "source": "The Defiant",
+    "title": "Coinbase’s Dec. 31 Cutoff for Costs on Your Form 1099-DA",
+    "url": "https://thedefiant.io/news/regulation/coinbase-s-dec-31-cutoff-for-costs-on-your-form-1099-da",
+    "published_at": "Thu, 31 Dec 2026 21:17:58 GMT",
+    "fetched_at": "2027-01-01T01:34:21.299324+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_fe0fdaa91f53",
+    "source": "The Defiant",
+    "title": "Grok 5 Scores 60 Against Grok 4.7’s 34 in Independent Test",
+    "url": "https://thedefiant.io/frontier/ai/grok-5-scores-60-against-grok-4-7-s-34-in-independent-test",
+    "published_at": "Thu, 31 Dec 2026 21:03:40 GMT",
+    "fetched_at": "2027-01-01T01:34:21.299324+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_d212140d3a70",
+    "source": "The Defiant",
+    "title": "Two Zcash-Linked Stocks Outpace ZEC in Year-End Rally",
+    "url": "https://thedefiant.io/converge/markets/two-zcash-linked-stocks-outpace-zec-in-year-end-rally",
+    "published_at": "Thu, 31 Dec 2026 20:48:12 GMT",
+    "fetched_at": "2027-01-01T01:34:21.299324+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_cc4d0131a801",
+    "source": "The Defiant",
+    "title": "Draft Would Route Onchain DNS Imports Directly to ENSv2",
+    "url": "https://thedefiant.io/news/infrastructure/draft-would-route-onchain-dns-imports-directly-to-ensv2",
+    "published_at": "Thu, 31 Dec 2026 20:29:30 GMT",
+    "fetched_at": "2027-01-01T01:34:21.299324+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e63ea336eaa3",
+    "source": "The Defiant",
+    "title": "Report: Goldman Sees AI’s Inflation Boost Reversing in 2028",
+    "url": "https://thedefiant.io/frontier/ai/report-goldman-sees-ai-s-inflation-boost-reversing-in-2028",
+    "published_at": "Thu, 31 Dec 2026 20:13:42 GMT",
+    "fetched_at": "2027-01-01T01:34:21.299324+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_05e76af84032",
+    "source": "The Defiant",
+    "title": "S&P Cuts Press Access to Insurers’ Holdings Data: Report",
+    "url": "https://thedefiant.io/frontier/ai/s-p-cuts-press-access-to-insurers-holdings-data-report",
+    "published_at": "Thu, 31 Dec 2026 20:13:24 GMT",
+    "fetched_at": "2027-01-01T01:34:21.299324+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a28d66212077",
+    "source": "CryptoSlate",
+    "title": "Coinbase can put Bitcoin purchase costs on your tax form without reporting them to the IRS",
+    "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+    "published_at": "Thu, 31 Dec 2026 20:50:03 +0000",
+    "fetched_at": "2027-01-01T01:34:21.299324+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2027010101",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,218,976,869 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2027-01-01T01:34:23.805122+00:00",
     "used": false
   }
 ]
