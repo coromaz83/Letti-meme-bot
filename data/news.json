@@ -1,50 +1,5 @@
 [
   {
-    "id": "rss_6fd180f375ce",
-    "source": "CryptoSlate",
-    "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
-    "url": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
-    "published_at": "Thu, 24 Dec 2026 22:40:48 +0000",
-    "fetched_at": "2026-12-25T01:39:56.011313+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026122501",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,175,756,794 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-25T01:39:58.077842+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_b3de09567bac",
-    "source": "Cointelegraph Base",
-    "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-    "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss_tag_base&utm_campaign=rss_partner_inbound",
-    "published_at": "Thu, 17 Dec 2026 21:44:08 +0000",
-    "fetched_at": "2026-12-25T08:51:14.451548+00:00",
-    "used": false
-  },
-  {
-    "id": "rss_3f43b0be1e6f",
-    "source": "CryptoSlate",
-    "title": "The US government is now DeFi’s toughest competitor",
-    "url": "https://cryptoslate.com/defi-us-government-competition/",
-    "published_at": "Fri, 25 Dec 2026 08:30:42 +0000",
-    "fetched_at": "2026-12-25T08:51:14.451548+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026122508",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,205,090,048 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-25T08:51:16.175996+00:00",
-    "used": false
-  },
-  {
     "id": "rss_85c19197d650",
     "source": "CoinDesk",
     "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
@@ -2598,6 +2553,96 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2027-01-01T01:34:23.805122+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_be4ea832d908",
+    "source": "The Defiant",
+    "title": "Relay Pauses Crosschain Service Amid Suspected Exploit",
+    "url": "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit",
+    "published_at": "Fri, 01 Jan 2027 08:59:11 GMT",
+    "fetched_at": "2027-01-01T09:36:22.289562+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a1da7865f5f6",
+    "source": "The Defiant",
+    "title": "China’s Draft AI Law Would Let Beijing Counter Foreign Curbs",
+    "url": "https://thedefiant.io/frontier/regulation/china-s-draft-ai-law-would-let-beijing-counter-foreign-curbs",
+    "published_at": "Fri, 01 Jan 2027 08:09:59 GMT",
+    "fetched_at": "2027-01-01T09:36:22.289562+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_01a738b3d6f1",
+    "source": "The Defiant",
+    "title": "Coinbase’s Bitcoin Discount Wasn’t Unbroken at Daily Opens",
+    "url": "https://thedefiant.io/news/markets/coinbase-s-bitcoin-discount-wasn-t-unbroken-at-daily-opens",
+    "published_at": "Fri, 01 Jan 2027 07:27:09 GMT",
+    "fetched_at": "2027-01-01T09:36:22.289562+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c52345759dae",
+    "source": "The Defiant",
+    "title": "Washington Judge Fines Kalshi $120,000 a Day for Contempt",
+    "url": "https://thedefiant.io/news/regulation/washington-judge-fines-kalshi-120-000-a-day-for-contempt",
+    "published_at": "Fri, 01 Jan 2027 07:11:04 GMT",
+    "fetched_at": "2027-01-01T09:36:22.289562+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e67a6f86e677",
+    "source": "The Defiant",
+    "title": "Australia’s Bitcoin Tax Change: When Valuations Matter",
+    "url": "https://thedefiant.io/news/regulation/australia-s-bitcoin-tax-change-when-valuations-matter",
+    "published_at": "Fri, 01 Jan 2027 07:07:13 GMT",
+    "fetched_at": "2027-01-01T09:36:22.289562+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_62879eb50205",
+    "source": "The Defiant",
+    "title": "Crypto Tax Reporting Rules Take Effect in Hong Kong, Canada and Singapore",
+    "url": "https://thedefiant.io/converge/regulation/crypto-tax-reporting-rules-take-effect-in-hong-kong-canada-and-singapore",
+    "published_at": "Fri, 01 Jan 2027 07:04:36 GMT",
+    "fetched_at": "2027-01-01T09:36:22.289562+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ea3537d11d96",
+    "source": "The Defiant",
+    "title": "Brasil Bitcoin Pledges No Customer Losses After Breach",
+    "url": "https://thedefiant.io/news/hacks/brasil-bitcoin-pledges-no-customer-losses-after-breach",
+    "published_at": "Fri, 01 Jan 2027 06:57:28 GMT",
+    "fetched_at": "2027-01-01T09:36:22.289562+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_23e23f9f97f1",
+    "source": "The Defiant",
+    "title": "Ghana Sets 70% Cold Storage Floor for Crypto Custody",
+    "url": "https://thedefiant.io/converge/regulation/ghana-sets-70-cold-storage-floor-for-crypto-custody",
+    "published_at": "Fri, 01 Jan 2027 06:49:57 GMT",
+    "fetched_at": "2027-01-01T09:36:22.289562+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a8ca5623b9fc",
+    "source": "The Defiant",
+    "title": "AI Labs Enlist Outside Auditors Under White House Pact",
+    "url": "https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact",
+    "published_at": "Fri, 01 Jan 2027 05:12:02 GMT",
+    "fetched_at": "2027-01-01T09:36:22.289562+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2027010109",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,225,936,330 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2027-01-01T09:36:24.717773+00:00",
     "used": false
   }
 ]
