@@ -1,14 +1,5 @@
 [
   {
-    "id": "llama_2026122601",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,207,866,747 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-26T01:40:51.408998+00:00",
-    "used": false
-  },
-  {
     "id": "llama_2026122608",
     "source": "DeFiLlama",
     "title": "Base TVL: $4,150,212,034 🟢 +0.00% (24h)",
@@ -2841,6 +2832,87 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2027-01-02T00:00:02.058612+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a882570403b9",
+    "source": "The Defiant",
+    "title": "Zcash’s Shielded Transaction Share More Than Doubles",
+    "url": "https://thedefiant.io/news/blockchains/zcash-s-shielded-transaction-share-more-than-doubles",
+    "published_at": "Sat, 02 Jan 2027 04:26:47 GMT",
+    "fetched_at": "2027-01-02T05:54:48.673648+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_cbe5e20c7a03",
+    "source": "The Defiant",
+    "title": "Grok 5 Outscores GPT-6.3 Astra in Low-Effort Benchmark",
+    "url": "https://thedefiant.io/frontier/ai/grok-5-outscores-gpt-6-3-astra-in-low-effort-benchmark",
+    "published_at": "Sat, 02 Jan 2027 04:10:25 GMT",
+    "fetched_at": "2027-01-02T05:54:48.673648+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_ec00bb0ed730",
+    "source": "The Defiant",
+    "title": "Alby Says It Shut Down Systems After a Security Breach",
+    "url": "https://thedefiant.io/news/security/alby-says-it-shut-down-systems-after-a-security-breach",
+    "published_at": "Sat, 02 Jan 2027 04:08:44 GMT",
+    "fetched_at": "2027-01-02T05:54:48.673648+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_fc060757167b",
+    "source": "The Defiant",
+    "title": "California Requires Human Teachers in Public Schools",
+    "url": "https://thedefiant.io/frontier/regulation/california-requires-human-teachers-in-public-schools",
+    "published_at": "Sat, 02 Jan 2027 03:25:12 GMT",
+    "fetched_at": "2027-01-02T05:54:48.673648+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_6f6508c3ff29",
+    "source": "The Defiant",
+    "title": "ZODL Founder Alleges Pressure Over Zcash Security Poll",
+    "url": "https://thedefiant.io/news/blockchains/zodl-founder-alleges-pressure-over-zcash-security-poll",
+    "published_at": "Sat, 02 Jan 2027 02:09:46 GMT",
+    "fetched_at": "2027-01-02T05:54:48.673648+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_2c41e50205cc",
+    "source": "The Defiant",
+    "title": "China’s Draft Law Would Let Beijing Order AI Shutdowns",
+    "url": "https://thedefiant.io/frontier/regulation/china-s-draft-law-would-let-beijing-order-ai-shutdowns",
+    "published_at": "Sat, 02 Jan 2027 01:24:47 GMT",
+    "fetched_at": "2027-01-02T05:54:48.673648+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_c4ac5699e995",
+    "source": "The Defiant",
+    "title": "California’s Age-Bracket Rules for Apps Take Effect",
+    "url": "https://thedefiant.io/frontier/regulation/california-s-age-bracket-rules-for-apps-take-effect",
+    "published_at": "Sat, 02 Jan 2027 00:54:18 GMT",
+    "fetched_at": "2027-01-02T05:54:48.673648+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_425aa991e5fb",
+    "source": "The Defiant",
+    "title": "ENSv2 Handles New .eth Registrations on Ethereum",
+    "url": "https://thedefiant.io/news/nfts-and-web3/ensv2-handles-new-eth-registrations-on-ethereum",
+    "published_at": "Sat, 02 Jan 2027 00:00:06 GMT",
+    "fetched_at": "2027-01-02T05:54:48.673648+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2027010205",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,050,455,041 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2027-01-02T05:54:50.320278+00:00",
     "used": false
   }
 ]
