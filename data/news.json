@@ -1,23 +1,5 @@
 [
   {
-    "id": "rss_e6c3516410f4",
-    "source": "CryptoSlate",
-    "title": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
-    "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
-    "published_at": "Fri, 25 Dec 2026 19:00:16 +0000",
-    "fetched_at": "2026-12-25T21:29:26.884070+00:00",
-    "used": false
-  },
-  {
-    "id": "llama_2026122521",
-    "source": "DeFiLlama",
-    "title": "Base TVL: $4,170,301,102 🟢 +0.00% (24h)",
-    "url": "https://defillama.com/chain/Base",
-    "published_at": "",
-    "fetched_at": "2026-12-25T21:29:29.695822+00:00",
-    "used": false
-  },
-  {
     "id": "llama_2026122601",
     "source": "DeFiLlama",
     "title": "Base TVL: $4,207,866,747 🟢 +0.00% (24h)",
@@ -2760,6 +2742,105 @@
     "url": "https://defillama.com/chain/Base",
     "published_at": "",
     "fetched_at": "2027-01-01T18:03:22.765638+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_06b8598e3188",
+    "source": "The Defiant",
+    "title": "Relay Bridge Estimates $12 Million Loss in Security Incident",
+    "url": "https://thedefiant.io/news/hacks/relay-bridge-estimates-12-million-loss-in-security-incident",
+    "published_at": "Fri, 01 Jan 2027 23:41:13 GMT",
+    "fetched_at": "2027-01-01T23:59:58.928839+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_64d447598fdb",
+    "source": "The Defiant",
+    "title": "Relay Puts Losses at About $12 Million After Bridge Incident",
+    "url": "https://thedefiant.io/news/hacks/relay-puts-losses-at-about-12-million-after-bridge-incident",
+    "published_at": "Fri, 01 Jan 2027 23:35:31 GMT",
+    "fetched_at": "2027-01-01T23:59:58.928839+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a98137c1dd6f",
+    "source": "The Defiant",
+    "title": "Bitcoin Falls Below $48,000 as Ether and Solana Slide",
+    "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-as-ether-and-solana-slide",
+    "published_at": "Fri, 01 Jan 2027 21:31:24 GMT",
+    "fetched_at": "2027-01-01T23:59:58.928839+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_2cb7ee5b1e57",
+    "source": "The Defiant",
+    "title": "Plaud Says Intruder Accessed Customer Voice Recordings",
+    "url": "https://thedefiant.io/frontier/ai/plaud-says-intruder-accessed-customer-voice-recordings",
+    "published_at": "Fri, 01 Jan 2027 21:21:33 GMT",
+    "fetched_at": "2027-01-01T23:59:58.928839+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_a85c426f9d47",
+    "source": "The Defiant",
+    "title": "US Spot Bitcoin ETFs Post First Year of Net Outflows",
+    "url": "https://thedefiant.io/news/markets/us-spot-bitcoin-etfs-post-first-year-of-net-outflows",
+    "published_at": "Fri, 01 Jan 2027 20:51:10 GMT",
+    "fetched_at": "2027-01-01T23:59:58.928839+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_bc8a163107f8",
+    "source": "The Defiant",
+    "title": "China Targets Crypto Transfers Tied to Cross-Border Gambling",
+    "url": "https://thedefiant.io/news/regulation/china-targets-crypto-transfers-tied-to-cross-border-gambling",
+    "published_at": "Fri, 01 Jan 2027 20:21:24 GMT",
+    "fetched_at": "2027-01-01T23:59:58.928839+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_e9b36ee18deb",
+    "source": "The Defiant",
+    "title": "Aave DAO Adopts Support Rules for Older Versions and Forks",
+    "url": "https://thedefiant.io/news/defi/aave-dao-adopts-support-rules-for-older-versions-and-forks",
+    "published_at": "Fri, 01 Jan 2027 19:26:14 GMT",
+    "fetched_at": "2027-01-01T23:59:58.928839+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_6b149d7bf7f0",
+    "source": "The Defiant",
+    "title": "TON Targets March for Post-Quantum Consensus Upgrade",
+    "url": "https://thedefiant.io/news/blockchains/ton-targets-march-for-post-quantum-consensus-upgrade",
+    "published_at": "Fri, 01 Jan 2027 19:14:56 GMT",
+    "fetched_at": "2027-01-01T23:59:58.928839+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_232f4b1e1b94",
+    "source": "CryptoSlate",
+    "title": "Why an old Ethereum deposit file could cost a new validator its entire stake",
+    "url": "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/",
+    "published_at": "Fri, 01 Jan 2027 20:30:32 +0000",
+    "fetched_at": "2027-01-01T23:59:58.928839+00:00",
+    "used": false
+  },
+  {
+    "id": "rss_6a584c1385a2",
+    "source": "CryptoSlate",
+    "title": "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout",
+    "url": "https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/",
+    "published_at": "Fri, 01 Jan 2027 19:30:09 +0000",
+    "fetched_at": "2027-01-01T23:59:58.928839+00:00",
+    "used": false
+  },
+  {
+    "id": "llama_2027010200",
+    "source": "DeFiLlama",
+    "title": "Base TVL: $4,112,553,281 🟢 +0.00% (24h)",
+    "url": "https://defillama.com/chain/Base",
+    "published_at": "",
+    "fetched_at": "2027-01-02T00:00:02.058612+00:00",
     "used": false
   }
 ]
